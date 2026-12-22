@@ -1,0 +1,7 @@
+name: Agent skill integrity
+description: Inspect committed skills and agent configuration without executing repository code
+runs:
+  using: composite
+  steps:
+    - shell: bash
+      run: python3 -I "$GITHUB_ACTION_PATH/check.py"
