@@ -5,7 +5,7 @@ import { boatOffset, boatOut, DELIVERIES, handAt, offsetOf, planeInFront, RIGGIN
 import { drawPose, type Drawn, type Frame } from "./model";
 import { aim, ARM_DEFS, BASE, armArt, ArmPainter, standArt } from "./robot";
 import { FLOWN, poseAt, soft, span } from "./timeline";
-import { SUN, VIEW } from "./view";
+import { HEIGHT, SUN, VIEW, WIDTH } from "./view";
 
 const MAT = { x: -92, y: -88, w: 184, d: 176, r: 7 };
 const FRAME = { x: -84, y: -80, w: 168, d: 160, r: 0 };
@@ -135,7 +135,8 @@ class Row {
 }
 
 /* A slide in space is a slide on screen; its shadow slides along the mat. */
-const slide = ([x, y, z]: Point3) => { const [a, b] = [iso([x, y, z], VIEW), iso([0, 0, 0], VIEW)]; return `translate(${(a[0] - b[0]).toFixed(1)} ${(a[1] - b[1]).toFixed(1)})`; };
+const onScreen = (by: Point3) => { const [a, b] = [iso(by, VIEW), iso([0, 0, 0], VIEW)]; return [a[0] - b[0], a[1] - b[1]] as const; };
+const slide = (by: Point3) => { const [x, y] = onScreen(by); return `translate(${x.toFixed(1)} ${y.toFixed(1)})`; };
 const slideShade = ([x, y, z]: Point3) => slide([x - (SUN[0] / SUN[2]) * z, y - (SUN[1] / SUN[2]) * z, 0]);
 
 /** Puts the boat's parts where the arms have got to with them. Each is drawn the first time it is picked up. */
@@ -146,7 +147,8 @@ class Boat {
   private whole = document.createElementNS(NS, "g");
   private last = "";
   private tied = -1;
-  constructor(layer: Element, private shades: Element, mark: string) {
+  private out: boolean | null = null;
+  constructor(private layer: SVGElement, private shades: SVGElement, mark: string) {
     const group = () => document.createElementNS(NS, "g");
     this.whole.setAttribute("class", "boat");
     this.lines = [group(), group()];
@@ -160,8 +162,16 @@ class Boat {
     shades.replaceChildren(...this.parts.map(({ shade }) => shade));
   }
   draw(t: number) {
+    const out = boatOut(t);
+    if (out !== this.out) {
+      this.out = out;
+      this.layer.style.opacity = this.shades.style.opacity = out ? "" : "0";
+    }
+    let cleared = 0;
     for (const [i, piece] of this.parts.entries()) {
       const offset = offsetOf(piece.load, t);
+      /* Once the boat is out of sight its parts are put away a few per frame. */
+      if (!out && !offset && piece.at && ++cleared > 2) continue;
       /* The left arm brings its parts round the near side of the boat, so they pass in front until they hover in place. */
       const front = piece.load.side === "left" && t >= piece.load.picked && t < piece.load.placed - 0.3;
       if (front !== piece.front) {
@@ -181,14 +191,17 @@ class Boat {
       piece.art.setAttribute("transform", at);
       piece.shade.setAttribute("transform", slideShade(offset));
     }
+    if (!out) return;
+    /* The finished boat leaves as one picture: moving the layer costs nothing, repainting 900 paths a frame stalls. */
     const offset = boatOffset(t);
-    const moved = slide(offset);
+    const [x, y] = onScreen(offset);
+    const moved = `translate(${((x / WIDTH) * 100).toFixed(3)}%, ${((y / HEIGHT) * 100).toFixed(3)}%)`;
     if (moved !== this.last) {
       this.last = moved;
-      this.whole.setAttribute("transform", moved);
+      this.layer.style.transform = moved;
       this.shades.setAttribute("transform", slideShade(offset));
     }
-    const tied = boatOut(t) ? span(t, ...RIGGING) : 0;
+    const tied = span(t, ...RIGGING);
     if (tied === this.tied) return;
     this.tied = tied;
     if (tied && !this.ropes.length) {
@@ -220,7 +233,7 @@ export class Painter {
   /** `mark` is the brand mark's path, for the sail. */
   constructor(root: Element, mark: string) {
     const layer = (name: Layer) => root.querySelector<SVGElement>(`[data-layer="${name}"]`)!;
-    const at = (name: string) => root.querySelector(`[data-pp="${name}"]`)!;
+    const at = (name: string) => root.querySelector<SVGElement>(`[data-pp="${name}"]`)!;
     this.paper = layer("paper");
     this.sheet = at("sheet");
     this.drop = at("drop");
