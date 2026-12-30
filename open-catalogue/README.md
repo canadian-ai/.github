@@ -6,11 +6,17 @@ The UI uses unmodified public registry Button, Card, Badge and Input components 
 
 Run npm install, npm run dev, npm run typecheck and npm run build. The existing private open staging project remains untouched.
 
-## The paper plane in the hero
+## The bench in the hero
 
-`components/paper-plane` folds a sheet into a classic dart and flies it. It is live SVG, not a video: `model.ts` cuts the sheet along a real dart's creases and works out every pose, `timeline.ts` says when each fold happens and where the plane flies, and `scene.ts` draws a moment. The server sends one finished picture; the script carries on from it, only while the hero is on screen. People who ask for reduced motion keep the picture and can press play.
+`components/paper-plane` is a bench with two servo-kit robotic arms. They fold a sheet into a classic dart and throw it, then build a three-masted model ship and carry it off, in turn. It is live SVG, not a video, and every moment is a pure function of time.
 
-The isometric camera and solids come from the Anatomy kit in `components/iso`, copied unchanged from https://github.com/wheresryan22/anatomy at commit 1482e84 (MIT, licence beside it).
+- `model.ts` cuts the sheet along a real dart's creases and works out every fold; `timeline.ts` says when each fold happens and where the plane flies.
+- `robot.ts` draws the arms and solves their joints for wherever a claw has to be.
+- `boat.ts` is the ship as a kit of parts, each drawn where it ends up.
+- `crew.ts` is the script for both arms: which spot of paper a claw holds, which part it fetches, and the words beside the drawing. Start here to change the story.
+- `scene.ts` puts it together, in layers so only what moved is redrawn.
+
+The server sends one finished picture; the script carries on from it, only while the hero is on screen. People who ask for reduced motion keep the picture and can press play.The isometric camera and solids come from the Anatomy kit in `components/iso`, copied unchanged from https://github.com/wheresryan22/anatomy at commit 1482e84 (MIT, licence beside it).
 
 ## Light and dark
 

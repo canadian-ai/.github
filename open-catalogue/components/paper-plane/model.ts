@@ -8,6 +8,7 @@
  * One unit is 1/100 of the sheet's width.
  */
 import { depthOf, iso, type Flat, type Point3, type Projection } from "../iso/iso-kit";
+import { SUN } from "./view";
 
 export const HALF = 50;
 export const LENGTH = (HALF * 2 * 11) / 8.5;
@@ -182,47 +183,66 @@ export interface Shape {
   lifted: boolean;
 }
 
+interface Bend {
+  line: Crease;
+  fold: Fold;
+  axis: number;
+}
+/** What the pose does to one piece of a half: pressed folds already mirrored in, and the fold still turning, if any. */
+function settle(pose: Pose, hand: 0 | 1, at: Pick<Facet, "corner" | "edge" | "wing">) {
+  let flip = (p: Pair) => p;
+  let w = 0;
+  let moving: Bend | null = null;
+  if (hand === 0 && pose.centre.fold > 0) moving = { line: CENTRE, fold: pose.centre, axis: PLY / 2 };
+  if (at.corner && pose.corner[hand].fold > 0) {
+    const fold = pose.corner[hand];
+    if (fold.fold >= Math.PI && fold.curl === 0) {
+      flip = (p) => mirror(p, CORNER);
+      w = PLY - w;
+    } else moving = { line: CORNER, fold, axis: PLY / 2 };
+  }
+  if (at.edge && pose.edge[hand].fold > 0) {
+    const fold = pose.edge[hand];
+    if (fold.fold >= Math.PI && fold.curl === 0) {
+      const before = flip;
+      flip = (p) => mirror(before(p), EDGE);
+      w = 3 * PLY - w;
+    } else moving = { line: EDGE, fold, axis: 1.5 * PLY };
+  }
+  if (at.wing && pose.wing[hand].fold !== 0) moving = { line: WING, fold: pose.wing[hand], axis: -PLY / 2 };
+  const side = hand === 0 ? 1 : -1;
+  const lift = ([u, v]: Pair): Point3 => {
+    let p: Point3 = [u, v, w];
+    if (moving) p = roll(p, moving.line, moving.fold, moving.axis);
+    if (pose.body > 0) p = roll(p, { through: [0, 0], out: [1, 0] }, { fold: pose.body, curl: 0 }, 3.5 * PLY);
+    return [p[0] * side, p[1], p[2]];
+  };
+  return { flip, moving, lift };
+}
+
 /** Fold the sheet to a pose. */
 export function foldSheet(pose: Pose): Shape[] {
   const out: Shape[] = [];
-  const halved = pose.body > 0;
   const begun = ([a, b]: [Fold, Fold]) => a.fold !== 0 || b.fold !== 0;
   const facets = FACETS[begun(pose.wing) ? 3 : begun(pose.edge) ? 2 : begun(pose.corner) ? 1 : 0]!;
   for (const facet of facets) {
-    const right = facet.side === 1;
-    const hand = right ? 0 : 1;
-    let ring = facet.ring;
-    let w = 0;
-    let moving: { line: Crease; fold: Fold; axis: number } | null = null;
-    if (right && pose.centre.fold > 0) moving = { line: CENTRE, fold: pose.centre, axis: PLY / 2 };
-    if (facet.corner && pose.corner[hand].fold > 0) {
-      const fold = pose.corner[hand];
-      if (fold.fold >= Math.PI && fold.curl === 0) {
-        ring = ring.map((p) => mirror(p, CORNER));
-        w = PLY - w;
-      } else moving = { line: CORNER, fold, axis: PLY / 2 };
-    }
-    if (facet.edge && pose.edge[hand].fold > 0) {
-      const fold = pose.edge[hand];
-      if (fold.fold >= Math.PI && fold.curl === 0) {
-        ring = ring.map((p) => mirror(p, EDGE));
-        w = 3 * PLY - w;
-      } else moving = { line: EDGE, fold, axis: 1.5 * PLY };
-    }
-    if (facet.wing && pose.wing[hand].fold !== 0) moving = { line: WING, fold: pose.wing[hand], axis: -PLY / 2 };
-    const piece: Piece = { ring, marks: facet.marks };
-    const parts = moving ? strips(piece, moving.line, moving.fold.curl) : [piece];
-    for (const part of parts) {
-      const points = part.ring.map(([u, v]): Point3 => {
-        let p: Point3 = [u, v, w];
-        if (moving) p = roll(p, moving.line, moving.fold, moving.axis);
-        if (halved) p = roll([p[0], p[1], p[2]], { through: [0, 0], out: [1, 0] }, { fold: pose.body, curl: 0 }, 3.5 * PLY);
-        return [p[0] * facet.side, p[1], p[2]];
-      });
-      out.push({ ring: points, marks: part.marks, lifted: Boolean(moving) && !halved });
+    const { flip, moving, lift } = settle(pose, facet.side === 1 ? 0 : 1, facet);
+    const piece: Piece = { ring: facet.ring.map(flip), marks: facet.marks };
+    for (const part of moving ? strips(piece, moving.line, moving.fold.curl) : [piece]) {
+      out.push({ ring: part.ring.map(lift), marks: part.marks, lifted: Boolean(moving) && pose.body === 0 });
     }
   }
   return out;
+}
+
+/** Where a spot on the unfolded sheet has got to. `u` is measured out from the centre crease on the right or left half. */
+export function follow(pose: Pose, side: 1 | -1, spot: [number, number]): Point3 {
+  const corner = beyond(spot, CORNER) > 0;
+  const once = corner ? mirror(spot, CORNER) : spot;
+  const edge = beyond(once, EDGE) > 0;
+  const wing = beyond(edge ? mirror(once, EDGE) : once, WING) > 0;
+  const { flip, lift } = settle(pose, side === 1 ? 0 : 1, { corner, edge, wing });
+  return lift(flip(spot));
 }
 
 /** Put a sheet-space point where the model is: roll, pitch and yaw about its balance point, then move. */
@@ -255,7 +275,7 @@ export interface Drawn {
 }
 export interface Frame {
   parts: Drawn[];
-  /** Shadow on the table, and the shadow a turning flap drops on the sheet under it. */
+  /** Shadow on the table, the shadow a turning flap drops on the sheet under it, and the outline of that sheet. */
   ground: string;
   onSheet: string;
   sheet: string;
@@ -264,11 +284,6 @@ export interface Frame {
   height: number;
 }
 
-const LIGHT: Point3 = (() => {
-  const l: Point3 = [-0.52, 0.3, 0.8];
-  const n = Math.hypot(...l);
-  return [l[0] / n, l[1] / n, l[2] / n];
-})();
 const n1 = (value: number) => {
   const text = (Math.round(value * 10) / 10).toString();
   return text === "-0" ? "0" : text;
@@ -385,12 +400,12 @@ export function drawPose(pose: Pose, projection: Projection, floor: number, audi
     }
     const size = Math.hypot(nx, ny, nz) || 1;
     const facing = nx * view[0] + ny * view[1] + nz * view[2] < 0 ? -1 : 1;
-    const lit = ((nx * LIGHT[0] + ny * LIGHT[1] + nz * LIGHT[2]) / size) * facing;
+    const lit = ((nx * SUN[0] + ny * SUN[1] + nz * SUN[2]) / size) * facing;
     /* Paper lets a little light through, so the shaded side never goes black. */
     const light = Math.max(0, Math.min(1, 0.14 + 0.98 * Math.max(lit, 0) + 0.3 * Math.max(-lit, 0)));
     const drop = (p: Point3, z: number): Flat => {
-      const t = (p[2] - z) / LIGHT[2];
-      return iso([p[0] - LIGHT[0] * t, p[1] - LIGHT[1] * t, z], projection);
+      const t = (p[2] - z) / SUN[2];
+      return iso([p[0] - SUN[0] * t, p[1] - SUN[1] * t, z], projection);
     };
     for (const p of world) height = Math.max(height, p[2] - floor);
     const cast = (z: number) => {
@@ -450,7 +465,7 @@ export function drawPose(pose: Pose, projection: Projection, floor: number, audi
     parts,
     ground: ground.join(""),
     onSheet: onSheet.join(""),
-    sheet: lifted ? sheet : "",
+    sheet: pose.body > 0 ? "" : sheet,
     split: lifted ? order.findIndex((index) => shapes[index]!.lifted) : parts.length,
     height,
   };
