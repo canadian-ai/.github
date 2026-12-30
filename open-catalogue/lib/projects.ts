@@ -1,5 +1,6 @@
 export type Project = {slug:string;name:string;category:string;license:string|null;description:string;url?:string};
 export const projects:Project[]=[
+{slug:"bloodtts",name:"BloodTTS",category:"Developer tools",license:"MIT",description:"Text to speech in English and French that runs in your browser or on your own machine, with captions timed to every word.",url:"https://blood-tts.canadian-ai.ca/"},
 {slug:"shadcn-opentui",name:"Shadcn OpenTUI",category:"Developer tools",license:"MIT",description:"Inspectable React terminal components for agent consoles and streaming workflows.",url:"https://opentui.canadian-ai.app/docs"},
 {slug:"sequence-flow",name:"Sequence Flow",category:"Developer tools",license:"MIT",description:"Turn Mermaid sequence diagrams into interactive React Flow diagrams.",url:"https://sequence-flow.canadian-ai.app/"},
 {slug:"girl",name:"GIRL",category:"Developer tools",license:"Apache-2.0",description:"Grammar-informed refactoring language for AI coding agents.",url:"https://girl.canadian-ai.ca/"},
@@ -17,6 +18,5 @@ export const roadmap=[
 {name:"Open Theme",description:"A neutral, accessible theme with contrast checks."},
 {name:"Blood Sigil",description:"Experimental configuration validation and change planning."},
 {name:"Bloodwind",description:"Exploring a portable web framework and deployment workflow."},
-{name:"Bloodclip",description:"Exploring automated video clipping workflows."},
-{name:"Blood TTS",description:"Exploring efficient text-to-speech runtimes."}
+{name:"Bloodclip",description:"Exploring automated video clipping workflows."}
 ];
