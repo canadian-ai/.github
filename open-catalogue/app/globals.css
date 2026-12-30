@@ -58,4 +58,4 @@
 }
 
 
-@layer base {html {scroll-behavior:smooth;scroll-padding-top:108px;} body {min-width:0;} :focus-visible {outline:2px solid var(--ring);outline-offset:3px;} @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:0.01ms!important;transition-duration:0.01ms!important}} }
+@layer base {html {scroll-behavior:smooth;scroll-padding-top:88px;color-scheme:light;} html.dark {color-scheme:dark;} body {min-width:0;} :focus-visible {outline:2px solid var(--ring);outline-offset:3px;} @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:0.01ms!important;transition-duration:0.01ms!important}} }

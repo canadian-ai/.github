@@ -1,0 +1,35 @@
+/* The paper plane in the hero. Colours are the site's own tokens; the bench keeps its materials in the dark. */
+.pp{--pp-deep:var(--cai-color-border-action-hover);--pp-steel:var(--cai-color-surface-container-high);--pp-steel-side:var(--cai-color-surface-container-highest);--pp-halo:var(--cai-color-surface-action-pressed)}
+.dark .pp{--pp-steel:var(--cai-color-surface-container-highest);--pp-steel-side:var(--cai-color-surface-invert-weak);--pp-halo:var(--cai-color-surface-invert-strong)}
+.pp{position:relative}
+.pp svg{display:block;width:100%;height:auto;overflow:visible}
+.pp-live{position:absolute;inset:0;will-change:transform}
+.pp path{vector-effect:non-scaling-stroke}
+.pp .iso-line{fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:.7}
+.pp-halo{fill:var(--pp-halo);opacity:.42}
+.dark .pp-halo{opacity:.9}
+.pp-mat .iso-fill,.pp-mat .iso-shade{fill:var(--pp-deep)}
+.pp-mat .iso-top{fill:var(--cai-color-surface-action-pressed)}
+.pp-mat .iso-edge{stroke:var(--pp-deep)}
+.pp-mat .iso-crease,.pp-mat .iso-bevel{stroke:var(--cai-color-surface-action-hover)}
+.pp-grid,.pp-mark{fill:none;stroke:var(--cai-color-surface-action-hover);stroke-width:.5;opacity:.62}
+.pp-guide{opacity:.9}
+.pp-mark{stroke:var(--cai-color-surface-primary-weak);stroke-width:.7;opacity:.62}
+.pp-minor{opacity:.38}
+.pp-logo{fill:var(--cai-color-surface-primary-weak);opacity:.8}
+.pp-steel .iso-fill,.pp-steel .iso-shade{fill:var(--pp-steel-side)}
+.pp-steel .iso-top{fill:var(--pp-steel)}
+.pp-steel .iso-edge{stroke:var(--cai-color-surface-invert-medium)}
+.pp-ink{fill:none;stroke:var(--cai-color-surface-invert-strong);stroke-width:.6;opacity:.8}
+.pp-ink.pp-minor{opacity:.45}
+.pp-hole{fill:var(--cai-color-surface-action-pressed);stroke:var(--cai-color-surface-invert-medium);stroke-width:.6}
+.pp-cast{fill:var(--pp-deep);opacity:.38;stroke:none}
+.pp-shadow path{fill:var(--pp-deep);stroke:var(--pp-deep);stroke-linejoin:round;stroke-width:inherit}
+.pp-shadow[data-pp="core"] path{stroke:none}
+.pp-drop{fill:var(--cai-color-surface-action-pressed);opacity:.24}
+.pp-paper path{stroke-width:1;stroke-linejoin:round}
+.pp-paper .pp-crease{fill:none;stroke:var(--cai-color-text-primary-medium);stroke-width:.6;opacity:.6}
+.pp-paper .pp-rim{fill:none;stroke:var(--cai-color-surface-action-hover);stroke-width:.8;stroke-linecap:round}
+.pp-tool-side{fill:var(--cai-color-text-primary-medium)}
+.pp-tool-top{fill:var(--cai-color-surface-primary-weak)}
+.pp-tool-edge{fill:none;stroke:var(--cai-color-surface-action-pressed);stroke-width:.7}
