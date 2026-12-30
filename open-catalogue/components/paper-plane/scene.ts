@@ -192,7 +192,7 @@ class Boat {
       piece.shade.setAttribute("transform", slideShade(offset));
     }
     if (!out) return;
-    /* The finished boat leaves as one picture: moving the layer costs nothing, repainting 900 paths a frame stalls. */
+    /* The finished boat leaves as one picture, so its 900 paths are not repainted on the way. */
     const offset = boatOffset(t);
     const [x, y] = onScreen(offset);
     const moved = `translate(${((x / WIDTH) * 100).toFixed(3)}%, ${((y / HEIGHT) * 100).toFixed(3)}%)`;

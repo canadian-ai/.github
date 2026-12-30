@@ -38,17 +38,31 @@ const facing = (v: Point3) => v[0] * LOOK[0] + v[1] * LOOK[1] + v[2] * LOOK[2];
 const flat = (v: Point3) => [v[0] * EX[0] + v[1] * EY[0] + v[2] * EZ[0], v[0] * EX[1] + v[1] * EY[1] + v[2] * EZ[1]] as const;
 const add = (p: Point3, ...moves: [Point3, number][]): Point3 => moves.reduce<Point3>((q, [v, by]) => [q[0] + v[0] * by, q[1] + v[1] * by, q[2] + v[2] * by], p);
 const f3 = (v: number) => +v.toFixed(3);
-/** Lays a drawing in the plane through `p` spanned by `x` and `y`. */
-const plane = (p: Point3, x: Point3, y: Point3) => {
-  const [a, b, c] = [flat(p), flat(x), flat(y)];
-  return `matrix(${f3(b[0])} ${f3(b[1])} ${f3(c[0])} ${f3(c[1])} ${(O[0] + a[0]).toFixed(1)} ${(O[1] + a[1]).toFixed(1)})`;
+/**
+ * A flat part's place on screen. Seen exactly edge-on it would squash to nothing, and its outline, which keeps its width
+ * on screen, would then measure thousands of pixels in the part's own units: browsers set aside a layer that size and
+ * freeze. So a part never gets thinner than `THIN`, which is still only a line.
+ */
+const THIN = 0.08;
+const place = (p: readonly [number, number], [a, b]: readonly [number, number], [c, d]: readonly [number, number]) => {
+  const turn = Math.atan2(2 * (a * c + b * d), a * a + b * b - c * c - d * d) / 2;
+  const [cos, sin] = [Math.cos(turn), Math.sin(turn)];
+  /* The long way across the part on screen, and how thick it is the short way. */
+  const long = [a * cos + c * sin, b * cos + d * sin] as const;
+  const length = Math.hypot(...long) || 1;
+  const [nx, ny] = [-long[1] / length, long[0] / length];
+  const thick = (c * cos - a * sin) * nx + (d * cos - b * sin) * ny;
+  const more = Math.abs(thick) < THIN ? (thick < 0 ? -THIN : THIN) - thick : 0;
+  return `matrix(${f3(a - more * nx * sin)} ${f3(b - more * ny * sin)} ${f3(c + more * nx * cos)} ${f3(d + more * ny * cos)} ${(O[0] + p[0]).toFixed(1)} ${(O[1] + p[1]).toFixed(1)})`;
 };
+/** Lays a drawing in the plane through `p` spanned by `x` and `y`. */
+const plane = (p: Point3, x: Point3, y: Point3) => place(flat(p), flat(x), flat(y));
 /** A round bar seen side-on: `r` thick whichever way it points. */
 const bar = (p: Point3, along: Point3, r: number) => {
   const [a, b] = [flat(p), flat(along)];
   const size = Math.hypot(b[0], b[1]) || 1;
   const by = (r * PIXELS) / size;
-  return `matrix(${f3(b[0])} ${f3(b[1])} ${f3(-b[1] * by)} ${f3(b[0] * by)} ${(O[0] + a[0]).toFixed(1)} ${(O[1] + a[1]).toFixed(1)})`;
+  return place(a, b, [-b[1] * by, b[0] * by]);
 };
 
 /* ---- The drawings, each in its own plane ---- */
