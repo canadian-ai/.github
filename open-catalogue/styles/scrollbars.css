@@ -1,0 +1,74 @@
+/*
+ * CAI scrollbars — shared, opt-in styling for native overflow containers.
+ *
+ * Apply .cai-scrollbar alongside overflow-auto/overflow-x-auto/overflow-y-auto.
+ * Scrolling stays native for touch, wheel, trackpads and keyboard users.
+ * Do not set scrollbar-width: none or hide browser scrollbars.
+ */
+.cai-scrollbar {
+  --cai-scrollbar-thumb: color-mix(in oklab, var(--foreground) 38%, var(--card));
+  --cai-scrollbar-thumb-hover: color-mix(in oklab, var(--foreground) 64%, var(--card));
+  scrollbar-width: thin;
+  scrollbar-color: var(--cai-scrollbar-thumb) transparent;
+}
+
+.cai-scrollbar:hover,
+.cai-scrollbar:focus-within {
+  --cai-scrollbar-thumb: var(--cai-scrollbar-thumb-hover);
+}
+
+/* The scroll container itself must be keyboard-focusable (tabIndex=0). */
+.cai-scrollbar:focus-visible {
+  outline: 2px solid var(--ring);
+  outline-offset: -2px;
+}
+
+/* Safari / older Chromium: only use vendor styling if the standard is absent. */
+@supports not (scrollbar-color: red transparent) {
+  .cai-scrollbar::-webkit-scrollbar {
+    width: 12px;
+    height: 12px;
+  }
+
+  .cai-scrollbar::-webkit-scrollbar-track,
+  .cai-scrollbar::-webkit-scrollbar-corner {
+    background: transparent;
+  }
+
+  .cai-scrollbar::-webkit-scrollbar-thumb {
+    border: 3px solid transparent;
+    border-radius: 999px;
+    background: var(--cai-scrollbar-thumb);
+    background-clip: padding-box;
+  }
+}
+
+/* Do not force thin targets on touch devices or override high-contrast colors. */
+@media (pointer: coarse) {
+  .cai-scrollbar {
+    scrollbar-width: auto;
+  }
+}
+
+@media (prefers-contrast: more) {
+  .cai-scrollbar {
+    --cai-scrollbar-thumb: var(--foreground);
+    --cai-scrollbar-thumb-hover: var(--foreground);
+  }
+}
+
+@media (forced-colors: active) {
+  .cai-scrollbar {
+    scrollbar-width: auto;
+    scrollbar-color: auto;
+  }
+
+  .cai-scrollbar:focus-visible {
+    outline-color: Highlight;
+  }
+
+  .cai-scrollbar::-webkit-scrollbar-thumb {
+    background: ButtonText;
+    border-color: Canvas;
+  }
+}
