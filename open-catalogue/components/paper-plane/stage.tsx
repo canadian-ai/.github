@@ -7,6 +7,7 @@ export function PaperPlaneStage({ step, footer, children }: { step: string; foot
   const stage = useRef<HTMLDivElement>(null);
   const words = useRef<HTMLParagraphElement>(null);
   const clock = useRef<number | null>(null);
+  const asked = useRef(false);
   const [playing, setPlaying] = useState(true);
 
   useEffect(() => {
@@ -14,8 +15,9 @@ export function PaperPlaneStage({ step, footer, children }: { step: string; foot
   }, []);
 
   useEffect(() => {
-    if (!playing || !stage.current || window.matchMedia("(prefers-reduced-motion: reduce)").matches && clock.current === null && !stage.current.dataset.asked) return;
     const root = stage.current;
+    const keepStill = !asked.current && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (!playing || !root || keepStill) return;
     let frame = 0;
     let gone = false;
     let watch: IntersectionObserver | undefined;
@@ -58,7 +60,7 @@ export function PaperPlaneStage({ step, footer, children }: { step: string; foot
           className="grid size-11 place-items-center text-muted-foreground transition-colors hover:text-foreground"
           aria-label={playing ? "Pause the paper plane" : "Play the paper plane"}
           onClick={() => {
-            if (stage.current) stage.current.dataset.asked = "";
+            asked.current = true;
             setPlaying(!playing);
           }}
         >
