@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://open.canadian-ai.ca/sitemap.xml

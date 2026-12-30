@@ -8,6 +8,7 @@ Canadian AI builds and curates focused products to help small and medium busines
 
 - Website: https://canadian-ai.ca/
 - Projects: https://canadian-ai.ca/projects
+- Open source and roadmap: https://open.canadian-ai.ca/
 - About: https://canadian-ai.ca/about
 - Contact: https://canadian-ai.ca/contact
 
