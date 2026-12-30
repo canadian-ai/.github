@@ -18,7 +18,7 @@ const chosen = () => {
 };
 
 /** The brand site's light and dark switch: a moon or a sun, remembered under `theme` on this device only. */
-export function ThemeToggle({ className }: { className?: string }) {
+export function ThemeToggle({ className, lang = "en" }: { className?: string; lang?: "en" | "fr" }) {
   const [dark, setDark] = useState(false);
   useEffect(() => {
     const now = document.documentElement.classList.contains("dark");
@@ -39,7 +39,7 @@ export function ThemeToggle({ className }: { className?: string }) {
       variant="outline"
       size="icon-lg"
       className={className}
-      aria-label={dark ? "Switch to light mode" : "Switch to dark mode"}
+      aria-label={lang === "fr" ? (dark ? "Passer au mode clair" : "Passer au mode sombre") : dark ? "Switch to light mode" : "Switch to dark mode"}
       onClick={() => {
         const next = !document.documentElement.classList.contains("dark");
         apply(next);

@@ -1,6 +1,29 @@
 # Canadian AI Open catalogue
 
-Next.js App Router, Vercel Web Analytics, Tailwind v4 and the Canadian AI component registry. Source is deployed at open.canadian-ai.ca by the existing open-catalogue Vercel project. Public project inventory is curated; forks and private repos are excluded.
+Next.js App Router, Vercel Web Analytics, Tailwind v4 and the Canadian AI component registry. Source is deployed at open.canadian-ai.ca by the existing open-catalogue Vercel project.
+
+## The catalogue
+
+`public/catalogue.json` is the one list of what Canadian AI shares: packages, standalone projects and experiments, in English and French. The site, our daily checks and anybody else read the same file, at https://open.canadian-ai.ca/catalogue.json. `public/catalogue.schema.json` describes it.
+
+| Status | Means |
+| --- | --- |
+| `available` | The source is public today |
+| `in-review` | It works and has tests. The source is not public yet, so the entry has no source link, no licence and no install command |
+| `planned` | An open-source release is planned. The entry says what exists today, if anything |
+
+To add or change a project, edit the JSON, then:
+
+```bash
+bun test tests              # shape, both languages, and facts that must agree with each other
+bun scripts/check-live.ts   # links open, repositories are public and not forks, licences match GitHub
+```
+
+Both run on every pull request, and every Monday. When you check everything by hand, set `checked` to that day. `updated` is the last release or the last change to what a project does, not its last commit. Forks of other people's work are not listed.
+
+Pages: `/` and `/projects/<slug>` in English, `/fr` and `/fr/projets/<slug>` in French. Each language has its own root layout, so `lang` is right before any script runs.
+
+## Components
 
 The UI uses unmodified public registry Button, Card, Badge and Input components and the CaiLogo from the public cai-brand-landing registry. Canonical assets and semantic theme are pinned to brand-components revision 13e64b40446535188715752b1afc03f1f9781bf3. To refresh, install/re-copy the published items from https://brand.canadian-ai.ca/r/ and sync the generated tokens and semantic aliases. Do not publish unreleased internal code or private documentation.
 

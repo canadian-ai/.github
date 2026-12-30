@@ -1,0 +1,186 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://open.canadian-ai.ca/catalogue.schema.json",
+  "title": "Canadian AI Open catalogue",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "version",
+    "checked",
+    "entries"
+  ],
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "version": {
+      "const": 1
+    },
+    "checked": {
+      "type": "string",
+      "format": "date",
+      "description": "When every status, licence and link was last compared with its source."
+    },
+    "entries": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "slug",
+          "name",
+          "kind",
+          "status",
+          "summary",
+          "useCase",
+          "source",
+          "demo",
+          "docs",
+          "install",
+          "licence",
+          "note",
+          "stack",
+          "updated"
+        ],
+        "properties": {
+          "slug": {
+            "type": "string",
+            "pattern": "^[a-z0-9-]+$"
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "kind": {
+            "enum": [
+              "package",
+              "standalone",
+              "experiment"
+            ],
+            "description": "package: part of the shared monorepo. standalone: a repository of its own. experiment: may change or stop."
+          },
+          "status": {
+            "enum": [
+              "available",
+              "in-review",
+              "planned"
+            ],
+            "description": "available: the source is public. in-review: it works, the source is not public yet. planned: an open-source release is planned."
+          },
+          "summary": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "en",
+              "fr"
+            ],
+            "properties": {
+              "en": {
+                "type": "string",
+                "minLength": 1
+              },
+              "fr": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          },
+          "useCase": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "en",
+              "fr"
+            ],
+            "properties": {
+              "en": {
+                "type": "string",
+                "minLength": 1
+              },
+              "fr": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          },
+          "source": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "pattern": "^https://",
+            "description": "The public GitHub repository, or null while the source is not public."
+          },
+          "demo": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "pattern": "^https://",
+            "description": "Something a visitor can try, or null."
+          },
+          "docs": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "pattern": "^https://"
+          },
+          "install": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "One command that works today, or null."
+          },
+          "licence": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "An SPDX identifier as GitHub reports it, or null when there is none yet."
+          },
+          "note": {
+            "oneOf": [
+              {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "en",
+                  "fr"
+                ],
+                "properties": {
+                  "en": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "fr": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                }
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "stack": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "updated": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date",
+            "description": "The last release, or the last change to what the project does. Not the last commit."
+          }
+        }
+      }
+    }
+  }
+}

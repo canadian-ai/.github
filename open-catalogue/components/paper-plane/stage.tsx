@@ -1,9 +1,10 @@
 "use client";
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import { Pause, Play } from "lucide-react";
+import { inFrench } from "./french";
 
 /** Runs the loop while it is on screen. People who ask for less motion get the still, and can press play. */
-export function PaperPlaneStage({ step, mark, footer, children }: { step: string; mark: string; footer?: ReactNode; children: ReactNode }) {
+export function PaperPlaneStage({ lang = "en", step, mark, footer, children }: { lang?: "en" | "fr"; step: string; mark: string; footer?: ReactNode; children: ReactNode }) {
   const stage = useRef<HTMLDivElement>(null);
   const words = useRef<HTMLParagraphElement>(null);
   const clock = useRef<number | null>(null);
@@ -32,7 +33,7 @@ export function PaperPlaneStage({ step, mark, footer, children }: { step: string
         const t = ((clock.current ?? STILL) + passed) % LOOP;
         clock.current = t;
         painter.draw(t);
-        const text = STEPS[stepAt(t)]!.text;
+        const text = lang === "fr" ? inFrench(STEPS[stepAt(t)]!.text) : STEPS[stepAt(t)]!.text;
         if (words.current && words.current.textContent !== text) words.current.textContent = text;
         frame = requestAnimationFrame(tick);
       };
@@ -49,7 +50,7 @@ export function PaperPlaneStage({ step, mark, footer, children }: { step: string
       cancelAnimationFrame(frame);
       watch?.disconnect();
     };
-  }, [playing, mark]);
+  }, [playing, mark, lang]);
 
   return (
     <div ref={stage} className="relative isolate overflow-hidden border-y border-border bg-[var(--cai-color-surface-primary-weakest)] dark:bg-card sm:border-x">
@@ -58,7 +59,7 @@ export function PaperPlaneStage({ step, mark, footer, children }: { step: string
         <button
           type="button"
           className="grid size-11 place-items-center text-muted-foreground transition-colors hover:text-foreground"
-          aria-label={playing ? "Pause the robotic arms" : "Play the robotic arms"}
+          aria-label={(lang === "fr" ? inFrench : String)(playing ? "Pause the robotic arms" : "Play the robotic arms")}
           onClick={() => {
             asked.current = true;
             setPlaying(!playing);
