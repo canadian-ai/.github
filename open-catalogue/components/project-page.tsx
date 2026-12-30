@@ -24,12 +24,11 @@ export function ProjectPage({ lang, entry }: { lang: Lang; entry: Entry }) {
         </a>
         <div className="mt-4 grid gap-10 lg:mt-8 lg:grid-cols-[minmax(0,1fr)_22rem] lg:gap-16">
           <div className="min-w-0">
-            <div className="flex items-center gap-3 text-sm text-muted-foreground"><StatusBadge status={entry.status} lang={lang} />{kinds[entry.kind].title[lang]}</div>
+            <div className="flex items-center gap-3 text-sm text-muted-foreground"><StatusBadge status={entry.status} lang={lang} />{kinds[entry.kind].one[lang]}</div>
             <h1 className="mt-4 text-balance font-serif text-4xl leading-[1.1] tracking-tight sm:text-6xl">{entry.name}</h1>
             <p className="mt-5 max-w-2xl text-lg leading-relaxed sm:text-xl">{entry.summary[lang]}</p>
-            {/* On a phone these stay at the bottom of the screen, where a thumb is. */}
             {(demo || entry.source || entry.docs) && (
-              <div className="z-20 mt-8 flex flex-wrap gap-3 max-sm:sticky max-sm:top-auto max-sm:bottom-0 max-sm:-mx-5 max-sm:border-t max-sm:bg-background max-sm:px-5 max-sm:pb-[max(0.75rem,env(safe-area-inset-bottom))] max-sm:pt-3">
+              <div className="mt-8 flex flex-wrap gap-3">
                 {demo && <Button size="xl" className="max-sm:flex-1" asChild><a href={demo}>{t.demo}<ArrowUpRight aria-hidden="true" /></a></Button>}
                 {entry.source && <Button size="xl" variant={demo ? "outline" : "default"} className="max-sm:flex-1" asChild><a href={entry.source}><Github aria-hidden="true" />{t.source}</a></Button>}
                 {entry.docs && <Button size="xl" variant="ghost" className="max-sm:hidden" asChild><a href={entry.docs}><BookOpen aria-hidden="true" />{t.docs}</a></Button>}

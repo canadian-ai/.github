@@ -6,17 +6,20 @@ export const paths = {
   project: (slug: string): Text => ({ en: `/projects/${slug}`, fr: `/fr/projets/${slug}` }),
 };
 
-export const kinds: Record<Kind, { title: Text; about: Text }> = {
+export const kinds: Record<Kind, { title: Text; one: Text; about: Text }> = {
   standalone: {
-    title: { en: "Projects", fr: "Projets" },
+    title: { en: "Standalone projects", fr: "Projets autonomes" },
+    one: { en: "Standalone project", fr: "Projet autonome" },
     about: { en: "Complete tools, each in a repository of its own.", fr: "Des outils complets, chacun dans son propre dépôt." },
   },
   package: {
     title: { en: "Packages", fr: "Paquets" },
+    one: { en: "Package", fr: "Paquet" },
     about: { en: "Small TypeScript packages from one shared repository. Nothing else to install.", fr: "De petits paquets TypeScript issus d’un même dépôt. Rien d’autre à installer." },
   },
   experiment: {
     title: { en: "Experiments", fr: "Expériences" },
+    one: { en: "Experiment", fr: "Expérience" },
     about: { en: "Early ideas. They may change a lot, or stop.", fr: "Des idées en chantier. Elles peuvent beaucoup changer, ou s’arrêter." },
   },
 };

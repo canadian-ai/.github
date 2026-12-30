@@ -35,7 +35,7 @@ export function Catalogue({ lang }: { lang: Lang }) {
         </div>
         <div className="-mx-5 flex gap-2 overflow-x-auto px-5 [scrollbar-width:none] sm:mx-0 sm:px-0" role="group" aria-label={t.filter}>
           {(["all", ...STATUSES] as const).map((key) => (
-            <Button key={key} size="xl" className="flex-none px-4 text-sm" variant={status === key ? "default" : "outline"} aria-pressed={status === key} onClick={() => setStatus(key)}>
+            <Button key={key} size="xl" className="flex-none px-3 text-sm sm:px-4" variant={status === key ? "default" : "outline"} aria-pressed={status === key} onClick={() => setStatus(key)}>
               {key === "all" ? t.all : statuses[key].label[lang]}
             </Button>
           ))}
@@ -81,7 +81,7 @@ function Item({ entry, lang }: { entry: Entry; lang: Lang }) {
         <div className="mt-auto hidden items-center justify-between gap-2 pt-5 sm:flex">
           <span className="relative flex gap-1">
             {entry.source && <Button variant="outline" size="sm" asChild><a aria-label={`${t.source}: ${entry.name}`} href={entry.source}><Github />{t.source}</a></Button>}
-            {entry.demo && <Button variant="ghost" size="sm" asChild><a aria-label={`${t.demo}: ${entry.name}`} href={demoFor(entry, lang)!}>{t.demo}<ArrowUpRight className="size-3.5" /></a></Button>}
+            {entry.demo && <Button variant={entry.source ? "ghost" : "outline"} size="sm" asChild><a aria-label={`${t.demo}: ${entry.name}`} href={demoFor(entry, lang)!}>{t.demo}<ArrowUpRight className="size-3.5" /></a></Button>}
           </span>
           {entry.status === "available" && <span className="text-xs text-muted-foreground">{entry.licence ?? t.noLicence}</span>}
         </div>
