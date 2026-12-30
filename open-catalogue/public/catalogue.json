@@ -1,0 +1,515 @@
+{
+  "$schema": "./catalogue.schema.json",
+  "version": 1,
+  "checked": "2026-12-30",
+  "entries": [
+    {
+      "slug": "open-sound",
+      "name": "Open Sound",
+      "kind": "package",
+      "status": "in-review",
+      "summary": {
+        "en": "Interface sounds you name by what happened. Off until somebody turns them on.",
+        "fr": "Des sons d’interface nommés selon ce qui arrive. Silencieux tant que personne ne les active."
+      },
+      "useCase": {
+        "en": "You want a small sound when something is saved, fails, or is done by an agent, without hunting for audio files. It comes with five original packs and also plays Ruido’s.",
+        "fr": "Vous voulez un petit son quand quelque chose est enregistré, échoue ou est fait par un agent, sans chercher de fichiers audio. Cinq ensembles originaux sont inclus, et ceux de Ruido fonctionnent aussi."
+      },
+      "source": null,
+      "demo": null,
+      "docs": null,
+      "install": null,
+      "licence": null,
+      "note": null,
+      "stack": [
+        "TypeScript",
+        "Web Audio"
+      ],
+      "updated": "2026-12-30"
+    },
+    {
+      "slug": "open-voice",
+      "name": "Open Voice",
+      "kind": "package",
+      "status": "in-review",
+      "summary": {
+        "en": "Speech in an interface: playback, words that light up as they are said, captions and narration.",
+        "fr": "La parole dans une interface : lecture, mots qui s’éclairent quand ils sont dits, sous-titres et narration."
+      },
+      "useCase": {
+        "en": "You want a page or an agent to talk in English or French, with captions that also work when no voice is loaded. BloodTTS is the first voice it speaks with.",
+        "fr": "Vous voulez qu’une page ou un agent parle en français ou en anglais, avec des sous-titres qui fonctionnent aussi sans voix. BloodTTS est sa première voix."
+      },
+      "source": null,
+      "demo": null,
+      "docs": null,
+      "install": null,
+      "licence": null,
+      "note": null,
+      "stack": [
+        "TypeScript",
+        "Web Audio",
+        "WebVTT"
+      ],
+      "updated": "2026-12-30"
+    },
+    {
+      "slug": "open-motion",
+      "name": "Open Motion",
+      "kind": "package",
+      "status": "in-review",
+      "summary": {
+        "en": "Springs, easings and stagger timing as plain functions, with nothing to install beside them.",
+        "fr": "Ressorts, courbes et décalages sous forme de simples fonctions, sans autre dépendance."
+      },
+      "useCase": {
+        "en": "You want an animation to feel physical but do not want an animation library. It can also write the spring as plain CSS.",
+        "fr": "Vous voulez une animation naturelle sans ajouter une bibliothèque d’animation. Le ressort peut aussi être écrit en simple CSS."
+      },
+      "source": null,
+      "demo": null,
+      "docs": null,
+      "install": null,
+      "licence": null,
+      "note": null,
+      "stack": [
+        "TypeScript",
+        "CSS"
+      ],
+      "updated": "2026-12-23"
+    },
+    {
+      "slug": "open-mcp",
+      "name": "Open MCP",
+      "kind": "package",
+      "status": "in-review",
+      "summary": {
+        "en": "A small toolkit for building and calling MCP servers.",
+        "fr": "Une petite trousse pour créer et appeler des serveurs MCP."
+      },
+      "useCase": {
+        "en": "You want to give an AI assistant a few tools of your own, over HTTP or on your machine.",
+        "fr": "Vous voulez donner quelques outils à un assistant IA, par HTTP ou sur votre machine."
+      },
+      "source": null,
+      "demo": null,
+      "docs": null,
+      "install": null,
+      "licence": null,
+      "note": null,
+      "stack": [
+        "TypeScript",
+        "MCP"
+      ],
+      "updated": "2026-12-23"
+    },
+    {
+      "slug": "open-verify",
+      "name": "Open Verify",
+      "kind": "package",
+      "status": "in-review",
+      "summary": {
+        "en": "Describe a visit to a site as data, run it, and get the evidence as a readable report.",
+        "fr": "Décrivez une visite d’un site sous forme de données, lancez-la et obtenez un rapport lisible."
+      },
+      "useCase": {
+        "en": "You want to check every day that your site is up and says what it should. We use it for our own public sites.",
+        "fr": "Vous voulez vérifier chaque jour que votre site répond et dit ce qu’il doit dire. Nous l’utilisons pour nos propres sites publics."
+      },
+      "source": null,
+      "demo": null,
+      "docs": null,
+      "install": null,
+      "licence": null,
+      "note": null,
+      "stack": [
+        "TypeScript"
+      ],
+      "updated": "2026-12-23"
+    },
+    {
+      "slug": "open-demo",
+      "name": "Open Demo",
+      "kind": "package",
+      "status": "in-review",
+      "summary": {
+        "en": "Write a product demo as a script: timeline, captions in two languages, and checks before you record.",
+        "fr": "Écrivez une démo de produit comme un scénario : montage, sous-titres en deux langues et vérifications avant l’enregistrement."
+      },
+      "useCase": {
+        "en": "You record product videos and want to catch a private detail, or a caption nobody has time to read, before filming.",
+        "fr": "Vous enregistrez des vidéos de produit et voulez repérer un détail privé, ou un sous-titre trop court pour être lu, avant de filmer."
+      },
+      "source": null,
+      "demo": null,
+      "docs": null,
+      "install": null,
+      "licence": null,
+      "note": null,
+      "stack": [
+        "TypeScript",
+        "WebVTT"
+      ],
+      "updated": "2026-12-23"
+    },
+    {
+      "slug": "open-theme",
+      "name": "Open Theme",
+      "kind": "package",
+      "status": "in-review",
+      "summary": {
+        "en": "A neutral light and dark theme that checks its own contrast.",
+        "fr": "Un thème neutre, clair et sombre, qui vérifie son propre contraste."
+      },
+      "useCase": {
+        "en": "You want to know that text is readable in both themes, and to have a test fail when it is not.",
+        "fr": "Vous voulez savoir que le texte est lisible dans les deux thèmes, et qu’un test échoue quand il ne l’est pas."
+      },
+      "source": null,
+      "demo": null,
+      "docs": null,
+      "install": null,
+      "licence": null,
+      "note": null,
+      "stack": [
+        "TypeScript",
+        "CSS"
+      ],
+      "updated": "2026-12-23"
+    },
+    {
+      "slug": "bloodtts",
+      "name": "BloodTTS",
+      "kind": "standalone",
+      "status": "available",
+      "summary": {
+        "en": "Text to speech in English and French that runs in your browser or on your own machine, with captions timed to every word.",
+        "fr": "De la synthèse vocale en français et en anglais, dans votre navigateur ou sur votre machine, avec des sous-titres calés sur chaque mot."
+      },
+      "useCase": {
+        "en": "You need narration without sending the text to anyone, or without paying for each character.",
+        "fr": "Vous avez besoin d’une narration sans envoyer le texte à qui que ce soit, ni payer au caractère."
+      },
+      "source": "https://github.com/canadian-ai/bloodtts",
+      "demo": "https://blood-tts.canadian-ai.ca/",
+      "docs": "https://github.com/canadian-ai/bloodtts/tree/main/docs",
+      "install": null,
+      "licence": "MIT",
+      "note": {
+        "en": "The program is MIT. The voice model it downloads, NeuTTS Mini 1, has its own licence: commercial use is limited to companies under US$1M in yearly revenue.",
+        "fr": "Le programme est sous licence MIT. Le modèle vocal qu’il télécharge, NeuTTS Mini 1, a sa propre licence : l’usage commercial est réservé aux entreprises de moins de 1 M$ US de revenus annuels."
+      },
+      "stack": [
+        "Blood",
+        "C",
+        "WebAssembly"
+      ],
+      "updated": "2026-12-30"
+    },
+    {
+      "slug": "directory",
+      "name": "Canadian AI Directory",
+      "kind": "standalone",
+      "status": "planned",
+      "summary": {
+        "en": "An open-source, bilingual platform for discovering local businesses, managing listings and supporting independent communities.",
+        "fr": "Une plateforme libre et bilingue pour découvrir les commerces locaux, gérer des fiches et soutenir les communautés indépendantes."
+      },
+      "useCase": {
+        "en": "You want a directory for your own town or community that you host yourself. The site we run for Montréal, Toronto and Ottawa is live; its source is not public yet.",
+        "fr": "Vous voulez un répertoire pour votre ville ou votre communauté, hébergé par vous. Le site que nous exploitons pour Montréal, Toronto et Ottawa est en ligne ; son code n’est pas encore public."
+      },
+      "source": null,
+      "demo": "https://directory.canadian-ai.ca/en",
+      "docs": null,
+      "install": null,
+      "licence": null,
+      "note": null,
+      "stack": [
+        "Next.js",
+        "React",
+        "Convex",
+        "TypeScript"
+      ],
+      "updated": "2026-12-30"
+    },
+    {
+      "slug": "shadcn-opentui",
+      "name": "Shadcn OpenTUI",
+      "kind": "standalone",
+      "status": "available",
+      "summary": {
+        "en": "Terminal components for React: agent consoles, streaming output and commands you can inspect.",
+        "fr": "Des composants de terminal pour React : consoles d’agents, sortie en continu et commandes inspectables."
+      },
+      "useCase": {
+        "en": "You want a terminal inside a web page, or a console that shows what an agent is doing.",
+        "fr": "Vous voulez un terminal dans une page Web, ou une console qui montre ce que fait un agent."
+      },
+      "source": "https://github.com/canadian-ai/shadcn-opentui",
+      "demo": "https://opentui.canadian-ai.app",
+      "docs": "https://opentui.canadian-ai.app/docs",
+      "install": "npx shadcn@latest add https://opentui.canadian-ai.app/r/terminal.json",
+      "licence": "MIT",
+      "note": null,
+      "stack": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
+      "updated": "2026-12-15"
+    },
+    {
+      "slug": "sequence-flow",
+      "name": "Sequence Flow",
+      "kind": "standalone",
+      "status": "available",
+      "summary": {
+        "en": "Turns Mermaid sequence diagrams into interactive diagrams people can play step by step.",
+        "fr": "Transforme les diagrammes de séquence Mermaid en diagrammes interactifs à parcourir étape par étape."
+      },
+      "useCase": {
+        "en": "You have a sequence diagram in your documentation and want readers to follow it rather than decode it.",
+        "fr": "Vous avez un diagramme de séquence dans votre documentation et voulez que les gens le suivent au lieu de le déchiffrer."
+      },
+      "source": "https://github.com/canadian-ai/sequence-flow",
+      "demo": "https://sequence-flow.canadian-ai.app/",
+      "docs": "https://github.com/canadian-ai/sequence-flow#readme",
+      "install": "npx shadcn@latest add https://sequence-flow.canadian-ai.app/r/sequence-diagram.json",
+      "licence": "MIT",
+      "note": null,
+      "stack": [
+        "React",
+        "React Flow",
+        "TypeScript"
+      ],
+      "updated": "2026-11-17"
+    },
+    {
+      "slug": "girl",
+      "name": "GIRL",
+      "kind": "standalone",
+      "status": "available",
+      "summary": {
+        "en": "A command line tool that finds code worth refactoring and explains it to an AI coding agent.",
+        "fr": "Un outil en ligne de commande qui repère le code à remanier et l’explique à un agent de programmation."
+      },
+      "useCase": {
+        "en": "You let agents work on a codebase and want them to improve it in small, reviewable steps.",
+        "fr": "Vous laissez des agents travailler sur un projet et voulez qu’ils l’améliorent par petites étapes faciles à réviser."
+      },
+      "source": "https://github.com/canadian-ai/girl",
+      "demo": "https://girl.canadian-ai.ca/",
+      "docs": "https://github.com/canadian-ai/girl/tree/master/docs",
+      "install": "go install github.com/canadian-ai/girl/cmd/girl@latest",
+      "licence": "Apache-2.0",
+      "note": null,
+      "stack": [
+        "Go"
+      ],
+      "updated": "2026-12-09"
+    },
+    {
+      "slug": "favicon-generator",
+      "name": "Favicon Generator",
+      "kind": "standalone",
+      "status": "available",
+      "summary": {
+        "en": "Makes a full set of favicons from a logo or a few letters.",
+        "fr": "Crée un ensemble complet de favicons à partir d’un logo ou de quelques lettres."
+      },
+      "useCase": {
+        "en": "You are launching a site and need every icon size at once.",
+        "fr": "Vous lancez un site et avez besoin de toutes les tailles d’icône d’un coup."
+      },
+      "source": "https://github.com/canadian-ai/favicon-generator",
+      "demo": "https://favicon.canadian-ai.app/",
+      "docs": "https://github.com/canadian-ai/favicon-generator#readme",
+      "install": null,
+      "licence": "MIT",
+      "note": null,
+      "stack": [
+        "Next.js",
+        "React",
+        "TypeScript"
+      ],
+      "updated": "2026-12-24"
+    },
+    {
+      "slug": "v0-templates",
+      "name": "v0 Templates",
+      "kind": "standalone",
+      "status": "available",
+      "summary": {
+        "en": "Reusable templates and references for building web interfaces.",
+        "fr": "Des modèles et des références réutilisables pour créer des interfaces Web."
+      },
+      "useCase": {
+        "en": "You start a page with v0 and want something better than a blank prompt.",
+        "fr": "Vous commencez une page avec v0 et voulez mieux qu’une demande vide."
+      },
+      "source": "https://github.com/canadian-ai/v0-templates",
+      "demo": "https://v0-templates.vercel.app",
+      "docs": "https://github.com/canadian-ai/v0-templates#readme",
+      "install": null,
+      "licence": "MIT",
+      "note": null,
+      "stack": [
+        "HTML",
+        "JavaScript"
+      ],
+      "updated": "2026-10-30"
+    },
+    {
+      "slug": "agent-clean",
+      "name": "AgentClean",
+      "kind": "standalone",
+      "status": "available",
+      "summary": {
+        "en": "Shows the automated attribution lines in a Git history, and removes them if you ask.",
+        "fr": "Montre les mentions automatiques dans un historique Git, et les retire si vous le demandez."
+      },
+      "useCase": {
+        "en": "You want your commit history to list only the people who wrote it.",
+        "fr": "Vous voulez que votre historique ne nomme que les personnes qui l’ont écrit."
+      },
+      "source": "https://github.com/canadian-ai/agent-clean",
+      "demo": "https://agentclean.vercel.app",
+      "docs": "https://github.com/canadian-ai/agent-clean#readme",
+      "install": null,
+      "licence": null,
+      "note": null,
+      "stack": [
+        "Go",
+        "Python"
+      ],
+      "updated": "2026-11-27"
+    },
+    {
+      "slug": "og-image-generator",
+      "name": "OG Image Generator",
+      "kind": "standalone",
+      "status": "available",
+      "summary": {
+        "en": "Draws social preview images in the browser, without a server.",
+        "fr": "Dessine des images d’aperçu pour les réseaux sociaux dans le navigateur, sans serveur."
+      },
+      "useCase": {
+        "en": "You want a link to your page to show a proper picture when it is shared.",
+        "fr": "Vous voulez qu’un lien vers votre page affiche une belle image quand il est partagé."
+      },
+      "source": "https://github.com/canadian-ai/og-image-generator",
+      "demo": "https://og-image-video.vercel.app",
+      "docs": null,
+      "install": null,
+      "licence": null,
+      "note": null,
+      "stack": [
+        "Next.js",
+        "WebAssembly",
+        "TypeScript"
+      ],
+      "updated": "2026-11-03"
+    },
+    {
+      "slug": "archives",
+      "name": "Canadian AI Archives",
+      "kind": "standalone",
+      "status": "available",
+      "summary": {
+        "en": "The history of Canadian AI through its early research magazines.",
+        "fr": "L’histoire de l’IA canadienne à travers ses premières revues de recherche."
+      },
+      "useCase": {
+        "en": "You want to read what Canadian researchers were writing about AI decades ago.",
+        "fr": "Vous voulez lire ce que des chercheurs canadiens écrivaient sur l’IA il y a des décennies."
+      },
+      "source": "https://github.com/canadian-ai/archives",
+      "demo": "https://archives.canadian-ai.ca/",
+      "docs": "https://github.com/canadian-ai/archives#readme",
+      "install": null,
+      "licence": null,
+      "note": null,
+      "stack": [
+        "Next.js",
+        "React",
+        "TypeScript"
+      ],
+      "updated": "2026-11-21"
+    },
+    {
+      "slug": "bloodclip",
+      "name": "Bloodclip",
+      "kind": "standalone",
+      "status": "in-review",
+      "summary": {
+        "en": "Turns a long talk into short vertical clips with captions, and writes down every edit it made.",
+        "fr": "Transforme une longue présentation en courts extraits verticaux sous-titrés, et note chaque coupe effectuée."
+      },
+      "useCase": {
+        "en": "You have an interview or a talk and want clips from it, made on your own machine and easy to correct.",
+        "fr": "Vous avez une entrevue ou une présentation et voulez en tirer des extraits, sur votre propre machine et faciles à corriger."
+      },
+      "source": null,
+      "demo": null,
+      "docs": null,
+      "install": null,
+      "licence": null,
+      "note": null,
+      "stack": [
+        "Blood",
+        "Python",
+        "FFmpeg"
+      ],
+      "updated": "2026-12-29"
+    },
+    {
+      "slug": "blood-sigil",
+      "name": "Blood Sigil",
+      "kind": "experiment",
+      "status": "in-review",
+      "summary": {
+        "en": "Turns a configuration change into a plan you can check, or tells you why it cannot.",
+        "fr": "Transforme un changement de configuration en plan vérifiable, ou explique pourquoi c’est impossible."
+      },
+      "useCase": {
+        "en": "You want to see exactly what a change to a settings file will do before anybody applies it. It never applies anything itself.",
+        "fr": "Vous voulez voir exactement ce qu’un changement de configuration fera avant qu’on l’applique. L’outil n’applique jamais rien lui-même."
+      },
+      "source": null,
+      "demo": null,
+      "docs": null,
+      "install": null,
+      "licence": null,
+      "note": null,
+      "stack": [
+        "Blood",
+        "CUE"
+      ],
+      "updated": "2026-12-29"
+    },
+    {
+      "slug": "bloodwind",
+      "name": "Bloodwind",
+      "kind": "experiment",
+      "status": "planned",
+      "summary": {
+        "en": "An idea for a portable web framework and a simple way to deploy with it.",
+        "fr": "Une idée de cadriciel Web portable, avec une façon simple de déployer."
+      },
+      "useCase": {
+        "en": "Nothing to use yet. There is no code, only a direction we want to explore.",
+        "fr": "Rien à utiliser pour l’instant. Il n’y a pas de code, seulement une piste à explorer."
+      },
+      "source": null,
+      "demo": null,
+      "docs": null,
+      "install": null,
+      "licence": null,
+      "note": null,
+      "stack": [],
+      "updated": null
+    }
+  ]
+}

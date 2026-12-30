@@ -3,6 +3,7 @@ import { PaperPlaneStage } from "./stage";
 import { benchArt, LAYERS, momentArt, paperLevel } from "./scene";
 import { STEPS, STILL, stepAt } from "./crew";
 import { HEIGHT, WIDTH } from "./view";
+import { inFrench } from "./french";
 import { CaiLogo } from "@/components/component-library/starter-components/cai-logo";
 import "./paper-plane.css";
 
@@ -17,11 +18,12 @@ const BOX = `0 0 ${WIDTH} ${HEIGHT}`;
  * picture (the plane just after it is thrown), so there is something to see before any script runs and nothing moves
  * when it does: the animation carries on from that moment.
  */
-export function PaperPlane({ children }: { children?: ReactNode }) {
+export function PaperPlane({ lang = "en", children }: { lang?: "en" | "fr"; children?: ReactNode }) {
+  const say = lang === "fr" ? inFrench : String;
   return (
-    <PaperPlaneStage step={STEPS[stepAt(STILL)]!.text} mark={LOGO} footer={children}>
+    <PaperPlaneStage lang={lang} step={say(STEPS[stepAt(STILL)]!.text)} mark={LOGO} footer={children}>
       <svg viewBox={BOX} width={WIDTH} height={HEIGHT} aria-hidden="true" dangerouslySetInnerHTML={{ __html: BENCH }} />
-      <div data-pp-live="" className="pp-live" role="img" aria-label="Two small robotic arms fold a sheet of paper into a plane and throw it, then build a three-masted model ship.">
+      <div data-pp-live="" className="pp-live" role="img" aria-label={say("Two small robotic arms fold a sheet of paper into a plane and throw it, then build a three-masted model ship.")}>
         {LAYERS.map((layer) => (
           <svg key={layer} data-layer={layer} className="pp-layer" viewBox={BOX} width={WIDTH} height={HEIGHT} style={layer === "paper" ? { zIndex: paperLevel(STILL) } : undefined} dangerouslySetInnerHTML={{ __html: MOMENT[layer] }} />
         ))}
