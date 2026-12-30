@@ -1,17 +1,19 @@
-/** The bench the sheet is folded on, and the strings and DOM writes that draw a moment of the loop. */
-import { extrude, haloOf, iso, lineOnTop, planOutline, ring, slabOf, solidSvg, topTicks, type Plane, type Projection } from "../iso/iso-kit";
-import { drawPose, LENGTH, type Drawn, type Frame } from "./model";
-import { poseAt, toolAt, toolOnTop, type Tool } from "./timeline";
+/** The bench everything happens on, and the strings and DOM writes that draw a moment of the loop. */
+import { haloOf, iso, lineOnTop, planOutline, ring, slabOf, solidSvg, topTicks, type Point3 } from "../iso/iso-kit";
+import { kit, ropes, type Part } from "./boat";
+import { boatOffset, boatOut, DELIVERIES, handAt, offsetOf, planeInFront, RIGGING } from "./crew";
+import { drawPose, type Drawn, type Frame } from "./model";
+import { aim, ARM_DEFS, BASE, armArt, ArmPainter, standArt } from "./robot";
+import { FLOWN, poseAt, soft, span } from "./timeline";
+import { SUN, VIEW } from "./view";
 
-export const WIDTH = 640;
-export const HEIGHT = 500;
-const VIEW: Projection = { origin: [320, 306], scale: 1.7, azimuth: 45, elevation: 40 };
 const MAT = { x: -92, y: -88, w: 184, d: 176, r: 7 };
 const FRAME = { x: -84, y: -80, w: 168, d: 160, r: 0 };
 const RULER = { x: -83, y: -76, w: 15, d: 152, r: 1.4 };
 /** The sheet rests this far above the mat, so its shadow and the mat never fight. */
 const FLOOR = 0.25;
-export const MAT_TOP = planOutline(MAT, 0, VIEW);
+const MAT_TOP = planOutline(MAT, 0, VIEW);
+const FEET = [BASE.left, BASE.right].map(([x, y]) => haloOf({ x: x - 22, y: y - 22, w: 44, d: 44, r: 12 }, -8, 0, VIEW)).join("");
 
 /** Maps a flat mark (0 to `size`) onto the mat, reading along its front edge. */
 function onMat(x: number, y: number, size: number, box: number) {
@@ -35,7 +37,7 @@ export function benchArt(logo: string) {
   const outer = topTicks(RULER.y + 6, RULER.y + RULER.d - 4, 2.4, 4, RULER.x, 1.2, [1.8, 3.4], VIEW, "y");
   const screws = [ring(RULER.x + RULER.w / 2, RULER.y + RULER.d - 7, 2.1, 1.2, VIEW, 20), ring(-76 + 152, -72, 2.6, 0, VIEW, 20)];
   return [
-    `<filter id="pp-soft" x="-20%" y="-20%" width="140%" height="150%"><feGaussianBlur stdDeviation="11"/></filter><path class="pp-halo" filter="url(#pp-soft)" d="${haloOf(MAT, -10, 5, VIEW)}"/>`,
+    `<defs>${ARM_DEFS}</defs><filter id="pp-soft" x="-20%" y="-20%" width="140%" height="150%"><feGaussianBlur stdDeviation="11"/></filter><path class="pp-halo" filter="url(#pp-soft)" d="${haloOf(MAT, -10, 5, VIEW)}"/>`,
     `<g class="pp-mat">${solidSvg(slabOf(MAT, -4.5, 4.5, VIEW, 8, 0.9), { tone: "mid" })}`,
     `<path class="pp-grid" d="${grid}"/><path class="pp-grid pp-guide" d="${guides}"/>`,
     `<path class="pp-mark" d="${planOutline(FRAME, 0, VIEW)}"/><path class="pp-mark" d="${front.major}${side.major}"/><path class="pp-mark pp-minor" d="${front.minor}${side.minor}"/>`,
@@ -43,36 +45,9 @@ export function benchArt(logo: string) {
     `<path class="pp-cast" d="${slabOf({ ...RULER, x: RULER.x + 1.4, y: RULER.y - 0.8 }, 0, 0.2, VIEW, 3).fill}"/>`,
     `<g class="pp-steel">${solidSvg(slabOf(RULER, 0, 1.2, VIEW, 3, 0.3), { tone: "mid", crease: "none" })}`,
     `<path class="pp-ink" d="${inner.major}${outer.major}"/><path class="pp-ink pp-minor" d="${inner.minor}${outer.minor}"/><path class="pp-hole" d="${screws[0]}"/></g>`,
+    `<path class="pp-halo pp-foot" filter="url(#pp-soft)" d="${FEET}"/>${standArt("left")}${standArt("right")}`,
   ].join("");
 }
-
-/* The bone folder: a blunt tip that widens to a rounded handle. */
-const FOLDER: Plane[] = (() => {
-  const near: Plane[] = [];
-  for (let i = 0; i <= 6; i++) {
-    const a = (i / 6) * (Math.PI / 2);
-    near.push([1.5 - 1.5 * Math.cos(a), 1.5 * Math.sin(a)]);
-  }
-  near.push([12, 3.1], [26, 3.9]);
-  for (let i = 0; i <= 8; i++) {
-    const a = (i / 8) * (Math.PI / 2);
-    near.push([42 + 4 * Math.sin(a), 4.1 * Math.cos(a)]);
-  }
-  return [...near, ...near.slice(0, -1).reverse().map(([a, b]): Plane => [a, -b])].filter((p, i, all) => i === 0 || Math.hypot(p[0] - all[i - 1]![0], p[1] - all[i - 1]![1]) > 1e-3);
-})();
-function folderAt({ tip, angle, lift }: Tool, resting: boolean) {
-  const [c, s] = [Math.cos(angle), Math.sin(angle)];
-  const plan = FOLDER.map(([a, b]): Plane => [tip[0] + a * c - b * s, LENGTH / 2 - (tip[1] + a * s + b * c)]);
-  const z = resting ? 0 : 1.1 + lift;
-  const solid = extrude(plan, z, 1.7, VIEW, { bevel: 0.5 });
-  const spread = lift * 0.55;
-  const shadow = plan.map(([x, y]) => iso([x + 1 + spread, y - 0.6 - spread * 0.5, resting ? 0 : 0.9], VIEW)).map(([x, y], i) => `${i ? "L" : "M"}${x.toFixed(1)} ${y.toFixed(1)}`).join("") + "Z";
-  return { solid, shadow };
-}
-const folderSvg = (t: number) => {
-  const { solid, shadow } = folderAt(toolAt(t), !toolOnTop(t));
-  return `<path class="pp-cast" d="${shadow}"/><path class="pp-tool-side" d="${solid.fill}"/><path class="pp-tool-top" d="${solid.top}"/><path class="pp-tool-edge" d="${solid.outline}${solid.bevel ?? ""}"/>`;
-};
 
 /* Paper in light and shade: brand mint to white. */
 const RAMP = (() => {
@@ -98,21 +73,29 @@ const shade = (height: number) => {
   return { soft: (2 + 9 * up).toFixed(1), strength: (0.3 - 0.17 * up).toFixed(3) };
 };
 
-/** One moment as markup, in the layer order `Painter` keeps up to date. */
-export function momentArt(t: number, id: string) {
-  const frame = frameAt(t);
-  const { soft, strength } = shade(frame.height);
-  const above = toolOnTop(t);
-  return [
-    `<clipPath id="${id}-mat"><path d="${MAT_TOP}"/></clipPath><clipPath id="${id}-sheet"><path data-pp="sheet" d="${frame.sheet}"/></clipPath>`,
-    `<g clip-path="url(#${id}-mat)"><g data-pp="wide" class="pp-shadow" opacity="${strength}" stroke-width="${soft}"><path d="${frame.ground}"/></g><g data-pp="core" class="pp-shadow" opacity="${strength}"><path d="${frame.ground}"/></g></g>`,
-    `<g data-pp="low">${above ? "" : folderSvg(t)}</g>`,
-    `<g data-pp="under" class="pp-paper">${frame.parts.slice(0, frame.split).map(partSvg).join("")}</g>`,
-    `<g clip-path="url(#${id}-sheet)"><path data-pp="drop" class="pp-drop" d="${frame.onSheet}"/></g>`,
-    `<g data-pp="over" class="pp-paper">${frame.parts.slice(frame.split).map(partSvg).join("")}</g>`,
-    `<g data-pp="high">${above ? folderSvg(t) : ""}</g>`,
-  ].join("");
+/* The arms' shadow is one soft line through their joints. */
+const armShade = (t: number) => (["left", "right"] as const).map((side) => aim(side, handAt(side, t)).joints
+  .map(([x, y, z], i) => { const [u, v] = iso([x - (SUN[0] / SUN[2]) * z, y - (SUN[1] / SUN[2]) * z, 0], VIEW); return `${i ? "L" : "M"}${u.toFixed(1)} ${v.toFixed(1)}`; }).join("")).join("");
+const NOTHING: Frame = { parts: [], ground: "", onSheet: "", sheet: "", split: 0, height: 0 };
+const paperAt = (t: number) => (t < FLOWN ? frameAt(t) : NOTHING);
+
+export const LAYERS = ["ground", "paper", "right", "boat", "left"] as const;
+export type Layer = (typeof LAYERS)[number];
+/** One moment as markup, layer by layer, in the shape `Painter` keeps up to date. The boat is only ever drawn live. */
+export function momentArt(t: number, id: string): Record<Layer, string> {
+  const frame = paperAt(t);
+  const { soft: blur, strength } = shade(frame.height);
+  const arms = armShade(t);
+  return {
+    ground: `<clipPath id="${id}-mat"><path d="${MAT_TOP}"/></clipPath><g clip-path="url(#${id}-mat)"><path data-pp="arms" class="pp-reach" d="${arms}"/><g data-pp="boat" class="pp-shadow" opacity=".3"></g><g data-pp="wide" class="pp-shadow" opacity="${strength}" stroke-width="${blur}"><path d="${frame.ground}"/></g><g data-pp="core" class="pp-shadow" opacity="${strength}"><path d="${frame.ground}"/></g></g>`,
+    paper: `<clipPath id="${id}-sheet"><path data-pp="sheet" d="${frame.sheet}"/></clipPath><g data-pp="under" class="pp-paper">${frame.parts.slice(0, frame.split).map(partSvg).join("")}</g><g clip-path="url(#${id}-sheet)"><path data-pp="reach" class="pp-reach" d="${arms}"/><path data-pp="drop" class="pp-drop" d="${frame.onSheet}"/></g><g data-pp="over" class="pp-paper">${frame.parts.slice(frame.split).map(partSvg).join("")}</g>`,
+    right: armArt("right", handAt("right", t)),
+    boat: "",
+    left: armArt("left", handAt("left", t)),
+  };
 }
+/** The plane passes in front of the arms once it is thrown; until then the arms work over it. */
+export const paperLevel = (t: number) => (planeInFront(t) ? "1" : "0");
 
 const NS = "http://www.w3.org/2000/svg";
 /** A row of paths that is rewritten in place; only attributes that changed are touched. */
@@ -151,33 +134,125 @@ class Row {
   }
 }
 
+/* A slide in space is a slide on screen; its shadow slides along the mat. */
+const slide = ([x, y, z]: Point3) => { const [a, b] = [iso([x, y, z], VIEW), iso([0, 0, 0], VIEW)]; return `translate(${(a[0] - b[0]).toFixed(1)} ${(a[1] - b[1]).toFixed(1)})`; };
+const slideShade = ([x, y, z]: Point3) => slide([x - (SUN[0] / SUN[2]) * z, y - (SUN[1] / SUN[2]) * z, 0]);
+
+/** Puts the boat's parts where the arms have got to with them. Each is drawn the first time it is picked up. */
+class Boat {
+  private parts: { part: Part; load: (typeof DELIVERIES)[number]; art: SVGGElement; shade: SVGPathElement; at: string; drawn: boolean; front: boolean }[];
+  private ropes: SVGPathElement[] = [];
+  private lines: SVGGElement[];
+  private whole = document.createElementNS(NS, "g");
+  private last = "";
+  private tied = -1;
+  constructor(layer: Element, private shades: Element, mark: string) {
+    const group = () => document.createElementNS(NS, "g");
+    this.whole.setAttribute("class", "boat");
+    this.lines = [group(), group()];
+    this.parts = kit(mark).map((part) => {
+      const [art, shade] = [group(), document.createElementNS(NS, "path")];
+      art.style.display = shade.style.display = "none";
+      return { part, load: DELIVERIES.find((load) => load.id === part.id)!, art, shade, at: "", drawn: false, front: false };
+    });
+    this.whole.append(this.lines[0]!, ...this.parts.map(({ art }) => art), this.lines[1]!);
+    layer.replaceChildren(this.whole);
+    shades.replaceChildren(...this.parts.map(({ shade }) => shade));
+  }
+  draw(t: number) {
+    for (const [i, piece] of this.parts.entries()) {
+      const offset = offsetOf(piece.load, t);
+      /* The left arm brings its parts round the near side of the boat, so they pass in front until they hover in place. */
+      const front = piece.load.side === "left" && t >= piece.load.picked && t < piece.load.placed - 0.3;
+      if (front !== piece.front) {
+        piece.front = front;
+        this.whole.insertBefore(piece.art, front ? null : this.parts[i + 1]?.art ?? this.lines[1]!);
+      }
+      const at = offset ? slide(offset) : "";
+      if (at === piece.at) continue;
+      if (offset && !piece.drawn) {
+        piece.drawn = true;
+        piece.art.innerHTML = piece.part.art();
+        piece.shade.setAttribute("d", piece.part.shade());
+      }
+      if (!offset || !piece.at) piece.art.style.display = piece.shade.style.display = offset ? "" : "none";
+      piece.at = at;
+      if (!offset) continue;
+      piece.art.setAttribute("transform", at);
+      piece.shade.setAttribute("transform", slideShade(offset));
+    }
+    const offset = boatOffset(t);
+    const moved = slide(offset);
+    if (moved !== this.last) {
+      this.last = moved;
+      this.whole.setAttribute("transform", moved);
+      this.shades.setAttribute("transform", slideShade(offset));
+    }
+    const tied = boatOut(t) ? span(t, ...RIGGING) : 0;
+    if (tied === this.tied) return;
+    this.tied = tied;
+    if (tied && !this.ropes.length) {
+      const { far, near } = ropes();
+      this.lines[0]!.innerHTML = far;
+      this.lines[1]!.innerHTML = near;
+      this.ropes = this.lines.flatMap((group) => [...group.querySelectorAll("path")]);
+    }
+    this.ropes.forEach((rope, i) => {
+      const start = (i / this.ropes.length) * 0.6;
+      rope.style.strokeDashoffset = (1 - soft(span(tied, start, start + 0.4))).toFixed(3);
+      rope.style.display = tied > start ? "" : "none";
+    });
+  }
+}
+
 /** Takes over the markup of `momentArt` and redraws it at any time of the loop. */
 export class Painter {
-  private at = (name: string) => this.root.querySelector(`[data-pp="${name}"]`)!;
+  private paper: SVGElement;
   private sheet: Element;
   private drop: Element;
   private wide: Element;
   private core: Element;
-  private rows: Record<"low" | "under" | "over" | "high", Row>;
-  constructor(private root: SVGElement) {
-    this.sheet = this.at("sheet");
-    this.drop = this.at("drop");
-    this.wide = this.at("wide");
-    this.core = this.at("core");
-    this.rows = { low: new Row(this.at("low")), under: new Row(this.at("under")), over: new Row(this.at("over")), high: new Row(this.at("high")) };
+  private shades: Element[];
+  private rows: Record<"under" | "over", Row>;
+  private arms: [ArmPainter, ArmPainter];
+  private boat: Boat;
+  private blank = false;
+  /** `mark` is the brand mark's path, for the sail. */
+  constructor(root: Element, mark: string) {
+    const layer = (name: Layer) => root.querySelector<SVGElement>(`[data-layer="${name}"]`)!;
+    const at = (name: string) => root.querySelector(`[data-pp="${name}"]`)!;
+    this.paper = layer("paper");
+    this.sheet = at("sheet");
+    this.drop = at("drop");
+    this.wide = at("wide");
+    this.core = at("core");
+    this.shades = [at("arms"), at("reach")];
+    this.rows = { under: new Row(at("under")), over: new Row(at("over")) };
+    this.arms = [new ArmPainter(layer("left"), "left"), new ArmPainter(layer("right"), "right")];
+    this.boat = new Boat(layer("boat"), at("boat"), mark);
   }
   draw(t: number) {
-    const frame = frameAt(t);
-    const { soft, strength } = shade(frame.height);
+    this.arms[0].draw(handAt("left", t));
+    this.arms[1].draw(handAt("right", t));
+    const reach = armShade(t);
+    for (const path of this.shades) path.setAttribute("d", reach);
+    this.boat.draw(t);
+    const level = paperLevel(t);
+    if (this.paper.style.zIndex !== level) this.paper.style.zIndex = level;
+    if (t >= FLOWN && this.blank) return;
+    this.blank = t >= FLOWN;
+    const frame = paperAt(t);
+    const { soft: blur, strength } = shade(frame.height);
     this.sheet.setAttribute("d", frame.sheet);
     this.drop.setAttribute("d", frame.onSheet);
     this.wide.setAttribute("opacity", strength);
-    this.wide.setAttribute("stroke-width", soft);
+    this.wide.setAttribute("stroke-width", blur);
     this.core.setAttribute("opacity", strength);
     this.wide.firstElementChild!.setAttribute("d", frame.ground);
     this.core.firstElementChild!.setAttribute("d", frame.ground);
-    const { low, under, over, high } = this.rows;
-    for (const row of [low, under, over, high]) row.begin();
+    const { under, over } = this.rows;
+    under.begin();
+    over.begin();
     frame.parts.forEach((part, index) => {
       const row = index < frame.split ? under : over;
       const color = paper(part.light);
@@ -185,13 +260,7 @@ export class Painter {
       if (part.crease) row.add({ class: "pp-crease", d: part.crease, fill: "none", stroke: "" });
       if (part.rim) row.add({ class: "pp-rim", d: part.rim, fill: "none", stroke: "" });
     });
-    const top = toolOnTop(t);
-    const { solid, shadow } = folderAt(toolAt(t), !top);
-    const tool = top ? high : low;
-    tool.add({ class: "pp-cast", d: shadow });
-    tool.add({ class: "pp-tool-side", d: solid.fill });
-    tool.add({ class: "pp-tool-top", d: solid.top });
-    tool.add({ class: "pp-tool-edge", d: solid.outline + (solid.bevel ?? "") });
-    for (const row of [low, under, over, high]) row.end();
+    under.end();
+    over.end();
   }
 }

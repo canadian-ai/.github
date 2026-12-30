@@ -3,7 +3,7 @@ import { useEffect, useRef, useState, type ReactNode } from "react";
 import { Pause, Play } from "lucide-react";
 
 /** Runs the loop while it is on screen. People who ask for less motion get the still, and can press play. */
-export function PaperPlaneStage({ step, footer, children }: { step: string; footer?: ReactNode; children: ReactNode }) {
+export function PaperPlaneStage({ step, mark, footer, children }: { step: string; mark: string; footer?: ReactNode; children: ReactNode }) {
   const stage = useRef<HTMLDivElement>(null);
   const words = useRef<HTMLParagraphElement>(null);
   const clock = useRef<number | null>(null);
@@ -21,10 +21,10 @@ export function PaperPlaneStage({ step, footer, children }: { step: string; foot
     let frame = 0;
     let gone = false;
     let watch: IntersectionObserver | undefined;
-    void Promise.all([import("./scene"), import("./timeline")]).then(([{ Painter }, { LOOP, STEPS, STILL, stepAt }]) => {
-      const svg = root.querySelector<SVGElement>("[data-pp-live]");
-      if (gone || !svg) return;
-      const painter = new Painter(svg);
+    void Promise.all([import("./scene"), import("./crew")]).then(([{ Painter }, { LOOP, STEPS, STILL, stepAt }]) => {
+      const live = root.querySelector("[data-pp-live]");
+      if (gone || !live) return;
+      const painter = new Painter(live, mark);
       let last = 0;
       const tick = (now: number) => {
         const passed = last ? Math.min((now - last) / 1000, 0.1) : 0;
@@ -49,7 +49,7 @@ export function PaperPlaneStage({ step, footer, children }: { step: string; foot
       cancelAnimationFrame(frame);
       watch?.disconnect();
     };
-  }, [playing]);
+  }, [playing, mark]);
 
   return (
     <div ref={stage} className="relative isolate overflow-hidden border-y border-border bg-[var(--cai-color-surface-primary-weakest)] dark:bg-card sm:border-x">
@@ -58,7 +58,7 @@ export function PaperPlaneStage({ step, footer, children }: { step: string; foot
         <button
           type="button"
           className="grid size-11 place-items-center text-muted-foreground transition-colors hover:text-foreground"
-          aria-label={playing ? "Pause the paper plane" : "Play the paper plane"}
+          aria-label={playing ? "Pause the robotic arms" : "Play the robotic arms"}
           onClick={() => {
             asked.current = true;
             setPlaying(!playing);

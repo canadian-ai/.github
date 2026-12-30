@@ -1,9 +1,10 @@
-/* The paper plane in the hero. Colours are the site's own tokens; the bench keeps its materials in the dark. */
+/* The bench in the hero: two arms, a paper plane and a model ship. Colours are the site's own tokens; the bench keeps its materials in the dark. */
 .pp{--pp-deep:var(--cai-color-border-action-hover);--pp-steel:var(--cai-color-surface-container-high);--pp-steel-side:var(--cai-color-surface-container-highest);--pp-halo:var(--cai-color-surface-action-pressed)}
 .dark .pp{--pp-steel:var(--cai-color-surface-container-highest);--pp-steel-side:var(--cai-color-surface-invert-weak);--pp-halo:var(--cai-color-surface-invert-strong)}
 .pp{position:relative}
+.pp-live{position:absolute;inset:0;isolation:isolate}
 .pp svg{display:block;width:100%;height:auto;overflow:visible}
-.pp-live{position:absolute;inset:0;will-change:transform}
+.pp-layer{position:absolute;inset:0;will-change:transform}
 .pp path{vector-effect:non-scaling-stroke}
 .pp .iso-line{fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:.7}
 .pp-halo{fill:var(--pp-halo);opacity:.42}
@@ -26,10 +27,45 @@
 .pp-cast{fill:var(--pp-deep);opacity:.38;stroke:none}
 .pp-shadow path{fill:var(--pp-deep);stroke:var(--pp-deep);stroke-linejoin:round;stroke-width:inherit}
 .pp-shadow[data-pp="core"] path{stroke:none}
+.pp .pp-reach{fill:none;stroke:var(--pp-deep);stroke-width:13;stroke-linecap:round;stroke-linejoin:round;vector-effect:none;opacity:.3}
+.pp [data-pp="reach"]{stroke:var(--cai-color-surface-action-pressed);opacity:.16}
+.pp-foot{opacity:.3}
 .pp-drop{fill:var(--cai-color-surface-action-pressed);opacity:.24}
 .pp-paper path{stroke-width:1;stroke-linejoin:round}
 .pp-paper .pp-crease{fill:none;stroke:var(--cai-color-text-primary-medium);stroke-width:.6;opacity:.6}
 .pp-paper .pp-rim{fill:none;stroke:var(--cai-color-surface-action-hover);stroke-width:.8;stroke-linecap:round}
-.pp-tool-side{fill:var(--cai-color-text-primary-medium)}
-.pp-tool-top{fill:var(--cai-color-surface-primary-weak)}
-.pp-tool-edge{fill:none;stroke:var(--cai-color-surface-action-pressed);stroke-width:.7}
+/* The arms: anodised brackets in the brand green, black servos, steel screws. */
+.pp{--arm-black:var(--cai-color-surface-invert-strong);--arm-black-lit:var(--cai-color-surface-invert-medium);--arm-line:var(--cai-color-surface-invert-weak);--arm-screw:var(--cai-color-border-neutral-weak)}
+.dark .pp{--arm-black:var(--cai-color-surface-container-medium);--arm-black-lit:var(--cai-color-surface-container-high);--arm-line:var(--cai-color-border-neutral-strong);--arm-screw:var(--cai-color-surface-primary-weak)}
+.arm-metal{fill:var(--cai-color-surface-action);stroke:var(--cai-color-surface-action-pressed);stroke-width:.7;stroke-linejoin:round}
+.arm-web{fill:var(--cai-color-surface-action-hover)}
+.arm-side,.arm-inside{fill:var(--cai-color-surface-action-pressed);stroke:var(--cai-color-surface-action-pressed);stroke-width:.7}
+.arm-shine{fill:none;stroke:var(--cai-color-surface-primary-weak);stroke-width:.8;opacity:.55}
+.arm-hole{fill:var(--cai-color-surface-action-pressed)}
+.arm-screw{fill:var(--arm-screw);stroke:var(--arm-black);stroke-width:.4}
+.arm-black,.arm-claw,.arm-gear,.arm-rubber{fill:var(--arm-black);stroke:var(--arm-line);stroke-width:.6;stroke-linejoin:round}
+.arm-top{fill:var(--arm-black-lit)}
+.arm-gear{fill:var(--arm-black-lit)}
+.arm-glint{fill:none;stroke:var(--arm-line);stroke-width:.7;opacity:.8}
+.arm-tube{fill:url(#pp-tube);stroke:var(--arm-line);stroke-width:.5}
+.arm-stop-a{stop-color:var(--arm-black)}
+.arm-stop-b{stop-color:var(--arm-line)}
+.arm-cup{fill:var(--cai-color-surface-primary-weak);stroke:var(--cai-color-text-primary-medium);stroke-width:.6;opacity:.5}
+.arm-line{fill:none;stroke:var(--cai-color-surface-action-pressed);stroke-width:.6}
+.arm-post{fill:var(--cai-color-surface-container-highest)}
+.arm-groove{fill:none;stroke:var(--cai-color-surface-action-pressed);stroke-width:1}
+/* The boat. Its parts carry their own light and shade; these are the lines drawn on them. */
+.pp .boat path{stroke-width:.6;stroke-linejoin:round}
+.pp .boat .boat-seam{fill:none;stroke:var(--cai-color-surface-action-pressed);stroke-width:.5;opacity:.45}
+.pp .boat .boat-rib{fill:var(--cai-color-surface-primary-weak);stroke:var(--cai-color-text-primary-medium)}
+.pp .boat .boat-lid{fill:none;stroke:var(--cai-color-surface-action);stroke-width:1.4}
+.pp .boat .boat-pane{fill:var(--cai-color-surface-action-pressed)}
+.pp .boat .boat-post,.pp .boat .boat-rail{fill:none;stroke:var(--cai-color-surface-action);stroke-width:1}
+.pp .boat .boat-stitch{fill:none;stroke:var(--cai-color-text-primary-medium);stroke-width:.4;opacity:.4}
+.pp .boat .boat-hem{fill:none;stroke:var(--cai-color-text-primary-medium);stroke-width:.7}
+.pp .boat .boat-flag{fill:var(--cai-color-surface-action);stroke:var(--cai-color-surface-action-pressed)}
+.pp .boat .boat-mark{fill:var(--cai-color-surface-action);stroke:none}
+.pp .boat .boat-rope{fill:none;stroke:var(--cai-color-surface-invert-weak);stroke-width:.8;stroke-dasharray:1;vector-effect:none}
+.dark .pp .arm-claw,.dark .pp .arm-rubber{fill:var(--arm-black-lit)}
+.dark .pp .arm-gear{fill:var(--arm-black)}
+.dark .pp .arm-stop-b{stop-color:var(--cai-color-surface-invert-weak)}

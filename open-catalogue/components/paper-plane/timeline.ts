@@ -1,42 +1,29 @@
 /**
- * One loop, in seconds: a sheet lands on the mat, is creased and folded into a dart, and flies off.
+ * The plane's half of the loop, in seconds: a sheet is pulled onto the mat, creased and folded into a dart, and flies off.
  * Everything here is a pure function of time, so the page, the still picture and the checks all see the same thing.
  */
-import { FLAT, HOME, LENGTH, PRESSED, type Fold, type Placement, type Pose } from "./model";
+import { FLAT, HOME, PRESSED, type Fold, type Placement, type Pose } from "./model";
 
 const DEG = Math.PI / 180;
-const clamp = (x: number) => Math.max(0, Math.min(1, x));
-const span = (t: number, from: number, to: number) => clamp((t - from) / (to - from));
-const soft = (x: number) => x * x * (3 - 2 * x);
+export const clamp = (x: number) => Math.max(0, Math.min(1, x));
+export const span = (t: number, from: number, to: number) => clamp((t - from) / (to - from));
+export const soft = (x: number) => x * x * (3 - 2 * x);
 const softer = (x: number) => x * x * x * (x * (6 * x - 15) + 10);
-const landing = (x: number) => 1 - Math.pow(1 - x, 3);
-const mix = (a: number, b: number, x: number) => a + (b - a) * x;
+export const mix = (a: number, b: number, x: number) => a + (b - a) * x;
 
 /* When each fold starts and ends. The last third of a fold is the crease being pressed. */
-const CENTRE = [0.95, 2.35] as const;
-const REOPEN = [2.35, 3.2] as const;
-const CORNERS = [[3.15, 4.45], [3.95, 5.25]] as const;
-const EDGES = [[5.2, 6.6], [6.05, 7.45]] as const;
-const BODY = [7.6, 8.65] as const;
-const WINGS = [[8.5, 9.6], [8.75, 9.85]] as const;
-const OPEN = [9.8, 10.55] as const;
-const LAUNCH = 10.6;
-const GONE = 16;
-export const LOOP = 15.7;
-/** The moment shown before the script runs, and to anyone who asks for less motion. */
-export const STILL = 11.72;
-
-/** The steps, for the words beside the drawing. */
-export const STEPS: { from: number; text: string }[] = [
-  { from: 0, text: "One sheet of paper" },
-  { from: CENTRE[0], text: "Crease the centre" },
-  { from: CORNERS[0][0], text: "Corners to the centre" },
-  { from: EDGES[0][0], text: "Edges to the centre" },
-  { from: BODY[0], text: "Fold in half" },
-  { from: WINGS[0][0], text: "Wings down" },
-  { from: LAUNCH - 0.1, text: "Let it fly" },
-];
-export const stepAt = (t: number) => STEPS.reduce((now, step, index) => (t >= step.from ? index : now), 0);
+export const CENTRE = [1.35, 2.75] as const;
+export const REOPEN = [2.8, 3.6] as const;
+export const CORNERS = [[3.85, 5.45], [4.25, 5.85]] as const;
+export const EDGES = [[6.0, 7.6], [6.4, 8.0]] as const;
+export const BODY = [8.3, 9.3] as const;
+export const WINGS = [[9.2, 10.3], [9.4, 10.5]] as const;
+export const OPEN = [10.45, 11.15] as const;
+export const LAUNCH = 11.5;
+const GONE = 16.6;
+/** Out of sight from here on. */
+export const FLOWN = 16.1;
+const FED = 1.2;
 
 /** Roll the paper over, then press the crease flat. */
 function over(t: number, [from, to]: readonly [number, number], curl: number): Fold {
@@ -63,8 +50,8 @@ function wing(t: number, [from, to]: readonly [number, number]): Fold {
 
 /* The flight: once round over the mat, banking left, then away to the upper right. (u, v, w) from the mat's centre. */
 const ROUTE: [number, number, number][] = [
-  [0, 0, 0], [2, 46, 22], [-22, 76, 34], [-68, 56, 36], [-88, -4, 38], [-58, -62, 40],
-  [6, -80, 42], [58, -40, 48], [78, 40, 66], [90, 150, 104], [98, 290, 156],
+  [0, 0, 0], [2, 42, 26], [-12, 70, 46], [-40, 62, 60], [-52, 14, 62], [-36, -42, 56],
+  [10, -66, 52], [44, -34, 58], [42, 34, 84], [16, 140, 126], [-10, 285, 176],
 ];
 const SAMPLES = 400;
 const PATH = (() => {
@@ -136,11 +123,12 @@ function flight(t: number): Placement {
   };
 }
 
-/** The pose at `t` seconds into the loop. */
+/** The paper at `t` seconds into the loop. */
 export function poseAt(t: number): Pose {
   const reopening = t >= REOPEN[0];
   const centre: Fold = reopening ? (t >= REOPEN[1] ? FLAT : { fold: Math.PI * (1 - softer(span(t, ...REOPEN))), curl: 26 * Math.sin(Math.PI * span(t, ...REOPEN)) }) : over(t, CENTRE, 40);
-  const arrive = landing(span(t, 0, 0.9));
+  const arrive = span(t, 0, FED);
+  const away = 235 * (1 - arrive) * (1 - arrive) * (1 + 0.4 * arrive);
   const open = soft(span(t, ...OPEN));
   return {
     centre,
@@ -149,43 +137,6 @@ export function poseAt(t: number): Pose {
     body: t >= BODY[0] ? Math.max(1e-4, mix(BODY_SHUT * softer(span(t, ...BODY)), BODY_OPEN, open)) : 0,
     wing: [wing(t, WINGS[0]), wing(t, WINGS[1])],
     marked: { centre: reopening },
-    place: t < 0.9 ? { at: [0, -250 * (1 - arrive), 5 * (1 - arrive)], yaw: 0, pitch: 0, roll: 0 } : flight(t),
+    place: t < FED ? { at: [0, -away, 3 * (1 - arrive)], yaw: 0, pitch: 0, roll: 0 } : flight(t),
   };
 }
-
-/** The bone folder that presses each crease: where its tip is, which way its handle points, how far it is off the paper. */
-export interface Tool {
-  tip: [number, number];
-  angle: number;
-  lift: number;
-}
-const REST: Tool = { tip: [73, 44], angle: 90 * DEG, lift: 0 };
-type Stroke = { from: number; to: number; a: [number, number]; b: [number, number]; angle: number };
-const press = ([from, to]: readonly [number, number]) => ({ from: mix(from, to, 0.63), to: mix(from, to, 0.985) });
-const S = LENGTH - 50;
-const STROKES: Stroke[] = [
-  { ...press(CENTRE), a: [0, LENGTH - 8], b: [0, 6], angle: 14 * DEG },
-  { ...press(CORNERS[0]), a: [6, LENGTH - 6], b: [47, S + 3], angle: 52 * DEG },
-  { ...press(CORNERS[1]), a: [-6, LENGTH - 6], b: [-47, S + 3], angle: 128 * DEG },
-  { ...press(EDGES[0]), a: [4, LENGTH - 10], b: [47, LENGTH - 113], angle: 30 * DEG },
-  { ...press(EDGES[1]), a: [-4, LENGTH - 10], b: [-47, LENGTH - 113], angle: 150 * DEG },
-];
-export const toolAt = (t: number): Tool => {
-  const stops: { t: number; tool: Tool }[] = [{ t: STROKES[0]!.from - 0.6, tool: REST }];
-  for (const stroke of STROKES) stops.push({ t: stroke.from, tool: { tip: stroke.a, angle: stroke.angle, lift: 0 } }, { t: stroke.to, tool: { tip: stroke.b, angle: stroke.angle, lift: 0 } });
-  stops.push({ t: STROKES[STROKES.length - 1]!.to + 0.6, tool: REST });
-  if (t <= stops[0]!.t || t >= stops[stops.length - 1]!.t) return REST;
-  const next = stops.findIndex((stop) => stop.t > t);
-  const a = stops[next - 1]!;
-  const b = stops[next]!;
-  const raw = span(t, a.t, b.t);
-  const x = soft(raw);
-  const pressing = next % 2 === 0;
-  return {
-    tip: [mix(a.tool.tip[0], b.tool.tip[0], x), mix(a.tool.tip[1], b.tool.tip[1], x)],
-    angle: mix(a.tool.angle, b.tool.angle, x),
-    lift: pressing ? 0 : 16 * Math.sin(Math.PI * raw),
-  };
-};
-/** While the sheet is flat the folder is above it; after that it lies on the mat, below the plane. */
-export const toolOnTop = (t: number) => t > STROKES[0]!.from - 0.6 && t < STROKES[STROKES.length - 1]!.to + 0.6;
