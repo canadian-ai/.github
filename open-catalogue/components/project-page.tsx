@@ -5,10 +5,11 @@ import { pageMetadata } from "@/components/document";
 import { LivePreview } from "@/components/live-preview";
 import { SiteFrame } from "@/components/site-frame";
 import { StatusBadge } from "@/components/status-badge";
-import { projectData, StructuredData } from "@/components/structured-data";
+import { StructuredData } from "@/components/structured-data";
 import { Button } from "@/components/ui/button";
 import { demoFor, entries, type Entry, type Lang, previewFor } from "@/lib/catalogue";
 import { copy, day, kinds, paths, statuses } from "@/lib/copy";
+import { projectData } from "@/lib/structured-data";
 
 export const projectMetadata = (lang: Lang, entry: Entry): Metadata => pageMetadata(lang, paths.project(entry.slug), `${entry.name} · Canadian AI Open`, entry.summary[lang], entry.slug);
 

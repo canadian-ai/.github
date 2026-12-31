@@ -1,6 +1,6 @@
 import { expect, test } from "bun:test";
 import { demoFor, entries, type Entry, find, KINDS, previewFor, problems, STATUSES } from "../lib/catalogue";
-import { homeData, projectData } from "../components/structured-data";
+import { homeData, projectData } from "../lib/structured-data";
 import { copy, kinds, paths, statuses } from "../lib/copy";
 import schema from "../public/catalogue.schema.json";
 import manifest from "../public/catalogue.json";
