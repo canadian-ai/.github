@@ -5,7 +5,7 @@ import { StatusBadge } from "@/components/status-badge";
 import { Button } from "@/components/ui/button";
 import { Card, CardDescription, CardFooter, CardHeader, CardTitle } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
-import { demoFor, entries, type Entry, KINDS, type Lang, type Status, STATUSES } from "@/lib/catalogue";
+import { demoFor, entries, type Entry, KINDS, type Lang, previewFor, type Status, STATUSES } from "@/lib/catalogue";
 import { copy, kinds, paths, statuses } from "@/lib/copy";
 
 const plain = (text: string) => text.toLowerCase().normalize("NFD").replace(/\p{M}/gu, "");
@@ -81,7 +81,7 @@ function Item({ entry, lang }: { entry: Entry; lang: Lang }) {
         <div className="mt-auto hidden items-center justify-between gap-2 pt-5 sm:flex">
           <span className="relative flex gap-1">
             {entry.source && <Button variant="outline" size="sm" asChild><a aria-label={`${t.source}: ${entry.name}`} href={entry.source}><Github />{t.source}</a></Button>}
-            {entry.demo && <Button variant={entry.source ? "ghost" : "outline"} size="sm" asChild><a aria-label={`${t.demo}: ${entry.name}`} href={demoFor(entry, lang)!}>{t.demo}<ArrowUpRight className="size-3.5" /></a></Button>}
+            {entry.demo && <Button variant={entry.source ? "ghost" : "outline"} size="sm" asChild><a aria-label={`${t.demo}: ${entry.name}`} href={previewFor(entry, lang) ? `${paths.project(entry.slug)[lang]}#preview` : demoFor(entry, lang)!}>{t.demo}{!previewFor(entry, lang) && <ArrowUpRight className="size-3.5" />}</a></Button>}
           </span>
           {entry.status === "available" && <span className="text-xs text-muted-foreground">{entry.licence ?? t.noLicence}</span>}
         </div>

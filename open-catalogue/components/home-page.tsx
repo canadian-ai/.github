@@ -2,9 +2,12 @@ import { ArrowDown, ArrowUpRight } from "lucide-react";
 import { Catalogue } from "@/components/catalogue";
 import { PaperPlane } from "@/components/paper-plane/paper-plane";
 import { SiteFrame } from "@/components/site-frame";
+import { Spotlight } from "@/components/spotlight";
+import { StructuredData } from "@/components/structured-data";
 import { Button } from "@/components/ui/button";
 import { entries, type Lang } from "@/lib/catalogue";
 import { copy, paths } from "@/lib/copy";
+import { homeData } from "@/lib/structured-data";
 
 export function HomePage({ lang }: { lang: Lang }) {
   const t = copy[lang];
@@ -36,7 +39,9 @@ export function HomePage({ lang }: { lang: Lang }) {
             </PaperPlane>
           </div>
         </section>
+        <Spotlight lang={lang} />
         <Catalogue lang={lang} />
+        <StructuredData data={homeData(lang)} />
       </main>
     </SiteFrame>
   );

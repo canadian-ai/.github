@@ -30,7 +30,13 @@ export const STATUSES: Status[] = ["available", "in-review", "planned"];
 export const entries = manifest.entries as Entry[];
 export const checked = manifest.checked;
 /** A demo with an English and a French address opens in the visitor's language. */
-export const demoFor = (entry: Entry, lang: Lang) => (lang === "fr" ? (entry.demo?.replace(/\/en$/, "/fr") ?? null) : entry.demo);
+export const demoFor = (entry: Entry, lang: Lang) => (lang === "fr" ? (entry.demo?.replace(/\/en(?=\/|$)/, "/fr") ?? null) : entry.demo);
+const PREVIEWS = "https://brand.canadian-ai.ca/open-preview/";
+/** A demo this site can show inside its own page, or null. Another origin can stand in for it while testing. */
+export function previewFor(entry: Entry, lang: Lang): string | null {
+  const demo = demoFor(entry, lang);
+  return demo?.startsWith(PREVIEWS) ? demo.replace("https://brand.canadian-ai.ca", process.env.NEXT_PUBLIC_PREVIEW_ORIGIN || "https://brand.canadian-ai.ca") : null;
+}
 export const find = (slug: string) => entries.find((entry) => entry.slug === slug);
 
 /** What a schema cannot say: which facts have to agree with each other. */

@@ -1,5 +1,6 @@
 import { expect, test } from "bun:test";
-import { entries, type Entry, find, KINDS, problems, STATUSES } from "../lib/catalogue";
+import { demoFor, entries, type Entry, find, KINDS, previewFor, problems, STATUSES } from "../lib/catalogue";
+import { homeData, projectData } from "../lib/structured-data";
 import { copy, kinds, paths, statuses } from "../lib/copy";
 import schema from "../public/catalogue.schema.json";
 import manifest from "../public/catalogue.json";
@@ -58,4 +59,22 @@ test("both languages have every text, and every page has both addresses", () => 
   for (const text of [...KINDS.flatMap((kind) => [kinds[kind].title, kinds[kind].about]), ...STATUSES.flatMap((status) => [statuses[status].label, statuses[status].about])]) expect(text.en && text.fr).toBeTruthy();
   expect(paths.project("bloodtts")).toEqual({ en: "/projects/bloodtts", fr: "/fr/projets/bloodtts" });
   expect(STEPS.map((step) => step.text).filter((text) => !FRENCH[text])).toEqual([]);
+});
+
+test("a project with a preview shows it in the page's language", () => {
+  const shown = entries.filter((entry) => previewFor(entry, "en")).map((entry) => entry.slug);
+  expect(shown.sort()).toEqual(["open-demo", "open-motion", "open-sound", "open-theme", "open-voice"]);
+  expect(previewFor(find("open-sound")!, "fr")).toBe("https://brand.canadian-ai.ca/open-preview/fr/sound");
+  expect(demoFor(find("directory")!, "fr")).toBe("https://directory.canadian-ai.ca/fr");
+  expect(previewFor(find("directory")!, "en")).toBeNull();
+});
+
+test("search engines are told only what the page says", () => {
+  expect(projectData(find("bloodtts")!, "fr")).toMatchObject({ codeRepository: "https://github.com/canadian-ai/bloodtts", license: "https://spdx.org/licenses/MIT.html", url: "https://open.canadian-ai.ca/fr/projets/bloodtts" });
+  for (const entry of entries.filter(({ status }) => status !== "available")) {
+    const data = projectData(entry, "en");
+    expect(data).not.toHaveProperty("codeRepository");
+    expect(data).not.toHaveProperty("license");
+  }
+  expect(homeData("en").mainEntity.itemListElement).toHaveLength(entries.length);
 });

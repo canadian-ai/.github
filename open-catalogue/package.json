@@ -20,7 +20,9 @@
     "clsx": "2.1.1",
     "tailwind-merge": "3.3.1",
     "lucide-react": "0.564.0",
-    "tw-animate-css": "1.3.3"
+    "tw-animate-css": "1.3.3",
+    "@fontsource/inter": "5.2.8",
+    "@fontsource/playfair-display": "5.2.8"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4.2.0",
