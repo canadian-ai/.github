@@ -17,7 +17,7 @@
         "fr": "Vous voulez un petit son quand quelque chose est enregistré, échoue ou est fait par un agent, sans chercher de fichiers audio. Cinq ensembles originaux sont inclus, et ceux de Ruido fonctionnent aussi."
       },
       "source": null,
-      "demo": null,
+      "demo": "https://brand.canadian-ai.ca/open-preview/en/sound",
       "docs": null,
       "install": null,
       "licence": null,
@@ -42,7 +42,7 @@
         "fr": "Vous voulez qu’une page ou un agent parle en français ou en anglais, avec des sous-titres qui fonctionnent aussi sans voix. BloodTTS est sa première voix."
       },
       "source": null,
-      "demo": null,
+      "demo": "https://brand.canadian-ai.ca/open-preview/en/voice",
       "docs": null,
       "install": null,
       "licence": null,
@@ -68,7 +68,7 @@
         "fr": "Vous voulez une animation naturelle sans ajouter une bibliothèque d’animation. Le ressort peut aussi être écrit en simple CSS."
       },
       "source": null,
-      "demo": null,
+      "demo": "https://brand.canadian-ai.ca/open-preview/en/motion",
       "docs": null,
       "install": null,
       "licence": null,
@@ -142,7 +142,7 @@
         "fr": "Vous enregistrez des vidéos de produit et voulez repérer un détail privé, ou un sous-titre trop court pour être lu, avant de filmer."
       },
       "source": null,
-      "demo": null,
+      "demo": "https://brand.canadian-ai.ca/open-preview/en/demo",
       "docs": null,
       "install": null,
       "licence": null,
@@ -167,7 +167,7 @@
         "fr": "Vous voulez savoir que le texte est lisible dans les deux thèmes, et qu’un test échoue quand il ne l’est pas."
       },
       "source": null,
-      "demo": null,
+      "demo": "https://brand.canadian-ai.ca/open-preview/en/theme",
       "docs": null,
       "install": null,
       "licence": null,

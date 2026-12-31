@@ -23,6 +23,18 @@ Both run on every pull request, and every Monday. When you check everything by h
 
 Pages: `/` and `/projects/<slug>` in English, `/fr` and `/fr/projets/<slug>` in French. Each language has its own root layout, so `lang` is right before any script runs.
 
+## Live previews
+
+Open Sound, Voice, Motion, Theme and Demo each have a small working page at `https://brand.canadian-ai.ca/open-preview/<en|fr>/<name>`. An entry whose `demo` is one of those pages shows it on its own project page (`components/live-preview.tsx`), and the home page shows the agent demo. The packages are not public yet, so their code is not in this repository.
+
+- The frame follows this page's light or dark and says how tall it is, by messages between the two sites. Messages from any other origin are ignored. If the preview does not answer in four seconds, a link to it appears.
+- The voice needs an isolated page, so `next.config.ts` sends the two isolation headers on the Open Voice pages only. Anything added to those pages from another site must allow it.
+- To test against a local copy of the previews, set `NEXT_PUBLIC_PREVIEW_ORIGIN=http://localhost:<port>` before the build.
+
+## Sharing and search
+
+`/og/<en|fr>/<slug>.png` is the picture a shared link shows, drawn at build time from the manifest. Every page also carries schema.org data with only the facts the page shows: a project that is not public has no source or licence in it.
+
 ## Components
 
 The UI uses unmodified public registry Button, Card, Badge and Input components and the CaiLogo from the public cai-brand-landing registry. Canonical assets and semantic theme are pinned to brand-components revision 13e64b40446535188715752b1afc03f1f9781bf3. To refresh, install/re-copy the published items from https://brand.canadian-ai.ca/r/ and sync the generated tokens and semantic aliases. Do not publish unreleased internal code or private documentation.
