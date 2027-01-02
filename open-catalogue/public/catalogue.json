@@ -29,7 +29,7 @@
         "TypeScript",
         "Web Audio"
       ],
-      "updated": "2027-01-01"
+      "updated": "2027-01-02"
     },
     {
       "slug": "open-voice",
@@ -58,7 +58,7 @@
         "Web Audio",
         "WebVTT"
       ],
-      "updated": "2026-12-31"
+      "updated": "2027-01-02"
     },
     {
       "slug": "open-motion",
@@ -86,7 +86,7 @@
         "TypeScript",
         "CSS"
       ],
-      "updated": "2026-12-31"
+      "updated": "2027-01-02"
     },
     {
       "slug": "open-mcp",
@@ -114,7 +114,7 @@
         "TypeScript",
         "MCP"
       ],
-      "updated": "2026-12-31"
+      "updated": "2027-01-02"
     },
     {
       "slug": "open-verify",
@@ -141,7 +141,7 @@
       "stack": [
         "TypeScript"
       ],
-      "updated": "2026-12-31"
+      "updated": "2027-01-02"
     },
     {
       "slug": "open-demo",
@@ -169,7 +169,7 @@
         "TypeScript",
         "WebVTT"
       ],
-      "updated": "2026-12-31"
+      "updated": "2027-01-02"
     },
     {
       "slug": "open-theme",
@@ -197,7 +197,7 @@
         "TypeScript",
         "CSS"
       ],
-      "updated": "2026-12-31"
+      "updated": "2027-01-02"
     },
     {
       "slug": "bloodtts",
@@ -514,7 +514,7 @@
         "Blood",
         "CUE"
       ],
-      "updated": "2026-12-29"
+      "updated": "2027-01-02"
     },
     {
       "slug": "bloodwind",
