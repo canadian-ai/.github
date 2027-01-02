@@ -21,7 +21,7 @@ export function BookingPage({ lang }: { lang: Lang }) {
           </div>
           <a className="inline-flex min-h-11 items-center gap-2 text-sm font-medium underline-offset-4 hover:underline max-sm:hidden" href={paths.project("open-demo")[lang]}>{t.aboutProject("Open Demo")}<ArrowRight className="size-4" aria-hidden="true" /></a>
         </div>
-        <LivePreview fill src={previewUrl("booking", lang)} title={t.bookingTitle} lang={lang} />
+        <LivePreview fill src={previewUrl("booking", lang)} title={t.bookingTitle} lang={lang} analytics={{ slug: "open-demo", lang, surface: "booking" }} />
       </main>
     </SiteFrame>
   );

@@ -16,7 +16,7 @@ export function SiteFrame({ lang, path, target = "#main", children }: { lang: La
       <a className="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-50 focus:bg-background focus:p-3" href={target}>{t.skip}</a>
       <header className="sticky top-0 z-30 border-b bg-background">
         <nav aria-label={t.navigation} className="mx-auto flex min-h-[72px] max-w-7xl items-center justify-between gap-3 px-5 py-3 sm:px-10">
-          <a href={paths.home[lang]} className="flex shrink-0 items-center gap-3" aria-label={t.home}>
+          <a href={paths.home[lang]} className="flex min-h-11 shrink-0 items-center gap-3" aria-label={t.home}>
             <CaiLogo aria-hidden="true" className="size-8" />
             <span className="flex items-baseline gap-2">
               <span className="font-serif text-xl font-bold leading-none tracking-tight max-[359px]:hidden">Canadian</span>
@@ -25,14 +25,14 @@ export function SiteFrame({ lang, path, target = "#main", children }: { lang: La
             </span>
           </a>
           <div className="flex items-center gap-1 sm:gap-5">
-            <a className={`hidden py-2 text-sm font-medium sm:block ${link}`} href={`${paths.home[lang]}#projects`}>{t.projects}</a>
-            <a className={`grid h-11 place-items-center px-2 text-sm font-medium ${link}`} href={path[other]} hrefLang={localeOf(other)} lang={localeOf(other)}>
+            <a className={`hidden min-h-11 items-center py-2 text-sm font-medium sm:inline-flex ${link}`} href={`${paths.home[lang]}#projects`}>{t.projects}</a>
+            <a className={`grid h-11 min-w-11 place-items-center px-2 text-sm font-medium ${link}`} href={path[other]} hrefLang={localeOf(other)} lang={localeOf(other)}>
               <span className="sm:hidden" aria-hidden="true">{other.toUpperCase()}</span>
               <span className="sr-only sm:not-sr-only">{t.other}</span>
             </a>
             <div className="flex gap-2">
-              <ThemeToggle lang={lang} className="size-11 sm:size-10" />
-              <Button variant="outline" asChild size="lg" className="hidden h-10 sm:inline-flex">
+              <ThemeToggle lang={lang} className="size-11" />
+              <Button variant="outline" asChild size="lg" className="hidden h-11 sm:inline-flex">
                 <a href="https://github.com/canadian-ai" aria-label={t.github}><Github />GitHub</a>
               </Button>
             </div>
@@ -48,6 +48,7 @@ export function SiteFrame({ lang, path, target = "#main", children }: { lang: La
             <a className={link} href="https://github.com/canadian-ai">GitHub</a>
             <a className={link} href="https://brand.canadian-ai.ca">{t.brand}</a>
             <a className={link} href="/catalogue.json">{t.data}</a>
+            <a className={link} href="/llms.txt">{t.llms}</a>
           </div>
           <p className="w-full">{t.checked} <time dateTime={checked}>{day(checked, lang)}</time>.</p>
         </div>

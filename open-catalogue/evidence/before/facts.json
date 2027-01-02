@@ -1,0 +1,157 @@
+{
+  "base": "https://open.canadian-ai.ca",
+  "capturedAt": "2027-01-02T06:23:16.367Z",
+  "shots": [
+    "home-projects-390-light.png",
+    "home-projects-390-dark.png",
+    "home-projects-1440-light.png",
+    "fr-home-projects-390-light.png",
+    "search-1440-light.png",
+    "empty-390-light.png",
+    "girl-1440-light.png",
+    "girl-390-light.png",
+    "bloodclip-1440-light.png",
+    "search-390-light.webm"
+  ],
+  "facts": {
+    "home-projects-390-light.png": {
+      "overflow": 0,
+      "small": [
+        {
+          "text": "CanadianAIOpen",
+          "w": 201,
+          "h": 32
+        },
+        {
+          "text": "FRFrançais",
+          "w": 33,
+          "h": 44
+        },
+        {
+          "text": "All",
+          "w": 41,
+          "h": 44
+        }
+      ],
+      "filters": [
+        "All",
+        "Available",
+        "In review",
+        "Planned"
+      ]
+    },
+    "home-projects-390-dark.png": {
+      "overflow": 0,
+      "small": [
+        {
+          "text": "CanadianAIOpen",
+          "w": 201,
+          "h": 32
+        },
+        {
+          "text": "FRFrançais",
+          "w": 33,
+          "h": 44
+        },
+        {
+          "text": "All",
+          "w": 41,
+          "h": 44
+        }
+      ],
+      "filters": [
+        "All",
+        "Available",
+        "In review",
+        "Planned"
+      ]
+    },
+    "home-projects-1440-light.png": {
+      "overflow": 0,
+      "small": [
+        {
+          "text": "CanadianAIOpen",
+          "w": 201,
+          "h": 32
+        },
+        {
+          "text": "Projects",
+          "w": 55,
+          "h": 36
+        },
+        {
+          "text": "Switch to dark mode",
+          "w": 40,
+          "h": 40
+        },
+        {
+          "text": "GitHub",
+          "w": 104,
+          "h": 40
+        }
+      ],
+      "filters": [
+        "All",
+        "Available",
+        "In review",
+        "Planned"
+      ]
+    },
+    "fr-home-projects-390-light.png": {
+      "overflow": 0,
+      "small": [
+        {
+          "text": "CanadianAIOpen",
+          "w": 201,
+          "h": 32
+        },
+        {
+          "text": "ENEnglish",
+          "w": 35,
+          "h": 44
+        }
+      ],
+      "filters": [
+        "Tous",
+        "Disponible",
+        "En révision",
+        "Prévu"
+      ]
+    },
+    "search-1440-light.png": {
+      "count": "1 project",
+      "rows": [
+        "Open Voice"
+      ],
+      "empty": false
+    },
+    "empty-390-light.png": {
+      "count": "0 projects",
+      "rows": [],
+      "empty": true
+    },
+    "girl-1440-light.png": {
+      "headings": [
+        "What it is for",
+        "Install",
+        "See also"
+      ],
+      "overflow": 0
+    },
+    "girl-390-light.png": {
+      "headings": [
+        "What it is for",
+        "Install",
+        "See also"
+      ],
+      "overflow": 0
+    },
+    "bloodclip-1440-light.png": {
+      "headings": [
+        "What it is for",
+        "See also"
+      ],
+      "overflow": 0
+    }
+  }
+}

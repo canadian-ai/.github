@@ -1,0 +1,113 @@
+{
+  "base": "http://127.0.0.1:3100",
+  "capturedAt": "2027-01-02T06:23:37.933Z",
+  "shots": [
+    "home-projects-390-light.png",
+    "home-projects-390-dark.png",
+    "home-projects-1440-light.png",
+    "fr-home-projects-390-light.png",
+    "search-1440-light.png",
+    "empty-390-light.png",
+    "girl-1440-light.png",
+    "girl-390-light.png",
+    "bloodclip-1440-light.png",
+    "search-390-light.webm"
+  ],
+  "facts": {
+    "home-projects-390-light.png": {
+      "overflow": 0,
+      "small": [],
+      "filters": [
+        "All statuses",
+        "Available",
+        "In review",
+        "Planned",
+        "All types",
+        "Standalone projects",
+        "Packages",
+        "Experiments"
+      ]
+    },
+    "home-projects-390-dark.png": {
+      "overflow": 0,
+      "small": [],
+      "filters": [
+        "All statuses",
+        "Available",
+        "In review",
+        "Planned",
+        "All types",
+        "Standalone projects",
+        "Packages",
+        "Experiments"
+      ]
+    },
+    "home-projects-1440-light.png": {
+      "overflow": 0,
+      "small": [],
+      "filters": [
+        "All statuses",
+        "Available",
+        "In review",
+        "Planned",
+        "All types",
+        "Standalone projects",
+        "Packages",
+        "Experiments"
+      ]
+    },
+    "fr-home-projects-390-light.png": {
+      "overflow": 0,
+      "small": [],
+      "filters": [
+        "Tous les états",
+        "Disponible",
+        "En révision",
+        "Prévu",
+        "Tous les types",
+        "Projets autonomes",
+        "Paquets",
+        "Expériences"
+      ]
+    },
+    "search-1440-light.png": {
+      "count": "1 project",
+      "rows": [
+        "Open Voice"
+      ],
+      "empty": false
+    },
+    "empty-390-light.png": {
+      "count": "0 projects",
+      "rows": [],
+      "empty": true
+    },
+    "girl-1440-light.png": {
+      "headings": [
+        "What it is for",
+        "Install",
+        "Minimal example",
+        "Contribute",
+        "Related projects"
+      ],
+      "overflow": 0
+    },
+    "girl-390-light.png": {
+      "headings": [
+        "What it is for",
+        "Install",
+        "Minimal example",
+        "Contribute",
+        "Related projects"
+      ],
+      "overflow": 0
+    },
+    "bloodclip-1440-light.png": {
+      "headings": [
+        "What it is for",
+        "Related projects"
+      ],
+      "overflow": 0
+    }
+  }
+}

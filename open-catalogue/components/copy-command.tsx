@@ -1,12 +1,13 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
 import { Check, Copy } from "lucide-react";
+import { track } from "@vercel/analytics";
 import { Button } from "@/components/ui/button";
 import type { Lang } from "@/lib/catalogue";
 import { copy } from "@/lib/copy";
 
 /** One command, with a button that copies it. Without clipboard access the text is selected instead. */
-export function CopyCommand({ command, lang }: { command: string; lang: Lang }) {
+export function CopyCommand({ command, lang, slug, kind, event = "install_copy" }: { command: string; lang: Lang; slug?: string; kind?: string; event?: string }) {
   const t = copy[lang];
   const text = useRef<HTMLElement>(null);
   const [copied, setCopied] = useState(false);
@@ -26,6 +27,7 @@ export function CopyCommand({ command, lang }: { command: string; lang: Lang }) 
           try {
             await navigator.clipboard.writeText(command);
             setCopied(true);
+            if (slug) track(event, { slug, kind: kind ?? "unknown", lang });
           } catch {
             if (text.current) getSelection()?.selectAllChildren(text.current);
           }

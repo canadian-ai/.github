@@ -23,7 +23,7 @@ export function pageMetadata(lang: Lang, path: Text, title = copy[lang].title, d
     metadataBase: new URL("https://open.canadian-ai.ca"),
     title,
     description,
-    alternates: { canonical: path[lang], languages: { en: path.en, fr: path.fr, "x-default": path.en } },
+    alternates: { canonical: path[lang], languages: { en: path.en, fr: path.fr, "x-default": path.en }, types: { "text/plain": "/llms.txt" } },
     robots: { index: true, follow: true },
     icons: { icon: "/favicon.svg" },
     openGraph: { title, description, type: "website", url: path[lang], siteName: "Canadian AI Open", locale: localeOf(lang).replace("-", "_"), images },
