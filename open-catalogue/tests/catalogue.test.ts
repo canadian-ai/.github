@@ -1,10 +1,11 @@
 import { expect, test } from "bun:test";
-import { demoFor, entries, type Entry, find, KINDS, previewFor, problems, STATUSES } from "../lib/catalogue";
+import { demoFor, entries, type Entry, find, KINDS, previewFor, previewUrl, problems, STATUSES } from "../lib/catalogue";
 import { homeData, projectData } from "../lib/structured-data";
 import { copy, kinds, paths, statuses } from "../lib/copy";
 import schema from "../public/catalogue.schema.json";
 import manifest from "../public/catalogue.json";
 import { FRENCH } from "../components/paper-plane/french";
+import sitemap from "../app/sitemap";
 import { STEPS } from "../components/paper-plane/crew";
 
 const shape = schema.properties.entries.items;
@@ -67,6 +68,12 @@ test("a project with a preview shows it in the page's language", () => {
   expect(previewFor(find("open-sound")!, "fr")).toBe("https://brand.canadian-ai.ca/open-preview/fr/sound");
   expect(demoFor(find("directory")!, "fr")).toBe("https://directory.canadian-ai.ca/fr");
   expect(previewFor(find("directory")!, "en")).toBeNull();
+});
+
+test("the booking demo has a page in each language, in the sitemap, and frames the preview in that language", () => {
+  expect(previewUrl("booking", "fr")).toBe("https://brand.canadian-ai.ca/open-preview/fr/booking");
+  const urls = sitemap().map(({ url }) => url);
+  for (const path of Object.values(paths.booking)) expect(urls).toContain(`https://open.canadian-ai.ca${path}`);
 });
 
 test("search engines are told only what the page says", () => {

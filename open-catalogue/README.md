@@ -21,11 +21,11 @@ bun scripts/check-live.ts   # links open, repositories are public and not forks,
 
 Both run on every pull request, and every Monday. When you check everything by hand, set `checked` to that day. `updated` is the last release or the last change to what a project does, not its last commit. Forks of other people's work are not listed.
 
-Pages: `/` and `/projects/<slug>` in English, `/fr` and `/fr/projets/<slug>` in French. Each language has its own root layout, so `lang` is right before any script runs.
+Pages: `/`, `/booking` and `/projects/<slug>` in English, `/fr`, `/fr/booking` and `/fr/projets/<slug>` in French. Each language has its own root layout, so `lang` is right before any script runs.
 
 ## Live previews
 
-Open Sound, Voice, Motion, Theme and Demo each have a small working page at `https://brand.canadian-ai.ca/open-preview/<en|fr>/<name>`. An entry whose `demo` is one of those pages shows it on its own project page (`components/live-preview.tsx`), and the home page shows the agent demo. The packages are not public yet, so their code is not in this repository.
+Open Sound, Voice, Motion, Theme and Demo each have a small working page at `https://brand.canadian-ai.ca/open-preview/<en|fr>/<name>`. An entry whose `demo` is one of those pages shows it on its own project page (`components/live-preview.tsx`), and the home page shows the agent demo. `/booking` is the same kind of frame with the whole screen to itself: a made-up barber shop that a visitor uses, watches, or has done for them. The packages are not public yet, so their code is not in this repository.
 
 - The frame follows this page's light or dark and says how tall it is, by messages between the two sites. Messages from any other origin are ignored. If the preview does not answer in four seconds, a link to it appears.
 - The voice needs an isolated page, so `next.config.ts` sends the two isolation headers on the Open Voice pages only. Anything added to those pages from another site must allow it.

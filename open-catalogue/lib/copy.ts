@@ -3,6 +3,7 @@ import type { Kind, Lang, Status, Text } from "./catalogue";
 /** Where each page lives in each language. */
 export const paths = {
   home: { en: "/", fr: "/fr" },
+  booking: { en: "/booking", fr: "/fr/booking" },
   project: (slug: string): Text => ({ en: `/projects/${slug}`, fr: `/fr/projets/${slug}` }),
 };
 
@@ -63,6 +64,8 @@ const en = {
   directorySearch: "Search the Directory",
   directoryOpen: "Open the Directory",
   directoryHost: "Run one for your community",
+  bookingTitle: "Book a haircut, three ways",
+  bookingBody: "Use the page yourself, watch the booking happen, or have it done for you. The shop is made up, and what you type stays in this tab.",
   preview: "Try it here",
   previewAlone: "Open the preview on its own page",
   previewNote: "This is the real package, running in your browser.",
@@ -124,6 +127,8 @@ const fr: typeof en = {
   directorySearch: "Chercher dans le Répertoire",
   directoryOpen: "Ouvrir le Répertoire",
   directoryHost: "En créer un pour votre communauté",
+  bookingTitle: "Réserver une coupe, de trois façons",
+  bookingBody: "Utilisez la page vous-même, regardez la réservation se faire, ou laissez-la faire pour vous. Le salon est inventé et ce que vous écrivez reste dans cet onglet.",
   preview: "Essayez-le ici",
   previewAlone: "Ouvrir l’aperçu dans sa propre page",
   previewNote: "C’est le vrai paquet, qui tourne dans votre navigateur.",

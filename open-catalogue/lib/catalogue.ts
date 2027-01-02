@@ -31,11 +31,14 @@ export const entries = manifest.entries as Entry[];
 export const checked = manifest.checked;
 /** A demo with an English and a French address opens in the visitor's language. */
 export const demoFor = (entry: Entry, lang: Lang) => (lang === "fr" ? (entry.demo?.replace(/\/en(?=\/|$)/, "/fr") ?? null) : entry.demo);
+const PREVIEW_ORIGIN = process.env.NEXT_PUBLIC_PREVIEW_ORIGIN || "https://brand.canadian-ai.ca";
 const PREVIEWS = "https://brand.canadian-ai.ca/open-preview/";
+/** A preview with a page of its own here. */
+export const previewUrl = (name: string, lang: Lang) => `${PREVIEW_ORIGIN}/open-preview/${lang}/${name}`;
 /** A demo this site can show inside its own page, or null. Another origin can stand in for it while testing. */
 export function previewFor(entry: Entry, lang: Lang): string | null {
   const demo = demoFor(entry, lang);
-  return demo?.startsWith(PREVIEWS) ? demo.replace("https://brand.canadian-ai.ca", process.env.NEXT_PUBLIC_PREVIEW_ORIGIN || "https://brand.canadian-ai.ca") : null;
+  return demo?.startsWith(PREVIEWS) ? demo.replace("https://brand.canadian-ai.ca", PREVIEW_ORIGIN) : null;
 }
 export const find = (slug: string) => entries.find((entry) => entry.slug === slug);
 
