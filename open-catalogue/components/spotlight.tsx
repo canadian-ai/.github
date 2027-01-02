@@ -1,5 +1,6 @@
 import { ArrowRight, ArrowUpRight, Search } from "lucide-react";
 import { LivePreview } from "@/components/live-preview";
+import { TrackedLink } from "@/components/tracked-link";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { find, type Lang, previewFor } from "@/lib/catalogue";
@@ -18,10 +19,10 @@ export function Spotlight({ lang }: { lang: Lang }) {
         <div className="min-w-0">
           <h3 className="text-xl font-semibold tracking-tight">{t.agentTitle}</h3>
           <p className="mb-5 mt-1 max-w-2xl leading-relaxed text-muted-foreground">{t.agentBody}</p>
-          <LivePreview src={previewFor(demo, lang)!} title={t.agentTitle} lang={lang} tall={400} />
+          <LivePreview src={previewFor(demo, lang)!} title={t.agentTitle} lang={lang} tall={400} analytics={{ slug: demo.slug, lang, surface: "home" }} />
           <div className="mt-5 flex flex-wrap gap-3">
-            <Button size="xl" className="max-sm:w-full" asChild><a href={`https://brand.canadian-ai.ca/sink?watch=${lang}`}>{t.agentTour}<ArrowUpRight aria-hidden="true" /></a></Button>
-            <Button size="xl" variant="ghost" className="max-sm:w-full" asChild><a href={paths.project(demo.slug)[lang]}>{t.aboutProject(demo.name)}</a></Button>
+            <Button size="xl" className="max-sm:w-full" asChild><TrackedLink href={`https://brand.canadian-ai.ca/sink?watch=${lang}`} event="product_referral" properties={{ product: "brand-sink", lang, surface: "home" }}>{t.agentTour}<ArrowUpRight aria-hidden="true" /></TrackedLink></Button>
+            <Button size="xl" variant="ghost" className="max-sm:w-full" asChild><TrackedLink href={paths.project(demo.slug)[lang]} event="project_open" properties={{ slug: demo.slug, kind: demo.kind, status: demo.status, lang, surface: "home" }}>{t.aboutProject(demo.name)}</TrackedLink></Button>
           </div>
         </div>
         <div className="border-t pt-8 lg:border-l lg:border-t-0 lg:pl-10 lg:pt-0">
@@ -35,8 +36,8 @@ export function Spotlight({ lang }: { lang: Lang }) {
             </div>
           </form>
           <ul className="mt-5 border-t text-sm font-medium">
-            <li className="border-b"><a className="flex min-h-11 items-center justify-between gap-2 underline-offset-4 hover:underline" href={site}>{t.directoryOpen}<ArrowUpRight className="size-4" aria-hidden="true" /></a></li>
-            <li className="border-b"><a className="flex min-h-11 items-center justify-between gap-2 underline-offset-4 hover:underline" href={paths.project(directory.slug)[lang]}>{t.directoryHost}<ArrowRight className="size-4" aria-hidden="true" /></a></li>
+            <li className="border-b"><TrackedLink className="flex min-h-11 items-center justify-between gap-2 underline-offset-4 hover:underline" href={site} event="product_referral" properties={{ product: "directory", lang, surface: "home" }}>{t.directoryOpen}<ArrowUpRight className="size-4" aria-hidden="true" /></TrackedLink></li>
+            <li className="border-b"><TrackedLink className="flex min-h-11 items-center justify-between gap-2 underline-offset-4 hover:underline" href={paths.project(directory.slug)[lang]} event="project_open" properties={{ slug: directory.slug, kind: directory.kind, status: directory.status, lang, surface: "home" }}>{t.directoryHost}<ArrowRight className="size-4" aria-hidden="true" /></TrackedLink></li>
           </ul>
         </div>
       </div>

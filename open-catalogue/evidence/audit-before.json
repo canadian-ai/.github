@@ -1,0 +1,3650 @@
+{
+  "base": "https://open.canadian-ai.ca",
+  "capturedAt": "2027-01-02T06:10:50.345Z",
+  "pages": [
+    {
+      "label": "home-390-light",
+      "route": "/",
+      "scheme": "light",
+      "title": "Canadian AI Open — Open tools for everyone",
+      "lang": "en-CA",
+      "theme": "light",
+      "innerWidth": 390,
+      "scrollWidth": 390,
+      "scrollHeight": 5271,
+      "h1": [
+        "Open tools.\nPractical research."
+      ],
+      "h2": [
+        "Try it now",
+        "Projects"
+      ],
+      "controls": 43,
+      "smallTargets": [
+        {
+          "tag": "a",
+          "text": "Skip to projects",
+          "w": 1,
+          "h": 1
+        },
+        {
+          "tag": "a",
+          "text": "Canadian AI Open",
+          "w": 201,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "FR Français",
+          "w": 33,
+          "h": 44
+        },
+        {
+          "tag": "button",
+          "text": "All",
+          "w": 41,
+          "h": 44
+        },
+        {
+          "tag": "a",
+          "text": "BloodTTS",
+          "w": 82,
+          "h": 21
+        },
+        {
+          "tag": "a",
+          "text": "Canadian AI Directory",
+          "w": 181,
+          "h": 21
+        },
+        {
+          "tag": "a",
+          "text": "Shadcn OpenTUI",
+          "w": 140,
+          "h": 21
+        },
+        {
+          "tag": "a",
+          "text": "Sequence Flow",
+          "w": 127,
+          "h": 21
+        },
+        {
+          "tag": "a",
+          "text": "GIRL",
+          "w": 39,
+          "h": 21
+        },
+        {
+          "tag": "a",
+          "text": "Favicon Generator",
+          "w": 152,
+          "h": 21
+        },
+        {
+          "tag": "a",
+          "text": "v0 Templates",
+          "w": 112,
+          "h": 21
+        },
+        {
+          "tag": "a",
+          "text": "AgentClean",
+          "w": 98,
+          "h": 21
+        },
+        {
+          "tag": "a",
+          "text": "OG Image Generator",
+          "w": 169,
+          "h": 21
+        },
+        {
+          "tag": "a",
+          "text": "Canadian AI Archives",
+          "w": 177,
+          "h": 21
+        },
+        {
+          "tag": "a",
+          "text": "Bloodclip",
+          "w": 77,
+          "h": 21
+        },
+        {
+          "tag": "a",
+          "text": "Open Sound",
+          "w": 103,
+          "h": 21
+        },
+        {
+          "tag": "a",
+          "text": "Open Voice",
+          "w": 96,
+          "h": 21
+        },
+        {
+          "tag": "a",
+          "text": "Open Motion",
+          "w": 107,
+          "h": 21
+        },
+        {
+          "tag": "a",
+          "text": "Open MCP",
+          "w": 89,
+          "h": 21
+        },
+        {
+          "tag": "a",
+          "text": "Open Verify",
+          "w": 99,
+          "h": 21
+        },
+        {
+          "tag": "a",
+          "text": "Open Demo",
+          "w": 98,
+          "h": 21
+        },
+        {
+          "tag": "a",
+          "text": "Open Theme",
+          "w": 107,
+          "h": 21
+        },
+        {
+          "tag": "a",
+          "text": "Blood Sigil",
+          "w": 86,
+          "h": 21
+        },
+        {
+          "tag": "a",
+          "text": "Bloodwind",
+          "w": 88,
+          "h": 21
+        }
+      ],
+      "smallTargetCount": 24,
+      "canonical": "https://open.canadian-ai.ca",
+      "hreflang": [
+        "en:https://open.canadian-ai.ca",
+        "fr:https://open.canadian-ai.ca/fr",
+        "x-default:https://open.canadian-ai.ca"
+      ],
+      "description": "Tools, packages and experiments that Canadian AI shares: what each one is for, whether you can use it today, and where to find it.",
+      "ogImage": "https://open.canadian-ai.ca/og/en/home.png",
+      "ogUrl": "https://open.canadian-ai.ca",
+      "jsonLd": [
+        "{\"@context\":\"https://schema.org\",\"@type\":\"CollectionPage\",\"name\":\"Canadian AI Open — Open tools for everyone\",\"description\":\"Tools, packages and experiments that Canadian AI shares: what each one is for, whether you can use it today, and where to find it.\",\"url\":\"https://open.canadian-ai.ca/\",\"inLanguage\":\"en-CA\",\"publisher\":{\"@type\":\"Organization\",\"name\":\"Canadian AI Solutions\",\"url\":\"https://canadian-ai.ca\"},\"mainEntity\":{\"@type\":\"ItemList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\""
+      ],
+      "fontInter": "Inter, \"Inter Fallback\", system-ui, sans-serif",
+      "iframes": [
+        {
+          "title": "Watch an agent fill in a form",
+          "src": "https://brand.canadian-ai.ca/open-preview/en/demo?theme=light",
+          "h": 400
+        }
+      ],
+      "links": 60,
+      "forms": 1,
+      "manifest": null
+    },
+    {
+      "label": "fr-home-390-light",
+      "route": "/fr",
+      "scheme": "light",
+      "title": "Canadian AI Open — Des outils libres pour tout le monde",
+      "lang": "fr-CA",
+      "theme": "light",
+      "innerWidth": 390,
+      "scrollWidth": 390,
+      "scrollHeight": 5351,
+      "h1": [
+        "Outils libres.\nRecherche pratique."
+      ],
+      "h2": [
+        "Essayez tout de suite",
+        "Projets"
+      ],
+      "controls": 43,
+      "smallTargets": [
+        {
+          "tag": "a",
+          "text": "Aller aux projets",
+          "w": 1,
+          "h": 1
+        },
+        {
+          "tag": "a",
+          "text": "Canadian AI Open",
+          "w": 201,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "EN English",
+          "w": 35,
+          "h": 44
+        },
+        {
+          "tag": "a",
+          "text": "BloodTTS",
+          "w": 82,
+          "h": 21
+        },
+        {
+          "tag": "a",
+          "text": "Canadian AI Directory",
+          "w": 181,
+          "h": 21
+        },
+        {
+          "tag": "a",
+          "text": "Shadcn OpenTUI",
+          "w": 140,
+          "h": 21
+        },
+        {
+          "tag": "a",
+          "text": "Sequence Flow",
+          "w": 127,
+          "h": 21
+        },
+        {
+          "tag": "a",
+          "text": "GIRL",
+          "w": 39,
+          "h": 21
+        },
+        {
+          "tag": "a",
+          "text": "Favicon Generator",
+          "w": 152,
+          "h": 21
+        },
+        {
+          "tag": "a",
+          "text": "v0 Templates",
+          "w": 112,
+          "h": 21
+        },
+        {
+          "tag": "a",
+          "text": "AgentClean",
+          "w": 98,
+          "h": 21
+        },
+        {
+          "tag": "a",
+          "text": "OG Image Generator",
+          "w": 169,
+          "h": 21
+        },
+        {
+          "tag": "a",
+          "text": "Canadian AI Archives",
+          "w": 177,
+          "h": 21
+        },
+        {
+          "tag": "a",
+          "text": "Bloodclip",
+          "w": 77,
+          "h": 21
+        },
+        {
+          "tag": "a",
+          "text": "Open Sound",
+          "w": 103,
+          "h": 21
+        },
+        {
+          "tag": "a",
+          "text": "Open Voice",
+          "w": 96,
+          "h": 21
+        },
+        {
+          "tag": "a",
+          "text": "Open Motion",
+          "w": 107,
+          "h": 21
+        },
+        {
+          "tag": "a",
+          "text": "Open MCP",
+          "w": 89,
+          "h": 21
+        },
+        {
+          "tag": "a",
+          "text": "Open Verify",
+          "w": 99,
+          "h": 21
+        },
+        {
+          "tag": "a",
+          "text": "Open Demo",
+          "w": 98,
+          "h": 21
+        },
+        {
+          "tag": "a",
+          "text": "Open Theme",
+          "w": 107,
+          "h": 21
+        },
+        {
+          "tag": "a",
+          "text": "Blood Sigil",
+          "w": 86,
+          "h": 21
+        },
+        {
+          "tag": "a",
+          "text": "Bloodwind",
+          "w": 88,
+          "h": 21
+        }
+      ],
+      "smallTargetCount": 23,
+      "canonical": "https://open.canadian-ai.ca/fr",
+      "hreflang": [
+        "en:https://open.canadian-ai.ca",
+        "fr:https://open.canadian-ai.ca/fr",
+        "x-default:https://open.canadian-ai.ca"
+      ],
+      "description": "Les outils, paquets et expériences que Canadian AI partage : à quoi sert chacun, si vous pouvez l’utiliser aujourd’hui et où le trouver.",
+      "ogImage": "https://open.canadian-ai.ca/og/fr/home.png",
+      "ogUrl": "https://open.canadian-ai.ca/fr",
+      "jsonLd": [
+        "{\"@context\":\"https://schema.org\",\"@type\":\"CollectionPage\",\"name\":\"Canadian AI Open — Des outils libres pour tout le monde\",\"description\":\"Les outils, paquets et expériences que Canadian AI partage : à quoi sert chacun, si vous pouvez l’utiliser aujourd’hui et où le trouver.\",\"url\":\"https://open.canadian-ai.ca/fr\",\"inLanguage\":\"fr-CA\",\"publisher\":{\"@type\":\"Organization\",\"name\":\"Canadian AI Solutions\",\"url\":\"https://canadian-ai.ca\"},\"mainEntity\":{\"@type\":\"ItemList\",\"itemListElement\":[{\"@type\":\"Lis"
+      ],
+      "fontInter": "Inter, \"Inter Fallback\", system-ui, sans-serif",
+      "iframes": [
+        {
+          "title": "Regardez un agent remplir un formulaire",
+          "src": "https://brand.canadian-ai.ca/open-preview/fr/demo?theme=light",
+          "h": 400
+        }
+      ],
+      "links": 60,
+      "forms": 1,
+      "manifest": null
+    },
+    {
+      "label": "sound-390-light",
+      "route": "/projects/open-sound",
+      "scheme": "light",
+      "title": "Open Sound · Canadian AI Open",
+      "lang": "en-CA",
+      "theme": "light",
+      "innerWidth": 390,
+      "scrollWidth": 390,
+      "scrollHeight": 2405,
+      "h1": [
+        "Open Sound"
+      ],
+      "h2": [
+        "What it is for",
+        "Try it here",
+        "See also"
+      ],
+      "controls": 15,
+      "smallTargets": [
+        {
+          "tag": "a",
+          "text": "Skip to projects",
+          "w": 1,
+          "h": 1
+        },
+        {
+          "tag": "a",
+          "text": "Canadian AI Open",
+          "w": 201,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "FR Français",
+          "w": 33,
+          "h": 44
+        }
+      ],
+      "smallTargetCount": 3,
+      "canonical": "https://open.canadian-ai.ca/projects/open-sound",
+      "hreflang": [
+        "en:https://open.canadian-ai.ca/projects/open-sound",
+        "fr:https://open.canadian-ai.ca/fr/projets/open-sound",
+        "x-default:https://open.canadian-ai.ca/projects/open-sound"
+      ],
+      "description": "Interface sounds you name by what happened. Off until somebody turns them on.",
+      "ogImage": "https://open.canadian-ai.ca/og/en/open-sound.png",
+      "ogUrl": "https://open.canadian-ai.ca/projects/open-sound",
+      "jsonLd": [
+        "{\"@context\":\"https://schema.org\",\"@type\":\"SoftwareSourceCode\",\"name\":\"Open Sound\",\"description\":\"Interface sounds you name by what happened. Off until somebody turns them on.\",\"url\":\"https://open.canadian-ai.ca/projects/open-sound\",\"inLanguage\":\"en-CA\",\"publisher\":{\"@type\":\"Organization\",\"name\":\"Canadian AI Solutions\",\"url\":\"https://canadian-ai.ca\"},\"programmingLanguage\":[\"TypeScript\",\"Web Audio\"],\"dateModified\":\"2026-12-30\",\"targetProduct\":{\"@type\":\"WebApplication\",\"name\":\"Open Sound\",\"url\":\"ht"
+      ],
+      "fontInter": "Inter, \"Inter Fallback\", system-ui, sans-serif",
+      "iframes": [
+        {
+          "title": "Try it here: Open Sound",
+          "src": "https://brand.canadian-ai.ca/open-preview/en/sound?theme=light",
+          "h": 420
+        }
+      ],
+      "links": 16,
+      "forms": 0,
+      "manifest": null
+    },
+    {
+      "label": "fr-sound-390-light",
+      "route": "/fr/projets/open-sound",
+      "scheme": "light",
+      "title": "Open Sound · Canadian AI Open",
+      "lang": "fr-CA",
+      "theme": "light",
+      "innerWidth": 390,
+      "scrollWidth": 390,
+      "scrollHeight": 2474,
+      "h1": [
+        "Open Sound"
+      ],
+      "h2": [
+        "À quoi ça sert",
+        "Essayez-le ici",
+        "Voir aussi"
+      ],
+      "controls": 15,
+      "smallTargets": [
+        {
+          "tag": "a",
+          "text": "Aller aux projets",
+          "w": 1,
+          "h": 1
+        },
+        {
+          "tag": "a",
+          "text": "Canadian AI Open",
+          "w": 201,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "EN English",
+          "w": 35,
+          "h": 44
+        }
+      ],
+      "smallTargetCount": 3,
+      "canonical": "https://open.canadian-ai.ca/fr/projets/open-sound",
+      "hreflang": [
+        "en:https://open.canadian-ai.ca/projects/open-sound",
+        "fr:https://open.canadian-ai.ca/fr/projets/open-sound",
+        "x-default:https://open.canadian-ai.ca/projects/open-sound"
+      ],
+      "description": "Des sons d’interface nommés selon ce qui arrive. Silencieux tant que personne ne les active.",
+      "ogImage": "https://open.canadian-ai.ca/og/fr/open-sound.png",
+      "ogUrl": "https://open.canadian-ai.ca/fr/projets/open-sound",
+      "jsonLd": [
+        "{\"@context\":\"https://schema.org\",\"@type\":\"SoftwareSourceCode\",\"name\":\"Open Sound\",\"description\":\"Des sons d’interface nommés selon ce qui arrive. Silencieux tant que personne ne les active.\",\"url\":\"https://open.canadian-ai.ca/fr/projets/open-sound\",\"inLanguage\":\"fr-CA\",\"publisher\":{\"@type\":\"Organization\",\"name\":\"Canadian AI Solutions\",\"url\":\"https://canadian-ai.ca\"},\"programmingLanguage\":[\"TypeScript\",\"Web Audio\"],\"dateModified\":\"2026-12-30\",\"targetProduct\":{\"@type\":\"WebApplication\",\"name\":\"Open"
+      ],
+      "fontInter": "Inter, \"Inter Fallback\", system-ui, sans-serif",
+      "iframes": [
+        {
+          "title": "Essayez-le ici: Open Sound",
+          "src": "https://brand.canadian-ai.ca/open-preview/fr/sound?theme=light",
+          "h": 420
+        }
+      ],
+      "links": 16,
+      "forms": 0,
+      "manifest": null
+    },
+    {
+      "label": "bloodclip-390-light",
+      "route": "/projects/bloodclip",
+      "scheme": "light",
+      "title": "Bloodclip · Canadian AI Open",
+      "lang": "en-CA",
+      "theme": "light",
+      "innerWidth": 390,
+      "scrollWidth": 390,
+      "scrollHeight": 1785,
+      "h1": [
+        "Bloodclip"
+      ],
+      "h2": [
+        "What it is for",
+        "See also"
+      ],
+      "controls": 14,
+      "smallTargets": [
+        {
+          "tag": "a",
+          "text": "Skip to projects",
+          "w": 1,
+          "h": 1
+        },
+        {
+          "tag": "a",
+          "text": "Canadian AI Open",
+          "w": 201,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "FR Français",
+          "w": 33,
+          "h": 44
+        }
+      ],
+      "smallTargetCount": 3,
+      "canonical": "https://open.canadian-ai.ca/projects/bloodclip",
+      "hreflang": [
+        "en:https://open.canadian-ai.ca/projects/bloodclip",
+        "fr:https://open.canadian-ai.ca/fr/projets/bloodclip",
+        "x-default:https://open.canadian-ai.ca/projects/bloodclip"
+      ],
+      "description": "Turns a long talk into short vertical clips with captions, and writes down every edit it made.",
+      "ogImage": "https://open.canadian-ai.ca/og/en/bloodclip.png",
+      "ogUrl": "https://open.canadian-ai.ca/projects/bloodclip",
+      "jsonLd": [
+        "{\"@context\":\"https://schema.org\",\"@type\":\"SoftwareSourceCode\",\"name\":\"Bloodclip\",\"description\":\"Turns a long talk into short vertical clips with captions, and writes down every edit it made.\",\"url\":\"https://open.canadian-ai.ca/projects/bloodclip\",\"inLanguage\":\"en-CA\",\"publisher\":{\"@type\":\"Organization\",\"name\":\"Canadian AI Solutions\",\"url\":\"https://canadian-ai.ca\"},\"programmingLanguage\":[\"Blood\",\"Python\",\"FFmpeg\"],\"dateModified\":\"2026-12-29\"}"
+      ],
+      "fontInter": "Inter, \"Inter Fallback\", system-ui, sans-serif",
+      "iframes": [],
+      "links": 15,
+      "forms": 0,
+      "manifest": null
+    },
+    {
+      "label": "booking-390-light",
+      "route": "/booking",
+      "scheme": "light",
+      "title": "Book a haircut, three ways · Canadian AI Open",
+      "lang": "en-CA",
+      "theme": "light",
+      "innerWidth": 390,
+      "scrollWidth": 390,
+      "scrollHeight": 1113,
+      "h1": [
+        "Book a haircut, three ways"
+      ],
+      "h2": [],
+      "controls": 9,
+      "smallTargets": [
+        {
+          "tag": "a",
+          "text": "Skip to projects",
+          "w": 1,
+          "h": 1
+        },
+        {
+          "tag": "a",
+          "text": "Canadian AI Open",
+          "w": 201,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "FR Français",
+          "w": 33,
+          "h": 44
+        }
+      ],
+      "smallTargetCount": 3,
+      "canonical": "https://open.canadian-ai.ca/booking",
+      "hreflang": [
+        "en:https://open.canadian-ai.ca/booking",
+        "fr:https://open.canadian-ai.ca/fr/booking",
+        "x-default:https://open.canadian-ai.ca/booking"
+      ],
+      "description": "Use the page yourself, watch the booking happen, or have it done for you. The shop is made up, and what you type stays in this tab.",
+      "ogImage": "https://open.canadian-ai.ca/og/en/open-demo.png",
+      "ogUrl": "https://open.canadian-ai.ca/booking",
+      "jsonLd": [],
+      "fontInter": "Inter, \"Inter Fallback\", system-ui, sans-serif",
+      "iframes": [
+        {
+          "title": "Book a haircut, three ways",
+          "src": "https://brand.canadian-ai.ca/open-preview/en/booking?theme=light",
+          "h": 716
+        }
+      ],
+      "links": 11,
+      "forms": 0,
+      "manifest": null
+    },
+    {
+      "label": "home-390-dark",
+      "route": "/",
+      "scheme": "dark",
+      "title": "Canadian AI Open — Open tools for everyone",
+      "lang": "en-CA",
+      "theme": "dark",
+      "innerWidth": 390,
+      "scrollWidth": 390,
+      "scrollHeight": 5271,
+      "h1": [
+        "Open tools.\nPractical research."
+      ],
+      "h2": [
+        "Try it now",
+        "Projects"
+      ],
+      "controls": 43,
+      "smallTargets": [
+        {
+          "tag": "a",
+          "text": "Skip to projects",
+          "w": 1,
+          "h": 1
+        },
+        {
+          "tag": "a",
+          "text": "Canadian AI Open",
+          "w": 201,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "FR Français",
+          "w": 33,
+          "h": 44
+        },
+        {
+          "tag": "button",
+          "text": "All",
+          "w": 41,
+          "h": 44
+        },
+        {
+          "tag": "a",
+          "text": "BloodTTS",
+          "w": 82,
+          "h": 21
+        },
+        {
+          "tag": "a",
+          "text": "Canadian AI Directory",
+          "w": 181,
+          "h": 21
+        },
+        {
+          "tag": "a",
+          "text": "Shadcn OpenTUI",
+          "w": 140,
+          "h": 21
+        },
+        {
+          "tag": "a",
+          "text": "Sequence Flow",
+          "w": 127,
+          "h": 21
+        },
+        {
+          "tag": "a",
+          "text": "GIRL",
+          "w": 39,
+          "h": 21
+        },
+        {
+          "tag": "a",
+          "text": "Favicon Generator",
+          "w": 152,
+          "h": 21
+        },
+        {
+          "tag": "a",
+          "text": "v0 Templates",
+          "w": 112,
+          "h": 21
+        },
+        {
+          "tag": "a",
+          "text": "AgentClean",
+          "w": 98,
+          "h": 21
+        },
+        {
+          "tag": "a",
+          "text": "OG Image Generator",
+          "w": 169,
+          "h": 21
+        },
+        {
+          "tag": "a",
+          "text": "Canadian AI Archives",
+          "w": 177,
+          "h": 21
+        },
+        {
+          "tag": "a",
+          "text": "Bloodclip",
+          "w": 77,
+          "h": 21
+        },
+        {
+          "tag": "a",
+          "text": "Open Sound",
+          "w": 103,
+          "h": 21
+        },
+        {
+          "tag": "a",
+          "text": "Open Voice",
+          "w": 96,
+          "h": 21
+        },
+        {
+          "tag": "a",
+          "text": "Open Motion",
+          "w": 107,
+          "h": 21
+        },
+        {
+          "tag": "a",
+          "text": "Open MCP",
+          "w": 89,
+          "h": 21
+        },
+        {
+          "tag": "a",
+          "text": "Open Verify",
+          "w": 99,
+          "h": 21
+        },
+        {
+          "tag": "a",
+          "text": "Open Demo",
+          "w": 98,
+          "h": 21
+        },
+        {
+          "tag": "a",
+          "text": "Open Theme",
+          "w": 107,
+          "h": 21
+        },
+        {
+          "tag": "a",
+          "text": "Blood Sigil",
+          "w": 86,
+          "h": 21
+        },
+        {
+          "tag": "a",
+          "text": "Bloodwind",
+          "w": 88,
+          "h": 21
+        }
+      ],
+      "smallTargetCount": 24,
+      "canonical": "https://open.canadian-ai.ca",
+      "hreflang": [
+        "en:https://open.canadian-ai.ca",
+        "fr:https://open.canadian-ai.ca/fr",
+        "x-default:https://open.canadian-ai.ca"
+      ],
+      "description": "Tools, packages and experiments that Canadian AI shares: what each one is for, whether you can use it today, and where to find it.",
+      "ogImage": "https://open.canadian-ai.ca/og/en/home.png",
+      "ogUrl": "https://open.canadian-ai.ca",
+      "jsonLd": [
+        "{\"@context\":\"https://schema.org\",\"@type\":\"CollectionPage\",\"name\":\"Canadian AI Open — Open tools for everyone\",\"description\":\"Tools, packages and experiments that Canadian AI shares: what each one is for, whether you can use it today, and where to find it.\",\"url\":\"https://open.canadian-ai.ca/\",\"inLanguage\":\"en-CA\",\"publisher\":{\"@type\":\"Organization\",\"name\":\"Canadian AI Solutions\",\"url\":\"https://canadian-ai.ca\"},\"mainEntity\":{\"@type\":\"ItemList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\""
+      ],
+      "fontInter": "Inter, \"Inter Fallback\", system-ui, sans-serif",
+      "iframes": [
+        {
+          "title": "Watch an agent fill in a form",
+          "src": "https://brand.canadian-ai.ca/open-preview/en/demo?theme=dark",
+          "h": 400
+        }
+      ],
+      "links": 60,
+      "forms": 1,
+      "manifest": null
+    },
+    {
+      "label": "sound-390-dark",
+      "route": "/projects/open-sound",
+      "scheme": "dark",
+      "title": "Open Sound · Canadian AI Open",
+      "lang": "en-CA",
+      "theme": "dark",
+      "innerWidth": 390,
+      "scrollWidth": 390,
+      "scrollHeight": 2405,
+      "h1": [
+        "Open Sound"
+      ],
+      "h2": [
+        "What it is for",
+        "Try it here",
+        "See also"
+      ],
+      "controls": 15,
+      "smallTargets": [
+        {
+          "tag": "a",
+          "text": "Skip to projects",
+          "w": 1,
+          "h": 1
+        },
+        {
+          "tag": "a",
+          "text": "Canadian AI Open",
+          "w": 201,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "FR Français",
+          "w": 33,
+          "h": 44
+        }
+      ],
+      "smallTargetCount": 3,
+      "canonical": "https://open.canadian-ai.ca/projects/open-sound",
+      "hreflang": [
+        "en:https://open.canadian-ai.ca/projects/open-sound",
+        "fr:https://open.canadian-ai.ca/fr/projets/open-sound",
+        "x-default:https://open.canadian-ai.ca/projects/open-sound"
+      ],
+      "description": "Interface sounds you name by what happened. Off until somebody turns them on.",
+      "ogImage": "https://open.canadian-ai.ca/og/en/open-sound.png",
+      "ogUrl": "https://open.canadian-ai.ca/projects/open-sound",
+      "jsonLd": [
+        "{\"@context\":\"https://schema.org\",\"@type\":\"SoftwareSourceCode\",\"name\":\"Open Sound\",\"description\":\"Interface sounds you name by what happened. Off until somebody turns them on.\",\"url\":\"https://open.canadian-ai.ca/projects/open-sound\",\"inLanguage\":\"en-CA\",\"publisher\":{\"@type\":\"Organization\",\"name\":\"Canadian AI Solutions\",\"url\":\"https://canadian-ai.ca\"},\"programmingLanguage\":[\"TypeScript\",\"Web Audio\"],\"dateModified\":\"2026-12-30\",\"targetProduct\":{\"@type\":\"WebApplication\",\"name\":\"Open Sound\",\"url\":\"ht"
+      ],
+      "fontInter": "Inter, \"Inter Fallback\", system-ui, sans-serif",
+      "iframes": [
+        {
+          "title": "Try it here: Open Sound",
+          "src": "https://brand.canadian-ai.ca/open-preview/en/sound?theme=dark",
+          "h": 420
+        }
+      ],
+      "links": 16,
+      "forms": 0,
+      "manifest": null
+    },
+    {
+      "label": "home-768-light",
+      "route": "/",
+      "scheme": "light",
+      "title": "Canadian AI Open — Open tools for everyone",
+      "lang": "en-CA",
+      "theme": "light",
+      "innerWidth": 768,
+      "scrollWidth": 768,
+      "scrollHeight": 5270,
+      "h1": [
+        "Open tools.\nPractical research."
+      ],
+      "h2": [
+        "Try it now",
+        "Projects"
+      ],
+      "controls": 69,
+      "smallTargets": [
+        {
+          "tag": "a",
+          "text": "Skip to projects",
+          "w": 1,
+          "h": 1
+        },
+        {
+          "tag": "a",
+          "text": "Canadian AI Open",
+          "w": 201,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "Projects",
+          "w": 55,
+          "h": 36
+        },
+        {
+          "tag": "button",
+          "text": "Switch to dark mode",
+          "w": 40,
+          "h": 40
+        },
+        {
+          "tag": "a",
+          "text": "GitHub",
+          "w": 104,
+          "h": 40
+        },
+        {
+          "tag": "a",
+          "text": "BloodTTS",
+          "w": 91,
+          "h": 24
+        },
+        {
+          "tag": "a",
+          "text": "Source",
+          "w": 91,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "Try it",
+          "w": 74,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "Canadian AI Directory",
+          "w": 201,
+          "h": 24
+        },
+        {
+          "tag": "a",
+          "text": "Try it",
+          "w": 76,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "Shadcn OpenTUI",
+          "w": 155,
+          "h": 24
+        },
+        {
+          "tag": "a",
+          "text": "Source",
+          "w": 91,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "Try it",
+          "w": 74,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "Sequence Flow",
+          "w": 141,
+          "h": 24
+        },
+        {
+          "tag": "a",
+          "text": "Source",
+          "w": 91,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "Try it",
+          "w": 74,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "GIRL",
+          "w": 43,
+          "h": 24
+        },
+        {
+          "tag": "a",
+          "text": "Source",
+          "w": 91,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "Try it",
+          "w": 74,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "Favicon Generator",
+          "w": 169,
+          "h": 24
+        },
+        {
+          "tag": "a",
+          "text": "Source",
+          "w": 91,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "Try it",
+          "w": 74,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "v0 Templates",
+          "w": 124,
+          "h": 24
+        },
+        {
+          "tag": "a",
+          "text": "Source",
+          "w": 91,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "Try it",
+          "w": 74,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "AgentClean",
+          "w": 109,
+          "h": 24
+        },
+        {
+          "tag": "a",
+          "text": "Source",
+          "w": 91,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "Try it",
+          "w": 74,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "OG Image Generator",
+          "w": 188,
+          "h": 24
+        },
+        {
+          "tag": "a",
+          "text": "Source",
+          "w": 91,
+          "h": 32
+        }
+      ],
+      "smallTargetCount": 50,
+      "canonical": "https://open.canadian-ai.ca",
+      "hreflang": [
+        "en:https://open.canadian-ai.ca",
+        "fr:https://open.canadian-ai.ca/fr",
+        "x-default:https://open.canadian-ai.ca"
+      ],
+      "description": "Tools, packages and experiments that Canadian AI shares: what each one is for, whether you can use it today, and where to find it.",
+      "ogImage": "https://open.canadian-ai.ca/og/en/home.png",
+      "ogUrl": "https://open.canadian-ai.ca",
+      "jsonLd": [
+        "{\"@context\":\"https://schema.org\",\"@type\":\"CollectionPage\",\"name\":\"Canadian AI Open — Open tools for everyone\",\"description\":\"Tools, packages and experiments that Canadian AI shares: what each one is for, whether you can use it today, and where to find it.\",\"url\":\"https://open.canadian-ai.ca/\",\"inLanguage\":\"en-CA\",\"publisher\":{\"@type\":\"Organization\",\"name\":\"Canadian AI Solutions\",\"url\":\"https://canadian-ai.ca\"},\"mainEntity\":{\"@type\":\"ItemList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\""
+      ],
+      "fontInter": "Inter, \"Inter Fallback\", system-ui, sans-serif",
+      "iframes": [
+        {
+          "title": "Watch an agent fill in a form",
+          "src": "https://brand.canadian-ai.ca/open-preview/en/demo?theme=light",
+          "h": 400
+        }
+      ],
+      "links": 60,
+      "forms": 1,
+      "manifest": null
+    },
+    {
+      "label": "fr-home-768-light",
+      "route": "/fr",
+      "scheme": "light",
+      "title": "Canadian AI Open — Des outils libres pour tout le monde",
+      "lang": "fr-CA",
+      "theme": "light",
+      "innerWidth": 768,
+      "scrollWidth": 768,
+      "scrollHeight": 5390,
+      "h1": [
+        "Outils libres.\nRecherche pratique."
+      ],
+      "h2": [
+        "Essayez tout de suite",
+        "Projets"
+      ],
+      "controls": 69,
+      "smallTargets": [
+        {
+          "tag": "a",
+          "text": "Aller aux projets",
+          "w": 1,
+          "h": 1
+        },
+        {
+          "tag": "a",
+          "text": "Canadian AI Open",
+          "w": 201,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "Projets",
+          "w": 47,
+          "h": 36
+        },
+        {
+          "tag": "button",
+          "text": "Passer au mode sombre",
+          "w": 40,
+          "h": 40
+        },
+        {
+          "tag": "a",
+          "text": "GitHub",
+          "w": 104,
+          "h": 40
+        },
+        {
+          "tag": "a",
+          "text": "BloodTTS",
+          "w": 91,
+          "h": 24
+        },
+        {
+          "tag": "a",
+          "text": "Code source",
+          "w": 129,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "Essayer",
+          "w": 93,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "Canadian AI Directory",
+          "w": 201,
+          "h": 24
+        },
+        {
+          "tag": "a",
+          "text": "Essayer",
+          "w": 95,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "Shadcn OpenTUI",
+          "w": 155,
+          "h": 24
+        },
+        {
+          "tag": "a",
+          "text": "Code source",
+          "w": 129,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "Essayer",
+          "w": 93,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "Sequence Flow",
+          "w": 141,
+          "h": 24
+        },
+        {
+          "tag": "a",
+          "text": "Code source",
+          "w": 129,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "Essayer",
+          "w": 93,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "GIRL",
+          "w": 43,
+          "h": 24
+        },
+        {
+          "tag": "a",
+          "text": "Code source",
+          "w": 129,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "Essayer",
+          "w": 93,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "Favicon Generator",
+          "w": 169,
+          "h": 24
+        },
+        {
+          "tag": "a",
+          "text": "Code source",
+          "w": 129,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "Essayer",
+          "w": 93,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "v0 Templates",
+          "w": 124,
+          "h": 24
+        },
+        {
+          "tag": "a",
+          "text": "Code source",
+          "w": 129,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "Essayer",
+          "w": 93,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "AgentClean",
+          "w": 109,
+          "h": 24
+        },
+        {
+          "tag": "a",
+          "text": "Code source",
+          "w": 129,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "Essayer",
+          "w": 93,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "OG Image Generator",
+          "w": 188,
+          "h": 24
+        },
+        {
+          "tag": "a",
+          "text": "Code source",
+          "w": 129,
+          "h": 32
+        }
+      ],
+      "smallTargetCount": 49,
+      "canonical": "https://open.canadian-ai.ca/fr",
+      "hreflang": [
+        "en:https://open.canadian-ai.ca",
+        "fr:https://open.canadian-ai.ca/fr",
+        "x-default:https://open.canadian-ai.ca"
+      ],
+      "description": "Les outils, paquets et expériences que Canadian AI partage : à quoi sert chacun, si vous pouvez l’utiliser aujourd’hui et où le trouver.",
+      "ogImage": "https://open.canadian-ai.ca/og/fr/home.png",
+      "ogUrl": "https://open.canadian-ai.ca/fr",
+      "jsonLd": [
+        "{\"@context\":\"https://schema.org\",\"@type\":\"CollectionPage\",\"name\":\"Canadian AI Open — Des outils libres pour tout le monde\",\"description\":\"Les outils, paquets et expériences que Canadian AI partage : à quoi sert chacun, si vous pouvez l’utiliser aujourd’hui et où le trouver.\",\"url\":\"https://open.canadian-ai.ca/fr\",\"inLanguage\":\"fr-CA\",\"publisher\":{\"@type\":\"Organization\",\"name\":\"Canadian AI Solutions\",\"url\":\"https://canadian-ai.ca\"},\"mainEntity\":{\"@type\":\"ItemList\",\"itemListElement\":[{\"@type\":\"Lis"
+      ],
+      "fontInter": "Inter, \"Inter Fallback\", system-ui, sans-serif",
+      "iframes": [
+        {
+          "title": "Regardez un agent remplir un formulaire",
+          "src": "https://brand.canadian-ai.ca/open-preview/fr/demo?theme=light",
+          "h": 400
+        }
+      ],
+      "links": 60,
+      "forms": 1,
+      "manifest": null
+    },
+    {
+      "label": "sound-768-light",
+      "route": "/projects/open-sound",
+      "scheme": "light",
+      "title": "Open Sound · Canadian AI Open",
+      "lang": "en-CA",
+      "theme": "light",
+      "innerWidth": 768,
+      "scrollWidth": 768,
+      "scrollHeight": 2040,
+      "h1": [
+        "Open Sound"
+      ],
+      "h2": [
+        "What it is for",
+        "Try it here",
+        "See also"
+      ],
+      "controls": 17,
+      "smallTargets": [
+        {
+          "tag": "a",
+          "text": "Skip to projects",
+          "w": 1,
+          "h": 1
+        },
+        {
+          "tag": "a",
+          "text": "Canadian AI Open",
+          "w": 201,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "Projects",
+          "w": 55,
+          "h": 36
+        },
+        {
+          "tag": "button",
+          "text": "Switch to dark mode",
+          "w": 40,
+          "h": 40
+        },
+        {
+          "tag": "a",
+          "text": "GitHub",
+          "w": 104,
+          "h": 40
+        },
+        {
+          "tag": "a",
+          "text": "Brand",
+          "w": 39,
+          "h": 44
+        }
+      ],
+      "smallTargetCount": 6,
+      "canonical": "https://open.canadian-ai.ca/projects/open-sound",
+      "hreflang": [
+        "en:https://open.canadian-ai.ca/projects/open-sound",
+        "fr:https://open.canadian-ai.ca/fr/projets/open-sound",
+        "x-default:https://open.canadian-ai.ca/projects/open-sound"
+      ],
+      "description": "Interface sounds you name by what happened. Off until somebody turns them on.",
+      "ogImage": "https://open.canadian-ai.ca/og/en/open-sound.png",
+      "ogUrl": "https://open.canadian-ai.ca/projects/open-sound",
+      "jsonLd": [
+        "{\"@context\":\"https://schema.org\",\"@type\":\"SoftwareSourceCode\",\"name\":\"Open Sound\",\"description\":\"Interface sounds you name by what happened. Off until somebody turns them on.\",\"url\":\"https://open.canadian-ai.ca/projects/open-sound\",\"inLanguage\":\"en-CA\",\"publisher\":{\"@type\":\"Organization\",\"name\":\"Canadian AI Solutions\",\"url\":\"https://canadian-ai.ca\"},\"programmingLanguage\":[\"TypeScript\",\"Web Audio\"],\"dateModified\":\"2026-12-30\",\"targetProduct\":{\"@type\":\"WebApplication\",\"name\":\"Open Sound\",\"url\":\"ht"
+      ],
+      "fontInter": "Inter, \"Inter Fallback\", system-ui, sans-serif",
+      "iframes": [
+        {
+          "title": "Try it here: Open Sound",
+          "src": "https://brand.canadian-ai.ca/open-preview/en/sound?theme=light",
+          "h": 420
+        }
+      ],
+      "links": 16,
+      "forms": 0,
+      "manifest": null
+    },
+    {
+      "label": "fr-sound-768-light",
+      "route": "/fr/projets/open-sound",
+      "scheme": "light",
+      "title": "Open Sound · Canadian AI Open",
+      "lang": "fr-CA",
+      "theme": "light",
+      "innerWidth": 768,
+      "scrollWidth": 768,
+      "scrollHeight": 2109,
+      "h1": [
+        "Open Sound"
+      ],
+      "h2": [
+        "À quoi ça sert",
+        "Essayez-le ici",
+        "Voir aussi"
+      ],
+      "controls": 17,
+      "smallTargets": [
+        {
+          "tag": "a",
+          "text": "Aller aux projets",
+          "w": 1,
+          "h": 1
+        },
+        {
+          "tag": "a",
+          "text": "Canadian AI Open",
+          "w": 201,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "Projets",
+          "w": 47,
+          "h": 36
+        },
+        {
+          "tag": "button",
+          "text": "Passer au mode sombre",
+          "w": 40,
+          "h": 40
+        },
+        {
+          "tag": "a",
+          "text": "GitHub",
+          "w": 104,
+          "h": 40
+        }
+      ],
+      "smallTargetCount": 5,
+      "canonical": "https://open.canadian-ai.ca/fr/projets/open-sound",
+      "hreflang": [
+        "en:https://open.canadian-ai.ca/projects/open-sound",
+        "fr:https://open.canadian-ai.ca/fr/projets/open-sound",
+        "x-default:https://open.canadian-ai.ca/projects/open-sound"
+      ],
+      "description": "Des sons d’interface nommés selon ce qui arrive. Silencieux tant que personne ne les active.",
+      "ogImage": "https://open.canadian-ai.ca/og/fr/open-sound.png",
+      "ogUrl": "https://open.canadian-ai.ca/fr/projets/open-sound",
+      "jsonLd": [
+        "{\"@context\":\"https://schema.org\",\"@type\":\"SoftwareSourceCode\",\"name\":\"Open Sound\",\"description\":\"Des sons d’interface nommés selon ce qui arrive. Silencieux tant que personne ne les active.\",\"url\":\"https://open.canadian-ai.ca/fr/projets/open-sound\",\"inLanguage\":\"fr-CA\",\"publisher\":{\"@type\":\"Organization\",\"name\":\"Canadian AI Solutions\",\"url\":\"https://canadian-ai.ca\"},\"programmingLanguage\":[\"TypeScript\",\"Web Audio\"],\"dateModified\":\"2026-12-30\",\"targetProduct\":{\"@type\":\"WebApplication\",\"name\":\"Open"
+      ],
+      "fontInter": "Inter, \"Inter Fallback\", system-ui, sans-serif",
+      "iframes": [
+        {
+          "title": "Essayez-le ici: Open Sound",
+          "src": "https://brand.canadian-ai.ca/open-preview/fr/sound?theme=light",
+          "h": 420
+        }
+      ],
+      "links": 16,
+      "forms": 0,
+      "manifest": null
+    },
+    {
+      "label": "bloodclip-768-light",
+      "route": "/projects/bloodclip",
+      "scheme": "light",
+      "title": "Bloodclip · Canadian AI Open",
+      "lang": "en-CA",
+      "theme": "light",
+      "innerWidth": 768,
+      "scrollWidth": 768,
+      "scrollHeight": 1450,
+      "h1": [
+        "Bloodclip"
+      ],
+      "h2": [
+        "What it is for",
+        "See also"
+      ],
+      "controls": 16,
+      "smallTargets": [
+        {
+          "tag": "a",
+          "text": "Skip to projects",
+          "w": 1,
+          "h": 1
+        },
+        {
+          "tag": "a",
+          "text": "Canadian AI Open",
+          "w": 201,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "Projects",
+          "w": 55,
+          "h": 36
+        },
+        {
+          "tag": "button",
+          "text": "Switch to dark mode",
+          "w": 40,
+          "h": 40
+        },
+        {
+          "tag": "a",
+          "text": "GitHub",
+          "w": 104,
+          "h": 40
+        },
+        {
+          "tag": "a",
+          "text": "Brand",
+          "w": 39,
+          "h": 44
+        }
+      ],
+      "smallTargetCount": 6,
+      "canonical": "https://open.canadian-ai.ca/projects/bloodclip",
+      "hreflang": [
+        "en:https://open.canadian-ai.ca/projects/bloodclip",
+        "fr:https://open.canadian-ai.ca/fr/projets/bloodclip",
+        "x-default:https://open.canadian-ai.ca/projects/bloodclip"
+      ],
+      "description": "Turns a long talk into short vertical clips with captions, and writes down every edit it made.",
+      "ogImage": "https://open.canadian-ai.ca/og/en/bloodclip.png",
+      "ogUrl": "https://open.canadian-ai.ca/projects/bloodclip",
+      "jsonLd": [
+        "{\"@context\":\"https://schema.org\",\"@type\":\"SoftwareSourceCode\",\"name\":\"Bloodclip\",\"description\":\"Turns a long talk into short vertical clips with captions, and writes down every edit it made.\",\"url\":\"https://open.canadian-ai.ca/projects/bloodclip\",\"inLanguage\":\"en-CA\",\"publisher\":{\"@type\":\"Organization\",\"name\":\"Canadian AI Solutions\",\"url\":\"https://canadian-ai.ca\"},\"programmingLanguage\":[\"Blood\",\"Python\",\"FFmpeg\"],\"dateModified\":\"2026-12-29\"}"
+      ],
+      "fontInter": "Inter, \"Inter Fallback\", system-ui, sans-serif",
+      "iframes": [],
+      "links": 15,
+      "forms": 0,
+      "manifest": null
+    },
+    {
+      "label": "booking-768-light",
+      "route": "/booking",
+      "scheme": "light",
+      "title": "Book a haircut, three ways · Canadian AI Open",
+      "lang": "en-CA",
+      "theme": "light",
+      "innerWidth": 768,
+      "scrollWidth": 768,
+      "scrollHeight": 1169,
+      "h1": [
+        "Book a haircut, three ways"
+      ],
+      "h2": [],
+      "controls": 12,
+      "smallTargets": [
+        {
+          "tag": "a",
+          "text": "Skip to projects",
+          "w": 1,
+          "h": 1
+        },
+        {
+          "tag": "a",
+          "text": "Canadian AI Open",
+          "w": 201,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "Projects",
+          "w": 55,
+          "h": 36
+        },
+        {
+          "tag": "button",
+          "text": "Switch to dark mode",
+          "w": 40,
+          "h": 40
+        },
+        {
+          "tag": "a",
+          "text": "GitHub",
+          "w": 104,
+          "h": 40
+        },
+        {
+          "tag": "a",
+          "text": "Brand",
+          "w": 39,
+          "h": 44
+        }
+      ],
+      "smallTargetCount": 6,
+      "canonical": "https://open.canadian-ai.ca/booking",
+      "hreflang": [
+        "en:https://open.canadian-ai.ca/booking",
+        "fr:https://open.canadian-ai.ca/fr/booking",
+        "x-default:https://open.canadian-ai.ca/booking"
+      ],
+      "description": "Use the page yourself, watch the booking happen, or have it done for you. The shop is made up, and what you type stays in this tab.",
+      "ogImage": "https://open.canadian-ai.ca/og/en/open-demo.png",
+      "ogUrl": "https://open.canadian-ai.ca/booking",
+      "jsonLd": [],
+      "fontInter": "Inter, \"Inter Fallback\", system-ui, sans-serif",
+      "iframes": [
+        {
+          "title": "Book a haircut, three ways",
+          "src": "https://brand.canadian-ai.ca/open-preview/en/booking?theme=light",
+          "h": 749
+        }
+      ],
+      "links": 11,
+      "forms": 0,
+      "manifest": null
+    },
+    {
+      "label": "home-768-dark",
+      "route": "/",
+      "scheme": "dark",
+      "title": "Canadian AI Open — Open tools for everyone",
+      "lang": "en-CA",
+      "theme": "dark",
+      "innerWidth": 768,
+      "scrollWidth": 768,
+      "scrollHeight": 5270,
+      "h1": [
+        "Open tools.\nPractical research."
+      ],
+      "h2": [
+        "Try it now",
+        "Projects"
+      ],
+      "controls": 69,
+      "smallTargets": [
+        {
+          "tag": "a",
+          "text": "Skip to projects",
+          "w": 1,
+          "h": 1
+        },
+        {
+          "tag": "a",
+          "text": "Canadian AI Open",
+          "w": 201,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "Projects",
+          "w": 55,
+          "h": 36
+        },
+        {
+          "tag": "button",
+          "text": "Switch to light mode",
+          "w": 40,
+          "h": 40
+        },
+        {
+          "tag": "a",
+          "text": "GitHub",
+          "w": 104,
+          "h": 40
+        },
+        {
+          "tag": "a",
+          "text": "BloodTTS",
+          "w": 91,
+          "h": 24
+        },
+        {
+          "tag": "a",
+          "text": "Source",
+          "w": 91,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "Try it",
+          "w": 74,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "Canadian AI Directory",
+          "w": 201,
+          "h": 24
+        },
+        {
+          "tag": "a",
+          "text": "Try it",
+          "w": 76,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "Shadcn OpenTUI",
+          "w": 155,
+          "h": 24
+        },
+        {
+          "tag": "a",
+          "text": "Source",
+          "w": 91,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "Try it",
+          "w": 74,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "Sequence Flow",
+          "w": 141,
+          "h": 24
+        },
+        {
+          "tag": "a",
+          "text": "Source",
+          "w": 91,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "Try it",
+          "w": 74,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "GIRL",
+          "w": 43,
+          "h": 24
+        },
+        {
+          "tag": "a",
+          "text": "Source",
+          "w": 91,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "Try it",
+          "w": 74,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "Favicon Generator",
+          "w": 169,
+          "h": 24
+        },
+        {
+          "tag": "a",
+          "text": "Source",
+          "w": 91,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "Try it",
+          "w": 74,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "v0 Templates",
+          "w": 124,
+          "h": 24
+        },
+        {
+          "tag": "a",
+          "text": "Source",
+          "w": 91,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "Try it",
+          "w": 74,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "AgentClean",
+          "w": 109,
+          "h": 24
+        },
+        {
+          "tag": "a",
+          "text": "Source",
+          "w": 91,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "Try it",
+          "w": 74,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "OG Image Generator",
+          "w": 188,
+          "h": 24
+        },
+        {
+          "tag": "a",
+          "text": "Source",
+          "w": 91,
+          "h": 32
+        }
+      ],
+      "smallTargetCount": 50,
+      "canonical": "https://open.canadian-ai.ca",
+      "hreflang": [
+        "en:https://open.canadian-ai.ca",
+        "fr:https://open.canadian-ai.ca/fr",
+        "x-default:https://open.canadian-ai.ca"
+      ],
+      "description": "Tools, packages and experiments that Canadian AI shares: what each one is for, whether you can use it today, and where to find it.",
+      "ogImage": "https://open.canadian-ai.ca/og/en/home.png",
+      "ogUrl": "https://open.canadian-ai.ca",
+      "jsonLd": [
+        "{\"@context\":\"https://schema.org\",\"@type\":\"CollectionPage\",\"name\":\"Canadian AI Open — Open tools for everyone\",\"description\":\"Tools, packages and experiments that Canadian AI shares: what each one is for, whether you can use it today, and where to find it.\",\"url\":\"https://open.canadian-ai.ca/\",\"inLanguage\":\"en-CA\",\"publisher\":{\"@type\":\"Organization\",\"name\":\"Canadian AI Solutions\",\"url\":\"https://canadian-ai.ca\"},\"mainEntity\":{\"@type\":\"ItemList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\""
+      ],
+      "fontInter": "Inter, \"Inter Fallback\", system-ui, sans-serif",
+      "iframes": [
+        {
+          "title": "Watch an agent fill in a form",
+          "src": "https://brand.canadian-ai.ca/open-preview/en/demo?theme=dark",
+          "h": 400
+        }
+      ],
+      "links": 60,
+      "forms": 1,
+      "manifest": null
+    },
+    {
+      "label": "sound-768-dark",
+      "route": "/projects/open-sound",
+      "scheme": "dark",
+      "title": "Open Sound · Canadian AI Open",
+      "lang": "en-CA",
+      "theme": "dark",
+      "innerWidth": 768,
+      "scrollWidth": 768,
+      "scrollHeight": 2040,
+      "h1": [
+        "Open Sound"
+      ],
+      "h2": [
+        "What it is for",
+        "Try it here",
+        "See also"
+      ],
+      "controls": 17,
+      "smallTargets": [
+        {
+          "tag": "a",
+          "text": "Skip to projects",
+          "w": 1,
+          "h": 1
+        },
+        {
+          "tag": "a",
+          "text": "Canadian AI Open",
+          "w": 201,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "Projects",
+          "w": 55,
+          "h": 36
+        },
+        {
+          "tag": "button",
+          "text": "Switch to light mode",
+          "w": 40,
+          "h": 40
+        },
+        {
+          "tag": "a",
+          "text": "GitHub",
+          "w": 104,
+          "h": 40
+        },
+        {
+          "tag": "a",
+          "text": "Brand",
+          "w": 39,
+          "h": 44
+        }
+      ],
+      "smallTargetCount": 6,
+      "canonical": "https://open.canadian-ai.ca/projects/open-sound",
+      "hreflang": [
+        "en:https://open.canadian-ai.ca/projects/open-sound",
+        "fr:https://open.canadian-ai.ca/fr/projets/open-sound",
+        "x-default:https://open.canadian-ai.ca/projects/open-sound"
+      ],
+      "description": "Interface sounds you name by what happened. Off until somebody turns them on.",
+      "ogImage": "https://open.canadian-ai.ca/og/en/open-sound.png",
+      "ogUrl": "https://open.canadian-ai.ca/projects/open-sound",
+      "jsonLd": [
+        "{\"@context\":\"https://schema.org\",\"@type\":\"SoftwareSourceCode\",\"name\":\"Open Sound\",\"description\":\"Interface sounds you name by what happened. Off until somebody turns them on.\",\"url\":\"https://open.canadian-ai.ca/projects/open-sound\",\"inLanguage\":\"en-CA\",\"publisher\":{\"@type\":\"Organization\",\"name\":\"Canadian AI Solutions\",\"url\":\"https://canadian-ai.ca\"},\"programmingLanguage\":[\"TypeScript\",\"Web Audio\"],\"dateModified\":\"2026-12-30\",\"targetProduct\":{\"@type\":\"WebApplication\",\"name\":\"Open Sound\",\"url\":\"ht"
+      ],
+      "fontInter": "Inter, \"Inter Fallback\", system-ui, sans-serif",
+      "iframes": [
+        {
+          "title": "Try it here: Open Sound",
+          "src": "https://brand.canadian-ai.ca/open-preview/en/sound?theme=dark",
+          "h": 420
+        }
+      ],
+      "links": 16,
+      "forms": 0,
+      "manifest": null
+    },
+    {
+      "label": "home-1440-light",
+      "route": "/",
+      "scheme": "light",
+      "title": "Canadian AI Open — Open tools for everyone",
+      "lang": "en-CA",
+      "theme": "light",
+      "innerWidth": 1440,
+      "scrollWidth": 1440,
+      "scrollHeight": 3747,
+      "h1": [
+        "Open tools.\nPractical research."
+      ],
+      "h2": [
+        "Try it now",
+        "Projects"
+      ],
+      "controls": 69,
+      "smallTargets": [
+        {
+          "tag": "a",
+          "text": "Skip to projects",
+          "w": 1,
+          "h": 1
+        },
+        {
+          "tag": "a",
+          "text": "Canadian AI Open",
+          "w": 201,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "Projects",
+          "w": 55,
+          "h": 36
+        },
+        {
+          "tag": "button",
+          "text": "Switch to dark mode",
+          "w": 40,
+          "h": 40
+        },
+        {
+          "tag": "a",
+          "text": "GitHub",
+          "w": 104,
+          "h": 40
+        },
+        {
+          "tag": "a",
+          "text": "BloodTTS",
+          "w": 91,
+          "h": 24
+        },
+        {
+          "tag": "a",
+          "text": "Source",
+          "w": 91,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "Try it",
+          "w": 74,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "Canadian AI Directory",
+          "w": 201,
+          "h": 24
+        },
+        {
+          "tag": "a",
+          "text": "Try it",
+          "w": 76,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "Shadcn OpenTUI",
+          "w": 155,
+          "h": 24
+        },
+        {
+          "tag": "a",
+          "text": "Source",
+          "w": 91,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "Try it",
+          "w": 74,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "Sequence Flow",
+          "w": 141,
+          "h": 24
+        },
+        {
+          "tag": "a",
+          "text": "Source",
+          "w": 91,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "Try it",
+          "w": 74,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "GIRL",
+          "w": 43,
+          "h": 24
+        },
+        {
+          "tag": "a",
+          "text": "Source",
+          "w": 91,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "Try it",
+          "w": 74,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "Favicon Generator",
+          "w": 169,
+          "h": 24
+        },
+        {
+          "tag": "a",
+          "text": "Source",
+          "w": 91,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "Try it",
+          "w": 74,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "v0 Templates",
+          "w": 124,
+          "h": 24
+        },
+        {
+          "tag": "a",
+          "text": "Source",
+          "w": 91,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "Try it",
+          "w": 74,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "AgentClean",
+          "w": 109,
+          "h": 24
+        },
+        {
+          "tag": "a",
+          "text": "Source",
+          "w": 91,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "Try it",
+          "w": 74,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "OG Image Generator",
+          "w": 188,
+          "h": 24
+        },
+        {
+          "tag": "a",
+          "text": "Source",
+          "w": 91,
+          "h": 32
+        }
+      ],
+      "smallTargetCount": 50,
+      "canonical": "https://open.canadian-ai.ca",
+      "hreflang": [
+        "en:https://open.canadian-ai.ca",
+        "fr:https://open.canadian-ai.ca/fr",
+        "x-default:https://open.canadian-ai.ca"
+      ],
+      "description": "Tools, packages and experiments that Canadian AI shares: what each one is for, whether you can use it today, and where to find it.",
+      "ogImage": "https://open.canadian-ai.ca/og/en/home.png",
+      "ogUrl": "https://open.canadian-ai.ca",
+      "jsonLd": [
+        "{\"@context\":\"https://schema.org\",\"@type\":\"CollectionPage\",\"name\":\"Canadian AI Open — Open tools for everyone\",\"description\":\"Tools, packages and experiments that Canadian AI shares: what each one is for, whether you can use it today, and where to find it.\",\"url\":\"https://open.canadian-ai.ca/\",\"inLanguage\":\"en-CA\",\"publisher\":{\"@type\":\"Organization\",\"name\":\"Canadian AI Solutions\",\"url\":\"https://canadian-ai.ca\"},\"mainEntity\":{\"@type\":\"ItemList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\""
+      ],
+      "fontInter": "Inter, \"Inter Fallback\", system-ui, sans-serif",
+      "iframes": [
+        {
+          "title": "Watch an agent fill in a form",
+          "src": "https://brand.canadian-ai.ca/open-preview/en/demo?theme=light",
+          "h": 400
+        }
+      ],
+      "links": 60,
+      "forms": 1,
+      "manifest": null
+    },
+    {
+      "label": "fr-home-1440-light",
+      "route": "/fr",
+      "scheme": "light",
+      "title": "Canadian AI Open — Des outils libres pour tout le monde",
+      "lang": "fr-CA",
+      "theme": "light",
+      "innerWidth": 1440,
+      "scrollWidth": 1440,
+      "scrollHeight": 3838,
+      "h1": [
+        "Outils libres.\nRecherche pratique."
+      ],
+      "h2": [
+        "Essayez tout de suite",
+        "Projets"
+      ],
+      "controls": 69,
+      "smallTargets": [
+        {
+          "tag": "a",
+          "text": "Aller aux projets",
+          "w": 1,
+          "h": 1
+        },
+        {
+          "tag": "a",
+          "text": "Canadian AI Open",
+          "w": 201,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "Projets",
+          "w": 47,
+          "h": 36
+        },
+        {
+          "tag": "button",
+          "text": "Passer au mode sombre",
+          "w": 40,
+          "h": 40
+        },
+        {
+          "tag": "a",
+          "text": "GitHub",
+          "w": 104,
+          "h": 40
+        },
+        {
+          "tag": "a",
+          "text": "BloodTTS",
+          "w": 91,
+          "h": 24
+        },
+        {
+          "tag": "a",
+          "text": "Code source",
+          "w": 129,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "Essayer",
+          "w": 93,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "Canadian AI Directory",
+          "w": 201,
+          "h": 24
+        },
+        {
+          "tag": "a",
+          "text": "Essayer",
+          "w": 95,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "Shadcn OpenTUI",
+          "w": 155,
+          "h": 24
+        },
+        {
+          "tag": "a",
+          "text": "Code source",
+          "w": 129,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "Essayer",
+          "w": 93,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "Sequence Flow",
+          "w": 141,
+          "h": 24
+        },
+        {
+          "tag": "a",
+          "text": "Code source",
+          "w": 129,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "Essayer",
+          "w": 93,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "GIRL",
+          "w": 43,
+          "h": 24
+        },
+        {
+          "tag": "a",
+          "text": "Code source",
+          "w": 129,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "Essayer",
+          "w": 93,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "Favicon Generator",
+          "w": 169,
+          "h": 24
+        },
+        {
+          "tag": "a",
+          "text": "Code source",
+          "w": 129,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "Essayer",
+          "w": 93,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "v0 Templates",
+          "w": 124,
+          "h": 24
+        },
+        {
+          "tag": "a",
+          "text": "Code source",
+          "w": 129,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "Essayer",
+          "w": 93,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "AgentClean",
+          "w": 109,
+          "h": 24
+        },
+        {
+          "tag": "a",
+          "text": "Code source",
+          "w": 129,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "Essayer",
+          "w": 93,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "OG Image Generator",
+          "w": 188,
+          "h": 24
+        },
+        {
+          "tag": "a",
+          "text": "Code source",
+          "w": 129,
+          "h": 32
+        }
+      ],
+      "smallTargetCount": 49,
+      "canonical": "https://open.canadian-ai.ca/fr",
+      "hreflang": [
+        "en:https://open.canadian-ai.ca",
+        "fr:https://open.canadian-ai.ca/fr",
+        "x-default:https://open.canadian-ai.ca"
+      ],
+      "description": "Les outils, paquets et expériences que Canadian AI partage : à quoi sert chacun, si vous pouvez l’utiliser aujourd’hui et où le trouver.",
+      "ogImage": "https://open.canadian-ai.ca/og/fr/home.png",
+      "ogUrl": "https://open.canadian-ai.ca/fr",
+      "jsonLd": [
+        "{\"@context\":\"https://schema.org\",\"@type\":\"CollectionPage\",\"name\":\"Canadian AI Open — Des outils libres pour tout le monde\",\"description\":\"Les outils, paquets et expériences que Canadian AI partage : à quoi sert chacun, si vous pouvez l’utiliser aujourd’hui et où le trouver.\",\"url\":\"https://open.canadian-ai.ca/fr\",\"inLanguage\":\"fr-CA\",\"publisher\":{\"@type\":\"Organization\",\"name\":\"Canadian AI Solutions\",\"url\":\"https://canadian-ai.ca\"},\"mainEntity\":{\"@type\":\"ItemList\",\"itemListElement\":[{\"@type\":\"Lis"
+      ],
+      "fontInter": "Inter, \"Inter Fallback\", system-ui, sans-serif",
+      "iframes": [
+        {
+          "title": "Regardez un agent remplir un formulaire",
+          "src": "https://brand.canadian-ai.ca/open-preview/fr/demo?theme=light",
+          "h": 400
+        }
+      ],
+      "links": 60,
+      "forms": 1,
+      "manifest": null
+    },
+    {
+      "label": "sound-1440-light",
+      "route": "/projects/open-sound",
+      "scheme": "light",
+      "title": "Open Sound · Canadian AI Open",
+      "lang": "en-CA",
+      "theme": "light",
+      "innerWidth": 1440,
+      "scrollWidth": 1440,
+      "scrollHeight": 1733,
+      "h1": [
+        "Open Sound"
+      ],
+      "h2": [
+        "What it is for",
+        "Try it here",
+        "See also"
+      ],
+      "controls": 17,
+      "smallTargets": [
+        {
+          "tag": "a",
+          "text": "Skip to projects",
+          "w": 1,
+          "h": 1
+        },
+        {
+          "tag": "a",
+          "text": "Canadian AI Open",
+          "w": 201,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "Projects",
+          "w": 55,
+          "h": 36
+        },
+        {
+          "tag": "button",
+          "text": "Switch to dark mode",
+          "w": 40,
+          "h": 40
+        },
+        {
+          "tag": "a",
+          "text": "GitHub",
+          "w": 104,
+          "h": 40
+        },
+        {
+          "tag": "a",
+          "text": "Brand",
+          "w": 39,
+          "h": 44
+        }
+      ],
+      "smallTargetCount": 6,
+      "canonical": "https://open.canadian-ai.ca/projects/open-sound",
+      "hreflang": [
+        "en:https://open.canadian-ai.ca/projects/open-sound",
+        "fr:https://open.canadian-ai.ca/fr/projets/open-sound",
+        "x-default:https://open.canadian-ai.ca/projects/open-sound"
+      ],
+      "description": "Interface sounds you name by what happened. Off until somebody turns them on.",
+      "ogImage": "https://open.canadian-ai.ca/og/en/open-sound.png",
+      "ogUrl": "https://open.canadian-ai.ca/projects/open-sound",
+      "jsonLd": [
+        "{\"@context\":\"https://schema.org\",\"@type\":\"SoftwareSourceCode\",\"name\":\"Open Sound\",\"description\":\"Interface sounds you name by what happened. Off until somebody turns them on.\",\"url\":\"https://open.canadian-ai.ca/projects/open-sound\",\"inLanguage\":\"en-CA\",\"publisher\":{\"@type\":\"Organization\",\"name\":\"Canadian AI Solutions\",\"url\":\"https://canadian-ai.ca\"},\"programmingLanguage\":[\"TypeScript\",\"Web Audio\"],\"dateModified\":\"2026-12-30\",\"targetProduct\":{\"@type\":\"WebApplication\",\"name\":\"Open Sound\",\"url\":\"ht"
+      ],
+      "fontInter": "Inter, \"Inter Fallback\", system-ui, sans-serif",
+      "iframes": [
+        {
+          "title": "Try it here: Open Sound",
+          "src": "https://brand.canadian-ai.ca/open-preview/en/sound?theme=light",
+          "h": 477
+        }
+      ],
+      "links": 16,
+      "forms": 0,
+      "manifest": null
+    },
+    {
+      "label": "fr-sound-1440-light",
+      "route": "/fr/projets/open-sound",
+      "scheme": "light",
+      "title": "Open Sound · Canadian AI Open",
+      "lang": "fr-CA",
+      "theme": "light",
+      "innerWidth": 1440,
+      "scrollWidth": 1440,
+      "scrollHeight": 1779,
+      "h1": [
+        "Open Sound"
+      ],
+      "h2": [
+        "À quoi ça sert",
+        "Essayez-le ici",
+        "Voir aussi"
+      ],
+      "controls": 17,
+      "smallTargets": [
+        {
+          "tag": "a",
+          "text": "Aller aux projets",
+          "w": 1,
+          "h": 1
+        },
+        {
+          "tag": "a",
+          "text": "Canadian AI Open",
+          "w": 201,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "Projets",
+          "w": 47,
+          "h": 36
+        },
+        {
+          "tag": "button",
+          "text": "Passer au mode sombre",
+          "w": 40,
+          "h": 40
+        },
+        {
+          "tag": "a",
+          "text": "GitHub",
+          "w": 104,
+          "h": 40
+        }
+      ],
+      "smallTargetCount": 5,
+      "canonical": "https://open.canadian-ai.ca/fr/projets/open-sound",
+      "hreflang": [
+        "en:https://open.canadian-ai.ca/projects/open-sound",
+        "fr:https://open.canadian-ai.ca/fr/projets/open-sound",
+        "x-default:https://open.canadian-ai.ca/projects/open-sound"
+      ],
+      "description": "Des sons d’interface nommés selon ce qui arrive. Silencieux tant que personne ne les active.",
+      "ogImage": "https://open.canadian-ai.ca/og/fr/open-sound.png",
+      "ogUrl": "https://open.canadian-ai.ca/fr/projets/open-sound",
+      "jsonLd": [
+        "{\"@context\":\"https://schema.org\",\"@type\":\"SoftwareSourceCode\",\"name\":\"Open Sound\",\"description\":\"Des sons d’interface nommés selon ce qui arrive. Silencieux tant que personne ne les active.\",\"url\":\"https://open.canadian-ai.ca/fr/projets/open-sound\",\"inLanguage\":\"fr-CA\",\"publisher\":{\"@type\":\"Organization\",\"name\":\"Canadian AI Solutions\",\"url\":\"https://canadian-ai.ca\"},\"programmingLanguage\":[\"TypeScript\",\"Web Audio\"],\"dateModified\":\"2026-12-30\",\"targetProduct\":{\"@type\":\"WebApplication\",\"name\":\"Open"
+      ],
+      "fontInter": "Inter, \"Inter Fallback\", system-ui, sans-serif",
+      "iframes": [
+        {
+          "title": "Essayez-le ici: Open Sound",
+          "src": "https://brand.canadian-ai.ca/open-preview/fr/sound?theme=light",
+          "h": 477
+        }
+      ],
+      "links": 16,
+      "forms": 0,
+      "manifest": null
+    },
+    {
+      "label": "bloodclip-1440-light",
+      "route": "/projects/bloodclip",
+      "scheme": "light",
+      "title": "Bloodclip · Canadian AI Open",
+      "lang": "en-CA",
+      "theme": "light",
+      "innerWidth": 1440,
+      "scrollWidth": 1440,
+      "scrollHeight": 1132,
+      "h1": [
+        "Bloodclip"
+      ],
+      "h2": [
+        "What it is for",
+        "See also"
+      ],
+      "controls": 16,
+      "smallTargets": [
+        {
+          "tag": "a",
+          "text": "Skip to projects",
+          "w": 1,
+          "h": 1
+        },
+        {
+          "tag": "a",
+          "text": "Canadian AI Open",
+          "w": 201,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "Projects",
+          "w": 55,
+          "h": 36
+        },
+        {
+          "tag": "button",
+          "text": "Switch to dark mode",
+          "w": 40,
+          "h": 40
+        },
+        {
+          "tag": "a",
+          "text": "GitHub",
+          "w": 104,
+          "h": 40
+        },
+        {
+          "tag": "a",
+          "text": "Brand",
+          "w": 39,
+          "h": 44
+        }
+      ],
+      "smallTargetCount": 6,
+      "canonical": "https://open.canadian-ai.ca/projects/bloodclip",
+      "hreflang": [
+        "en:https://open.canadian-ai.ca/projects/bloodclip",
+        "fr:https://open.canadian-ai.ca/fr/projets/bloodclip",
+        "x-default:https://open.canadian-ai.ca/projects/bloodclip"
+      ],
+      "description": "Turns a long talk into short vertical clips with captions, and writes down every edit it made.",
+      "ogImage": "https://open.canadian-ai.ca/og/en/bloodclip.png",
+      "ogUrl": "https://open.canadian-ai.ca/projects/bloodclip",
+      "jsonLd": [
+        "{\"@context\":\"https://schema.org\",\"@type\":\"SoftwareSourceCode\",\"name\":\"Bloodclip\",\"description\":\"Turns a long talk into short vertical clips with captions, and writes down every edit it made.\",\"url\":\"https://open.canadian-ai.ca/projects/bloodclip\",\"inLanguage\":\"en-CA\",\"publisher\":{\"@type\":\"Organization\",\"name\":\"Canadian AI Solutions\",\"url\":\"https://canadian-ai.ca\"},\"programmingLanguage\":[\"Blood\",\"Python\",\"FFmpeg\"],\"dateModified\":\"2026-12-29\"}"
+      ],
+      "fontInter": "Inter, \"Inter Fallback\", system-ui, sans-serif",
+      "iframes": [],
+      "links": 15,
+      "forms": 0,
+      "manifest": null
+    },
+    {
+      "label": "booking-1440-light",
+      "route": "/booking",
+      "scheme": "light",
+      "title": "Book a haircut, three ways · Canadian AI Open",
+      "lang": "en-CA",
+      "theme": "light",
+      "innerWidth": 1440,
+      "scrollWidth": 1440,
+      "scrollHeight": 1045,
+      "h1": [
+        "Book a haircut, three ways"
+      ],
+      "h2": [],
+      "controls": 12,
+      "smallTargets": [
+        {
+          "tag": "a",
+          "text": "Skip to projects",
+          "w": 1,
+          "h": 1
+        },
+        {
+          "tag": "a",
+          "text": "Canadian AI Open",
+          "w": 201,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "Projects",
+          "w": 55,
+          "h": 36
+        },
+        {
+          "tag": "button",
+          "text": "Switch to dark mode",
+          "w": 40,
+          "h": 40
+        },
+        {
+          "tag": "a",
+          "text": "GitHub",
+          "w": 104,
+          "h": 40
+        },
+        {
+          "tag": "a",
+          "text": "Brand",
+          "w": 39,
+          "h": 44
+        }
+      ],
+      "smallTargetCount": 6,
+      "canonical": "https://open.canadian-ai.ca/booking",
+      "hreflang": [
+        "en:https://open.canadian-ai.ca/booking",
+        "fr:https://open.canadian-ai.ca/fr/booking",
+        "x-default:https://open.canadian-ai.ca/booking"
+      ],
+      "description": "Use the page yourself, watch the booking happen, or have it done for you. The shop is made up, and what you type stays in this tab.",
+      "ogImage": "https://open.canadian-ai.ca/og/en/open-demo.png",
+      "ogUrl": "https://open.canadian-ai.ca/booking",
+      "jsonLd": [],
+      "fontInter": "Inter, \"Inter Fallback\", system-ui, sans-serif",
+      "iframes": [
+        {
+          "title": "Book a haircut, three ways",
+          "src": "https://brand.canadian-ai.ca/open-preview/en/booking?theme=light",
+          "h": 677
+        }
+      ],
+      "links": 11,
+      "forms": 0,
+      "manifest": null
+    },
+    {
+      "label": "home-1440-dark",
+      "route": "/",
+      "scheme": "dark",
+      "title": "Canadian AI Open — Open tools for everyone",
+      "lang": "en-CA",
+      "theme": "dark",
+      "innerWidth": 1440,
+      "scrollWidth": 1440,
+      "scrollHeight": 3747,
+      "h1": [
+        "Open tools.\nPractical research."
+      ],
+      "h2": [
+        "Try it now",
+        "Projects"
+      ],
+      "controls": 69,
+      "smallTargets": [
+        {
+          "tag": "a",
+          "text": "Skip to projects",
+          "w": 1,
+          "h": 1
+        },
+        {
+          "tag": "a",
+          "text": "Canadian AI Open",
+          "w": 201,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "Projects",
+          "w": 55,
+          "h": 36
+        },
+        {
+          "tag": "button",
+          "text": "Switch to light mode",
+          "w": 40,
+          "h": 40
+        },
+        {
+          "tag": "a",
+          "text": "GitHub",
+          "w": 104,
+          "h": 40
+        },
+        {
+          "tag": "a",
+          "text": "BloodTTS",
+          "w": 91,
+          "h": 24
+        },
+        {
+          "tag": "a",
+          "text": "Source",
+          "w": 91,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "Try it",
+          "w": 74,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "Canadian AI Directory",
+          "w": 201,
+          "h": 24
+        },
+        {
+          "tag": "a",
+          "text": "Try it",
+          "w": 76,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "Shadcn OpenTUI",
+          "w": 155,
+          "h": 24
+        },
+        {
+          "tag": "a",
+          "text": "Source",
+          "w": 91,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "Try it",
+          "w": 74,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "Sequence Flow",
+          "w": 141,
+          "h": 24
+        },
+        {
+          "tag": "a",
+          "text": "Source",
+          "w": 91,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "Try it",
+          "w": 74,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "GIRL",
+          "w": 43,
+          "h": 24
+        },
+        {
+          "tag": "a",
+          "text": "Source",
+          "w": 91,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "Try it",
+          "w": 74,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "Favicon Generator",
+          "w": 169,
+          "h": 24
+        },
+        {
+          "tag": "a",
+          "text": "Source",
+          "w": 91,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "Try it",
+          "w": 74,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "v0 Templates",
+          "w": 124,
+          "h": 24
+        },
+        {
+          "tag": "a",
+          "text": "Source",
+          "w": 91,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "Try it",
+          "w": 74,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "AgentClean",
+          "w": 109,
+          "h": 24
+        },
+        {
+          "tag": "a",
+          "text": "Source",
+          "w": 91,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "Try it",
+          "w": 74,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "OG Image Generator",
+          "w": 188,
+          "h": 24
+        },
+        {
+          "tag": "a",
+          "text": "Source",
+          "w": 91,
+          "h": 32
+        }
+      ],
+      "smallTargetCount": 50,
+      "canonical": "https://open.canadian-ai.ca",
+      "hreflang": [
+        "en:https://open.canadian-ai.ca",
+        "fr:https://open.canadian-ai.ca/fr",
+        "x-default:https://open.canadian-ai.ca"
+      ],
+      "description": "Tools, packages and experiments that Canadian AI shares: what each one is for, whether you can use it today, and where to find it.",
+      "ogImage": "https://open.canadian-ai.ca/og/en/home.png",
+      "ogUrl": "https://open.canadian-ai.ca",
+      "jsonLd": [
+        "{\"@context\":\"https://schema.org\",\"@type\":\"CollectionPage\",\"name\":\"Canadian AI Open — Open tools for everyone\",\"description\":\"Tools, packages and experiments that Canadian AI shares: what each one is for, whether you can use it today, and where to find it.\",\"url\":\"https://open.canadian-ai.ca/\",\"inLanguage\":\"en-CA\",\"publisher\":{\"@type\":\"Organization\",\"name\":\"Canadian AI Solutions\",\"url\":\"https://canadian-ai.ca\"},\"mainEntity\":{\"@type\":\"ItemList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\""
+      ],
+      "fontInter": "Inter, \"Inter Fallback\", system-ui, sans-serif",
+      "iframes": [
+        {
+          "title": "Watch an agent fill in a form",
+          "src": "https://brand.canadian-ai.ca/open-preview/en/demo?theme=dark",
+          "h": 400
+        }
+      ],
+      "links": 60,
+      "forms": 1,
+      "manifest": null
+    },
+    {
+      "label": "fr-home-1440-dark",
+      "route": "/fr",
+      "scheme": "dark",
+      "title": "Canadian AI Open — Des outils libres pour tout le monde",
+      "lang": "fr-CA",
+      "theme": "dark",
+      "innerWidth": 1440,
+      "scrollWidth": 1440,
+      "scrollHeight": 3838,
+      "h1": [
+        "Outils libres.\nRecherche pratique."
+      ],
+      "h2": [
+        "Essayez tout de suite",
+        "Projets"
+      ],
+      "controls": 69,
+      "smallTargets": [
+        {
+          "tag": "a",
+          "text": "Aller aux projets",
+          "w": 1,
+          "h": 1
+        },
+        {
+          "tag": "a",
+          "text": "Canadian AI Open",
+          "w": 201,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "Projets",
+          "w": 47,
+          "h": 36
+        },
+        {
+          "tag": "button",
+          "text": "Passer au mode clair",
+          "w": 40,
+          "h": 40
+        },
+        {
+          "tag": "a",
+          "text": "GitHub",
+          "w": 104,
+          "h": 40
+        },
+        {
+          "tag": "a",
+          "text": "BloodTTS",
+          "w": 91,
+          "h": 24
+        },
+        {
+          "tag": "a",
+          "text": "Code source",
+          "w": 129,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "Essayer",
+          "w": 93,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "Canadian AI Directory",
+          "w": 201,
+          "h": 24
+        },
+        {
+          "tag": "a",
+          "text": "Essayer",
+          "w": 95,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "Shadcn OpenTUI",
+          "w": 155,
+          "h": 24
+        },
+        {
+          "tag": "a",
+          "text": "Code source",
+          "w": 129,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "Essayer",
+          "w": 93,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "Sequence Flow",
+          "w": 141,
+          "h": 24
+        },
+        {
+          "tag": "a",
+          "text": "Code source",
+          "w": 129,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "Essayer",
+          "w": 93,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "GIRL",
+          "w": 43,
+          "h": 24
+        },
+        {
+          "tag": "a",
+          "text": "Code source",
+          "w": 129,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "Essayer",
+          "w": 93,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "Favicon Generator",
+          "w": 169,
+          "h": 24
+        },
+        {
+          "tag": "a",
+          "text": "Code source",
+          "w": 129,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "Essayer",
+          "w": 93,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "v0 Templates",
+          "w": 124,
+          "h": 24
+        },
+        {
+          "tag": "a",
+          "text": "Code source",
+          "w": 129,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "Essayer",
+          "w": 93,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "AgentClean",
+          "w": 109,
+          "h": 24
+        },
+        {
+          "tag": "a",
+          "text": "Code source",
+          "w": 129,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "Essayer",
+          "w": 93,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "OG Image Generator",
+          "w": 188,
+          "h": 24
+        },
+        {
+          "tag": "a",
+          "text": "Code source",
+          "w": 129,
+          "h": 32
+        }
+      ],
+      "smallTargetCount": 49,
+      "canonical": "https://open.canadian-ai.ca/fr",
+      "hreflang": [
+        "en:https://open.canadian-ai.ca",
+        "fr:https://open.canadian-ai.ca/fr",
+        "x-default:https://open.canadian-ai.ca"
+      ],
+      "description": "Les outils, paquets et expériences que Canadian AI partage : à quoi sert chacun, si vous pouvez l’utiliser aujourd’hui et où le trouver.",
+      "ogImage": "https://open.canadian-ai.ca/og/fr/home.png",
+      "ogUrl": "https://open.canadian-ai.ca/fr",
+      "jsonLd": [
+        "{\"@context\":\"https://schema.org\",\"@type\":\"CollectionPage\",\"name\":\"Canadian AI Open — Des outils libres pour tout le monde\",\"description\":\"Les outils, paquets et expériences que Canadian AI partage : à quoi sert chacun, si vous pouvez l’utiliser aujourd’hui et où le trouver.\",\"url\":\"https://open.canadian-ai.ca/fr\",\"inLanguage\":\"fr-CA\",\"publisher\":{\"@type\":\"Organization\",\"name\":\"Canadian AI Solutions\",\"url\":\"https://canadian-ai.ca\"},\"mainEntity\":{\"@type\":\"ItemList\",\"itemListElement\":[{\"@type\":\"Lis"
+      ],
+      "fontInter": "Inter, \"Inter Fallback\", system-ui, sans-serif",
+      "iframes": [
+        {
+          "title": "Regardez un agent remplir un formulaire",
+          "src": "https://brand.canadian-ai.ca/open-preview/fr/demo?theme=dark",
+          "h": 400
+        }
+      ],
+      "links": 60,
+      "forms": 1,
+      "manifest": null
+    },
+    {
+      "label": "sound-1440-dark",
+      "route": "/projects/open-sound",
+      "scheme": "dark",
+      "title": "Open Sound · Canadian AI Open",
+      "lang": "en-CA",
+      "theme": "dark",
+      "innerWidth": 1440,
+      "scrollWidth": 1440,
+      "scrollHeight": 1733,
+      "h1": [
+        "Open Sound"
+      ],
+      "h2": [
+        "What it is for",
+        "Try it here",
+        "See also"
+      ],
+      "controls": 17,
+      "smallTargets": [
+        {
+          "tag": "a",
+          "text": "Skip to projects",
+          "w": 1,
+          "h": 1
+        },
+        {
+          "tag": "a",
+          "text": "Canadian AI Open",
+          "w": 201,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "Projects",
+          "w": 55,
+          "h": 36
+        },
+        {
+          "tag": "button",
+          "text": "Switch to light mode",
+          "w": 40,
+          "h": 40
+        },
+        {
+          "tag": "a",
+          "text": "GitHub",
+          "w": 104,
+          "h": 40
+        },
+        {
+          "tag": "a",
+          "text": "Brand",
+          "w": 39,
+          "h": 44
+        }
+      ],
+      "smallTargetCount": 6,
+      "canonical": "https://open.canadian-ai.ca/projects/open-sound",
+      "hreflang": [
+        "en:https://open.canadian-ai.ca/projects/open-sound",
+        "fr:https://open.canadian-ai.ca/fr/projets/open-sound",
+        "x-default:https://open.canadian-ai.ca/projects/open-sound"
+      ],
+      "description": "Interface sounds you name by what happened. Off until somebody turns them on.",
+      "ogImage": "https://open.canadian-ai.ca/og/en/open-sound.png",
+      "ogUrl": "https://open.canadian-ai.ca/projects/open-sound",
+      "jsonLd": [
+        "{\"@context\":\"https://schema.org\",\"@type\":\"SoftwareSourceCode\",\"name\":\"Open Sound\",\"description\":\"Interface sounds you name by what happened. Off until somebody turns them on.\",\"url\":\"https://open.canadian-ai.ca/projects/open-sound\",\"inLanguage\":\"en-CA\",\"publisher\":{\"@type\":\"Organization\",\"name\":\"Canadian AI Solutions\",\"url\":\"https://canadian-ai.ca\"},\"programmingLanguage\":[\"TypeScript\",\"Web Audio\"],\"dateModified\":\"2026-12-30\",\"targetProduct\":{\"@type\":\"WebApplication\",\"name\":\"Open Sound\",\"url\":\"ht"
+      ],
+      "fontInter": "Inter, \"Inter Fallback\", system-ui, sans-serif",
+      "iframes": [
+        {
+          "title": "Try it here: Open Sound",
+          "src": "https://brand.canadian-ai.ca/open-preview/en/sound?theme=dark",
+          "h": 477
+        }
+      ],
+      "links": 16,
+      "forms": 0,
+      "manifest": null
+    },
+    {
+      "label": "fr-sound-1440-dark",
+      "route": "/fr/projets/open-sound",
+      "scheme": "dark",
+      "title": "Open Sound · Canadian AI Open",
+      "lang": "fr-CA",
+      "theme": "dark",
+      "innerWidth": 1440,
+      "scrollWidth": 1440,
+      "scrollHeight": 1779,
+      "h1": [
+        "Open Sound"
+      ],
+      "h2": [
+        "À quoi ça sert",
+        "Essayez-le ici",
+        "Voir aussi"
+      ],
+      "controls": 17,
+      "smallTargets": [
+        {
+          "tag": "a",
+          "text": "Aller aux projets",
+          "w": 1,
+          "h": 1
+        },
+        {
+          "tag": "a",
+          "text": "Canadian AI Open",
+          "w": 201,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "Projets",
+          "w": 47,
+          "h": 36
+        },
+        {
+          "tag": "button",
+          "text": "Passer au mode clair",
+          "w": 40,
+          "h": 40
+        },
+        {
+          "tag": "a",
+          "text": "GitHub",
+          "w": 104,
+          "h": 40
+        }
+      ],
+      "smallTargetCount": 5,
+      "canonical": "https://open.canadian-ai.ca/fr/projets/open-sound",
+      "hreflang": [
+        "en:https://open.canadian-ai.ca/projects/open-sound",
+        "fr:https://open.canadian-ai.ca/fr/projets/open-sound",
+        "x-default:https://open.canadian-ai.ca/projects/open-sound"
+      ],
+      "description": "Des sons d’interface nommés selon ce qui arrive. Silencieux tant que personne ne les active.",
+      "ogImage": "https://open.canadian-ai.ca/og/fr/open-sound.png",
+      "ogUrl": "https://open.canadian-ai.ca/fr/projets/open-sound",
+      "jsonLd": [
+        "{\"@context\":\"https://schema.org\",\"@type\":\"SoftwareSourceCode\",\"name\":\"Open Sound\",\"description\":\"Des sons d’interface nommés selon ce qui arrive. Silencieux tant que personne ne les active.\",\"url\":\"https://open.canadian-ai.ca/fr/projets/open-sound\",\"inLanguage\":\"fr-CA\",\"publisher\":{\"@type\":\"Organization\",\"name\":\"Canadian AI Solutions\",\"url\":\"https://canadian-ai.ca\"},\"programmingLanguage\":[\"TypeScript\",\"Web Audio\"],\"dateModified\":\"2026-12-30\",\"targetProduct\":{\"@type\":\"WebApplication\",\"name\":\"Open"
+      ],
+      "fontInter": "Inter, \"Inter Fallback\", system-ui, sans-serif",
+      "iframes": [
+        {
+          "title": "Essayez-le ici: Open Sound",
+          "src": "https://brand.canadian-ai.ca/open-preview/fr/sound?theme=dark",
+          "h": 477
+        }
+      ],
+      "links": 16,
+      "forms": 0,
+      "manifest": null
+    },
+    {
+      "label": "bloodclip-1440-dark",
+      "route": "/projects/bloodclip",
+      "scheme": "dark",
+      "title": "Bloodclip · Canadian AI Open",
+      "lang": "en-CA",
+      "theme": "dark",
+      "innerWidth": 1440,
+      "scrollWidth": 1440,
+      "scrollHeight": 1132,
+      "h1": [
+        "Bloodclip"
+      ],
+      "h2": [
+        "What it is for",
+        "See also"
+      ],
+      "controls": 16,
+      "smallTargets": [
+        {
+          "tag": "a",
+          "text": "Skip to projects",
+          "w": 1,
+          "h": 1
+        },
+        {
+          "tag": "a",
+          "text": "Canadian AI Open",
+          "w": 201,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "Projects",
+          "w": 55,
+          "h": 36
+        },
+        {
+          "tag": "button",
+          "text": "Switch to light mode",
+          "w": 40,
+          "h": 40
+        },
+        {
+          "tag": "a",
+          "text": "GitHub",
+          "w": 104,
+          "h": 40
+        },
+        {
+          "tag": "a",
+          "text": "Brand",
+          "w": 39,
+          "h": 44
+        }
+      ],
+      "smallTargetCount": 6,
+      "canonical": "https://open.canadian-ai.ca/projects/bloodclip",
+      "hreflang": [
+        "en:https://open.canadian-ai.ca/projects/bloodclip",
+        "fr:https://open.canadian-ai.ca/fr/projets/bloodclip",
+        "x-default:https://open.canadian-ai.ca/projects/bloodclip"
+      ],
+      "description": "Turns a long talk into short vertical clips with captions, and writes down every edit it made.",
+      "ogImage": "https://open.canadian-ai.ca/og/en/bloodclip.png",
+      "ogUrl": "https://open.canadian-ai.ca/projects/bloodclip",
+      "jsonLd": [
+        "{\"@context\":\"https://schema.org\",\"@type\":\"SoftwareSourceCode\",\"name\":\"Bloodclip\",\"description\":\"Turns a long talk into short vertical clips with captions, and writes down every edit it made.\",\"url\":\"https://open.canadian-ai.ca/projects/bloodclip\",\"inLanguage\":\"en-CA\",\"publisher\":{\"@type\":\"Organization\",\"name\":\"Canadian AI Solutions\",\"url\":\"https://canadian-ai.ca\"},\"programmingLanguage\":[\"Blood\",\"Python\",\"FFmpeg\"],\"dateModified\":\"2026-12-29\"}"
+      ],
+      "fontInter": "Inter, \"Inter Fallback\", system-ui, sans-serif",
+      "iframes": [],
+      "links": 15,
+      "forms": 0,
+      "manifest": null
+    },
+    {
+      "label": "booking-1440-dark",
+      "route": "/booking",
+      "scheme": "dark",
+      "title": "Book a haircut, three ways · Canadian AI Open",
+      "lang": "en-CA",
+      "theme": "dark",
+      "innerWidth": 1440,
+      "scrollWidth": 1440,
+      "scrollHeight": 1045,
+      "h1": [
+        "Book a haircut, three ways"
+      ],
+      "h2": [],
+      "controls": 12,
+      "smallTargets": [
+        {
+          "tag": "a",
+          "text": "Skip to projects",
+          "w": 1,
+          "h": 1
+        },
+        {
+          "tag": "a",
+          "text": "Canadian AI Open",
+          "w": 201,
+          "h": 32
+        },
+        {
+          "tag": "a",
+          "text": "Projects",
+          "w": 55,
+          "h": 36
+        },
+        {
+          "tag": "button",
+          "text": "Switch to light mode",
+          "w": 40,
+          "h": 40
+        },
+        {
+          "tag": "a",
+          "text": "GitHub",
+          "w": 104,
+          "h": 40
+        },
+        {
+          "tag": "a",
+          "text": "Brand",
+          "w": 39,
+          "h": 44
+        }
+      ],
+      "smallTargetCount": 6,
+      "canonical": "https://open.canadian-ai.ca/booking",
+      "hreflang": [
+        "en:https://open.canadian-ai.ca/booking",
+        "fr:https://open.canadian-ai.ca/fr/booking",
+        "x-default:https://open.canadian-ai.ca/booking"
+      ],
+      "description": "Use the page yourself, watch the booking happen, or have it done for you. The shop is made up, and what you type stays in this tab.",
+      "ogImage": "https://open.canadian-ai.ca/og/en/open-demo.png",
+      "ogUrl": "https://open.canadian-ai.ca/booking",
+      "jsonLd": [],
+      "fontInter": "Inter, \"Inter Fallback\", system-ui, sans-serif",
+      "iframes": [
+        {
+          "title": "Book a haircut, three ways",
+          "src": "https://brand.canadian-ai.ca/open-preview/en/booking?theme=dark",
+          "h": 677
+        }
+      ],
+      "links": 11,
+      "forms": 0,
+      "manifest": null
+    }
+  ],
+  "endpoints": {
+    "/llms.txt": {
+      "status": 404,
+      "contentType": "text/html; charset=utf-8",
+      "len": 30647
+    },
+    "/catalogue.json": {
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "len": 19588
+    },
+    "/catalogue.schema.json": {
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "len": 4745
+    },
+    "/sitemap.xml": {
+      "status": 200,
+      "contentType": "application/xml",
+      "len": 12142
+    },
+    "/robots.txt": {
+      "status": 200,
+      "contentType": "text/plain; charset=utf-8",
+      "len": 73
+    },
+    "/og/en/home.png": {
+      "status": 200,
+      "contentType": "image/png",
+      "len": 56827
+    },
+    "/og/fr/open-sound.png": {
+      "status": 200,
+      "contentType": "image/png",
+      "len": 49050
+    },
+    "/api/health": {
+      "status": 404,
+      "contentType": "text/html; charset=utf-8",
+      "len": 30647
+    },
+    "/.well-known/ai-plugin.json": {
+      "status": 404,
+      "contentType": "text/html; charset=utf-8",
+      "len": 30647
+    },
+    "meta:/": {
+      "status": 200,
+      "title": "Canadian AI Open — Open tools for everyone",
+      "desc": "Tools, packages and experiments that Canadian AI shares: what each one is for, whether you can use it today, and where to find it.",
+      "canonical": "https://open.canadian-ai.ca",
+      "ogImage": "https://open.canadian-ai.ca/og/en/home.png",
+      "hreflang": [
+        "en:https://open.canadian-ai.ca",
+        "fr:https://open.canadian-ai.ca/fr",
+        "x-default:https://open.canadian-ai.ca"
+      ]
+    },
+    "meta:/fr": {
+      "status": 200,
+      "title": "Canadian AI Open — Des outils libres pour tout le monde",
+      "desc": "Les outils, paquets et expériences que Canadian AI partage : à quoi sert chacun, si vous pouvez l’utiliser aujourd’hui et où le trouver.",
+      "canonical": "https://open.canadian-ai.ca/fr",
+      "ogImage": "https://open.canadian-ai.ca/og/fr/home.png",
+      "hreflang": [
+        "en:https://open.canadian-ai.ca",
+        "fr:https://open.canadian-ai.ca/fr",
+        "x-default:https://open.canadian-ai.ca"
+      ]
+    },
+    "meta:/projects/open-sound": {
+      "status": 200,
+      "title": "Open Sound · Canadian AI Open",
+      "desc": "Interface sounds you name by what happened. Off until somebody turns them on.",
+      "canonical": "https://open.canadian-ai.ca/projects/open-sound",
+      "ogImage": "https://open.canadian-ai.ca/og/en/open-sound.png",
+      "hreflang": [
+        "en:https://open.canadian-ai.ca/projects/open-sound",
+        "fr:https://open.canadian-ai.ca/fr/projets/open-sound",
+        "x-default:https://open.canadian-ai.ca/projects/open-sound"
+      ]
+    },
+    "meta:/fr/projets/open-sound": {
+      "status": 200,
+      "title": "Open Sound · Canadian AI Open",
+      "desc": "Des sons d’interface nommés selon ce qui arrive. Silencieux tant que personne ne les active.",
+      "canonical": "https://open.canadian-ai.ca/fr/projets/open-sound",
+      "ogImage": "https://open.canadian-ai.ca/og/fr/open-sound.png",
+      "hreflang": [
+        "en:https://open.canadian-ai.ca/projects/open-sound",
+        "fr:https://open.canadian-ai.ca/fr/projets/open-sound",
+        "x-default:https://open.canadian-ai.ca/projects/open-sound"
+      ]
+    },
+    "meta:/projects/bloodclip": {
+      "status": 200,
+      "title": "Bloodclip · Canadian AI Open",
+      "desc": "Turns a long talk into short vertical clips with captions, and writes down every edit it made.",
+      "canonical": "https://open.canadian-ai.ca/projects/bloodclip",
+      "ogImage": "https://open.canadian-ai.ca/og/en/bloodclip.png",
+      "hreflang": [
+        "en:https://open.canadian-ai.ca/projects/bloodclip",
+        "fr:https://open.canadian-ai.ca/fr/projets/bloodclip",
+        "x-default:https://open.canadian-ai.ca/projects/bloodclip"
+      ]
+    },
+    "meta:/booking": {
+      "status": 200,
+      "title": "Book a haircut, three ways · Canadian AI Open",
+      "desc": "Use the page yourself, watch the booking happen, or have it done for you. The shop is made up, and what you type stays in this tab.",
+      "canonical": "https://open.canadian-ai.ca/booking",
+      "ogImage": "https://open.canadian-ai.ca/og/en/open-demo.png",
+      "hreflang": [
+        "en:https://open.canadian-ai.ca/booking",
+        "fr:https://open.canadian-ai.ca/fr/booking",
+        "x-default:https://open.canadian-ai.ca/booking"
+      ]
+    }
+  },
+  "interactions": {
+    "afterQuery": {
+      "count": "20 projects",
+      "rows": [
+        "BloodTTS",
+        "Canadian AI Directory",
+        "Shadcn OpenTUI",
+        "Sequence Flow",
+        "GIRL",
+        "Favicon Generator",
+        "v0 Templates",
+        "AgentClean",
+        "OG Image Generator",
+        "Canadian AI Archives",
+        "Bloodclip",
+        "Open Sound",
+        "Open Voice",
+        "Open Motion",
+        "Open MCP",
+        "Open Verify",
+        "Open Demo",
+        "Open Theme",
+        "Blood Sigil",
+        "Bloodwind"
+      ],
+      "active": "INPUT:search"
+    },
+    "escapeKeeps": "",
+    "afterFilter": {
+      "count": "2 projects",
+      "rows": [
+        "Canadian AI Directory",
+        "Bloodwind"
+      ]
+    },
+    "firstFocus": {
+      "tag": "A",
+      "text": "Skip to projects",
+      "outline": "solid",
+      "outlineWidth": "3px"
+    },
+    "detail": {
+      "headings": [
+        "What it is for",
+        "Try it here",
+        "See also"
+      ],
+      "codeBlocks": [],
+      "buttons": [
+        "Skip to projects",
+        "Canadian\nAI\nOpen",
+        "Projects",
+        "Français",
+        "GitHub",
+        "All projects",
+        "Try it here",
+        "Open Voice\nSpeech in an interface: playback, words that light up as they are said, captions and narration.",
+        "Open Motion\nSprings, easings and stagger timing as plain functions, with nothing to install beside them.",
+        "Open MCP\nA small toolkit for building and calling MCP servers.",
+        "Open Verify\nDescribe a visit to a site as data, run it, and get the evidence as a readable report.",
+        "Canadian AI Solutions",
+        "Company",
+        "GitHub",
+        "Brand",
+        "Catalogue data (JSON)"
+      ],
+      "iframeTitles": [
+        "Try it here: Open Sound"
+      ],
+      "hasDetails": 0,
+      "hasCopy": false
+    }
+  }
+}

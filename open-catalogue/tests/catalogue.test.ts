@@ -7,6 +7,8 @@ import manifest from "../public/catalogue.json";
 import { FRENCH } from "../components/paper-plane/french";
 import sitemap from "../app/sitemap";
 import { STEPS } from "../components/paper-plane/crew";
+import { guideFor, projectGuides } from "../lib/project-guides";
+import { llmsText } from "../lib/llms";
 
 const shape = schema.properties.entries.items;
 
@@ -74,6 +76,49 @@ test("the booking demo has a page in each language, in the sitemap, and frames t
   expect(previewUrl("booking", "fr")).toBe("https://brand.canadian-ai.ca/open-preview/fr/booking");
   const urls = sitemap().map(({ url }) => url);
   for (const path of Object.values(paths.booking)) expect(urls).toContain(`https://open.canadian-ai.ca${path}`);
+});
+
+test("developer guides exist only for public projects and never carry private commands", () => {
+  for (const [slug, guide] of Object.entries(projectGuides)) {
+    const entry = find(slug);
+    expect(entry, slug).toBeDefined();
+    expect(entry!.status, slug).toBe("available");
+    expect(entry!.source, slug).not.toBeNull();
+    if (guide.requirements) expect(guide.requirements.en && guide.requirements.fr).toBeTruthy();
+    if (guide.example) expect(guide.example.code.trim().length).toBeGreaterThan(10);
+  }
+  expect(guideFor("bloodtts")).not.toBeNull();
+  expect(guideFor("girl")?.contribute).toBe("https://github.com/canadian-ai/girl/blob/master/CONTRIBUTING.md");
+  expect(guideFor("open-sound")).toBeNull();
+  expect(guideFor("bloodclip")).toBeNull();
+});
+
+test("llms.txt lists the public catalogue, stable URLs and no private repository links", () => {
+  const text = llmsText();
+  expect(text).toContain("# Canadian AI Open");
+  expect(text).toContain("https://open.canadian-ai.ca/catalogue.json");
+  expect(text).toContain("https://open.canadian-ai.ca/projects/bloodtts");
+  expect(text).toContain("https://open.canadian-ai.ca/fr/projets/bloodtts");
+  expect(text).toContain("go install github.com/canadian-ai/girl/cmd/girl@latest");
+  for (const entry of entries.filter(({ status }) => status !== "available")) {
+    expect(text).toContain(`### ${entry.name} (${entry.status})`);
+  }
+  expect(text).not.toContain("https://github.com/canadian-ai/open");
+  expect(text).not.toContain("https://github.com/canadian-ai/bloodclip");
+  expect(text).not.toContain("Source: null");
+  expect(text).not.toContain("Install: `null`");
+});
+
+test("project pages link only to public docs, source and star lists", () => {
+  for (const entry of entries.filter(({ status }) => status === "available")) {
+    expect(entry.source).toMatch(/^https:\/\/github\.com\/canadian-ai\/[\w.-]+$/);
+    expect(projectData(entry, "en").codeRepository).toBe(entry.source);
+  }
+  for (const entry of entries.filter(({ status }) => status !== "available")) {
+    expect(entry.source).toBeNull();
+    expect(entry.install).toBeNull();
+    expect(projectData(entry, "en")).not.toHaveProperty("codeRepository");
+  }
 });
 
 test("search engines are told only what the page says", () => {

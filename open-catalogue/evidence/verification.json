@@ -1,0 +1,572 @@
+{
+  "capturedAt": "2027-01-02T06:24:32.768Z",
+  "productionBaseline": "https://open.canadian-ai.ca (before this branch)",
+  "localAfter": "http://127.0.0.1:3100 (production build of this branch)",
+  "tests": {
+    "catalogue": "11 passed, 0 failed, 445 expect() calls",
+    "typecheck": "passed",
+    "build": "bun --bun run build passed (91 static pages)"
+  },
+  "interactions": {
+    "slashFocus": "project-search",
+    "searchVoice": {
+      "count": "1 project",
+      "rows": [
+        "Open Voice"
+      ]
+    },
+    "escapeValue": "",
+    "kindPackages": {
+      "count": "7 projects",
+      "rows": [
+        "Open Sound",
+        "Open Voice",
+        "Open Motion",
+        "Open MCP",
+        "Open Verify",
+        "Open Demo",
+        "Open Theme"
+      ],
+      "pressed": [
+        "All statuses",
+        "Packages"
+      ]
+    },
+    "none": {
+      "count": "0 projects",
+      "emptyState": true
+    },
+    "cleared": {
+      "value": "",
+      "count": "20 projects"
+    }
+  },
+  "mobile": {
+    "overflow": 0,
+    "smallControls": [],
+    "filterButtons": [
+      {
+        "text": "All statuses",
+        "w": 102,
+        "h": 44
+      },
+      {
+        "text": "Available",
+        "w": 86,
+        "h": 44
+      },
+      {
+        "text": "In review",
+        "w": 86,
+        "h": 44
+      },
+      {
+        "text": "Planned",
+        "w": 80,
+        "h": 44
+      },
+      {
+        "text": "All types",
+        "w": 82,
+        "h": 44
+      },
+      {
+        "text": "Standalone projects",
+        "w": 159,
+        "h": 44
+      },
+      {
+        "text": "Packages",
+        "w": 91,
+        "h": 44
+      },
+      {
+        "text": "Experiments",
+        "w": 109,
+        "h": 44
+      }
+    ]
+  },
+  "projectDetail": {
+    "girl": {
+      "h2": [
+        "What it is for",
+        "Install",
+        "Minimal example",
+        "Contribute",
+        "Related projects"
+      ],
+      "examples": 1,
+      "contribute": 1,
+      "starLink": true,
+      "sourceLinks": [
+        "https://github.com/canadian-ai/girl",
+        "https://github.com/canadian-ai/girl/tree/master/docs",
+        "https://github.com/canadian-ai/girl/tree/master/docs",
+        "https://github.com/canadian-ai/girl",
+        "https://github.com/canadian-ai/girl/stargazers",
+        "https://github.com/canadian-ai/girl/blob/master/CONTRIBUTING.md"
+      ]
+    },
+    "bloodtts": {
+      "h2": [
+        "What it is for",
+        "Get the source",
+        "Contribute",
+        "Related projects"
+      ],
+      "examples": 0,
+      "contribute": 1,
+      "starLink": true,
+      "sourceLinks": [
+        "https://github.com/canadian-ai/bloodtts",
+        "https://github.com/canadian-ai/bloodtts/tree/main/docs",
+        "https://github.com/canadian-ai/bloodtts/tree/main/docs",
+        "https://github.com/canadian-ai/bloodtts",
+        "https://github.com/canadian-ai/bloodtts/stargazers",
+        "https://github.com/canadian-ai/bloodtts/issues"
+      ]
+    },
+    "sequence-flow": {
+      "h2": [
+        "What it is for",
+        "Install",
+        "Minimal example",
+        "Contribute",
+        "Related projects"
+      ],
+      "examples": 1,
+      "contribute": 1,
+      "starLink": true,
+      "sourceLinks": [
+        "https://github.com/canadian-ai/sequence-flow",
+        "https://github.com/canadian-ai/sequence-flow#readme",
+        "https://github.com/canadian-ai/sequence-flow#readme",
+        "https://github.com/canadian-ai/sequence-flow",
+        "https://github.com/canadian-ai/sequence-flow/stargazers",
+        "https://github.com/canadian-ai/sequence-flow/issues"
+      ]
+    },
+    "open-sound": {
+      "h2": [
+        "What it is for",
+        "Try it here",
+        "Related projects"
+      ],
+      "examples": 0,
+      "contribute": 0,
+      "starLink": false,
+      "sourceLinks": []
+    },
+    "bloodclip": {
+      "h2": [
+        "What it is for",
+        "Related projects"
+      ],
+      "examples": 0,
+      "contribute": 0,
+      "starLink": false,
+      "sourceLinks": []
+    }
+  },
+  "factsBefore": {
+    "home-projects-390-light.png": {
+      "overflow": 0,
+      "small": [
+        {
+          "text": "CanadianAIOpen",
+          "w": 201,
+          "h": 32
+        },
+        {
+          "text": "FRFrançais",
+          "w": 33,
+          "h": 44
+        },
+        {
+          "text": "All",
+          "w": 41,
+          "h": 44
+        }
+      ],
+      "filters": [
+        "All",
+        "Available",
+        "In review",
+        "Planned"
+      ]
+    },
+    "home-projects-1440-light.png": {
+      "overflow": 0,
+      "small": [
+        {
+          "text": "CanadianAIOpen",
+          "w": 201,
+          "h": 32
+        },
+        {
+          "text": "Projects",
+          "w": 55,
+          "h": 36
+        },
+        {
+          "text": "Switch to dark mode",
+          "w": 40,
+          "h": 40
+        },
+        {
+          "text": "GitHub",
+          "w": 104,
+          "h": 40
+        }
+      ],
+      "filters": [
+        "All",
+        "Available",
+        "In review",
+        "Planned"
+      ]
+    },
+    "fr-home-projects-390-light.png": {
+      "overflow": 0,
+      "small": [
+        {
+          "text": "CanadianAIOpen",
+          "w": 201,
+          "h": 32
+        },
+        {
+          "text": "ENEnglish",
+          "w": 35,
+          "h": 44
+        }
+      ],
+      "filters": [
+        "Tous",
+        "Disponible",
+        "En révision",
+        "Prévu"
+      ]
+    },
+    "girl-1440-light.png": {
+      "headings": [
+        "What it is for",
+        "Install",
+        "See also"
+      ],
+      "overflow": 0
+    },
+    "bloodclip-1440-light.png": {
+      "headings": [
+        "What it is for",
+        "See also"
+      ],
+      "overflow": 0
+    }
+  },
+  "factsAfter": {
+    "home-projects-390-light.png": {
+      "overflow": 0,
+      "small": [],
+      "filters": [
+        "All statuses",
+        "Available",
+        "In review",
+        "Planned",
+        "All types",
+        "Standalone projects",
+        "Packages",
+        "Experiments"
+      ]
+    },
+    "home-projects-1440-light.png": {
+      "overflow": 0,
+      "small": [],
+      "filters": [
+        "All statuses",
+        "Available",
+        "In review",
+        "Planned",
+        "All types",
+        "Standalone projects",
+        "Packages",
+        "Experiments"
+      ]
+    },
+    "fr-home-projects-390-light.png": {
+      "overflow": 0,
+      "small": [],
+      "filters": [
+        "Tous les états",
+        "Disponible",
+        "En révision",
+        "Prévu",
+        "Tous les types",
+        "Projets autonomes",
+        "Paquets",
+        "Expériences"
+      ]
+    },
+    "girl-1440-light.png": {
+      "headings": [
+        "What it is for",
+        "Install",
+        "Minimal example",
+        "Contribute",
+        "Related projects"
+      ],
+      "overflow": 0
+    },
+    "bloodclip-1440-light.png": {
+      "headings": [
+        "What it is for",
+        "Related projects"
+      ],
+      "overflow": 0
+    }
+  },
+  "endpointsBefore": {
+    "/llms.txt": {
+      "status": 404,
+      "contentType": "text/html; charset=utf-8",
+      "len": 30647
+    },
+    "/catalogue.json": {
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "len": 19588
+    },
+    "/catalogue.schema.json": {
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "len": 4745
+    },
+    "/sitemap.xml": {
+      "status": 200,
+      "contentType": "application/xml",
+      "len": 12142
+    },
+    "/robots.txt": {
+      "status": 200,
+      "contentType": "text/plain; charset=utf-8",
+      "len": 73
+    },
+    "/og/en/home.png": {
+      "status": 200,
+      "contentType": "image/png",
+      "len": 56827
+    },
+    "/og/fr/open-sound.png": {
+      "status": 200,
+      "contentType": "image/png",
+      "len": 49050
+    },
+    "/api/health": {
+      "status": 404,
+      "contentType": "text/html; charset=utf-8",
+      "len": 30647
+    },
+    "/.well-known/ai-plugin.json": {
+      "status": 404,
+      "contentType": "text/html; charset=utf-8",
+      "len": 30647
+    },
+    "meta:/": {
+      "status": 200,
+      "title": "Canadian AI Open — Open tools for everyone",
+      "desc": "Tools, packages and experiments that Canadian AI shares: what each one is for, whether you can use it today, and where to find it.",
+      "canonical": "https://open.canadian-ai.ca",
+      "ogImage": "https://open.canadian-ai.ca/og/en/home.png",
+      "hreflang": [
+        "en:https://open.canadian-ai.ca",
+        "fr:https://open.canadian-ai.ca/fr",
+        "x-default:https://open.canadian-ai.ca"
+      ]
+    },
+    "meta:/fr": {
+      "status": 200,
+      "title": "Canadian AI Open — Des outils libres pour tout le monde",
+      "desc": "Les outils, paquets et expériences que Canadian AI partage : à quoi sert chacun, si vous pouvez l’utiliser aujourd’hui et où le trouver.",
+      "canonical": "https://open.canadian-ai.ca/fr",
+      "ogImage": "https://open.canadian-ai.ca/og/fr/home.png",
+      "hreflang": [
+        "en:https://open.canadian-ai.ca",
+        "fr:https://open.canadian-ai.ca/fr",
+        "x-default:https://open.canadian-ai.ca"
+      ]
+    },
+    "meta:/projects/open-sound": {
+      "status": 200,
+      "title": "Open Sound · Canadian AI Open",
+      "desc": "Interface sounds you name by what happened. Off until somebody turns them on.",
+      "canonical": "https://open.canadian-ai.ca/projects/open-sound",
+      "ogImage": "https://open.canadian-ai.ca/og/en/open-sound.png",
+      "hreflang": [
+        "en:https://open.canadian-ai.ca/projects/open-sound",
+        "fr:https://open.canadian-ai.ca/fr/projets/open-sound",
+        "x-default:https://open.canadian-ai.ca/projects/open-sound"
+      ]
+    },
+    "meta:/fr/projets/open-sound": {
+      "status": 200,
+      "title": "Open Sound · Canadian AI Open",
+      "desc": "Des sons d’interface nommés selon ce qui arrive. Silencieux tant que personne ne les active.",
+      "canonical": "https://open.canadian-ai.ca/fr/projets/open-sound",
+      "ogImage": "https://open.canadian-ai.ca/og/fr/open-sound.png",
+      "hreflang": [
+        "en:https://open.canadian-ai.ca/projects/open-sound",
+        "fr:https://open.canadian-ai.ca/fr/projets/open-sound",
+        "x-default:https://open.canadian-ai.ca/projects/open-sound"
+      ]
+    },
+    "meta:/projects/bloodclip": {
+      "status": 200,
+      "title": "Bloodclip · Canadian AI Open",
+      "desc": "Turns a long talk into short vertical clips with captions, and writes down every edit it made.",
+      "canonical": "https://open.canadian-ai.ca/projects/bloodclip",
+      "ogImage": "https://open.canadian-ai.ca/og/en/bloodclip.png",
+      "hreflang": [
+        "en:https://open.canadian-ai.ca/projects/bloodclip",
+        "fr:https://open.canadian-ai.ca/fr/projets/bloodclip",
+        "x-default:https://open.canadian-ai.ca/projects/bloodclip"
+      ]
+    },
+    "meta:/booking": {
+      "status": 200,
+      "title": "Book a haircut, three ways · Canadian AI Open",
+      "desc": "Use the page yourself, watch the booking happen, or have it done for you. The shop is made up, and what you type stays in this tab.",
+      "canonical": "https://open.canadian-ai.ca/booking",
+      "ogImage": "https://open.canadian-ai.ca/og/en/open-demo.png",
+      "hreflang": [
+        "en:https://open.canadian-ai.ca/booking",
+        "fr:https://open.canadian-ai.ca/fr/booking",
+        "x-default:https://open.canadian-ai.ca/booking"
+      ]
+    }
+  },
+  "endpointsAfter": {
+    "/llms.txt": {
+      "status": 200,
+      "contentType": "text/plain; charset=utf-8",
+      "len": 13823
+    },
+    "/catalogue.json": {
+      "status": 200,
+      "contentType": "application/json; charset=UTF-8",
+      "len": 20103
+    },
+    "/catalogue.schema.json": {
+      "status": 200,
+      "contentType": "application/json; charset=UTF-8",
+      "len": 4931
+    },
+    "/sitemap.xml": {
+      "status": 200,
+      "contentType": "application/xml",
+      "len": 12142
+    },
+    "/robots.txt": {
+      "status": 200,
+      "contentType": "text/plain",
+      "len": 73
+    },
+    "/og/en/home.png": {
+      "status": 200,
+      "contentType": "image/png",
+      "len": 56827
+    },
+    "/og/fr/open-sound.png": {
+      "status": 200,
+      "contentType": "image/png",
+      "len": 49050
+    },
+    "/api/health": {
+      "status": 404,
+      "contentType": "text/html; charset=utf-8",
+      "len": 29459
+    },
+    "/.well-known/ai-plugin.json": {
+      "status": 404,
+      "contentType": "text/html; charset=utf-8",
+      "len": 29459
+    },
+    "meta:/": {
+      "status": 200,
+      "title": "Canadian AI Open — Open tools for everyone",
+      "desc": "Tools, packages and experiments that Canadian AI shares: what each one is for, whether you can use it today, and where to find it.",
+      "canonical": "https://open.canadian-ai.ca",
+      "ogImage": "https://open.canadian-ai.ca/og/en/home.png",
+      "hreflang": [
+        "en:https://open.canadian-ai.ca",
+        "fr:https://open.canadian-ai.ca/fr",
+        "x-default:https://open.canadian-ai.ca"
+      ]
+    },
+    "meta:/fr": {
+      "status": 200,
+      "title": "Canadian AI Open — Des outils libres pour tout le monde",
+      "desc": "Les outils, paquets et expériences que Canadian AI partage : à quoi sert chacun, si vous pouvez l’utiliser aujourd’hui et où le trouver.",
+      "canonical": "https://open.canadian-ai.ca/fr",
+      "ogImage": "https://open.canadian-ai.ca/og/fr/home.png",
+      "hreflang": [
+        "en:https://open.canadian-ai.ca",
+        "fr:https://open.canadian-ai.ca/fr",
+        "x-default:https://open.canadian-ai.ca"
+      ]
+    },
+    "meta:/projects/open-sound": {
+      "status": 200,
+      "title": "Open Sound · Canadian AI Open",
+      "desc": "Interface sounds you name by what happened. Off until somebody turns them on.",
+      "canonical": "https://open.canadian-ai.ca/projects/open-sound",
+      "ogImage": "https://open.canadian-ai.ca/og/en/open-sound.png",
+      "hreflang": [
+        "en:https://open.canadian-ai.ca/projects/open-sound",
+        "fr:https://open.canadian-ai.ca/fr/projets/open-sound",
+        "x-default:https://open.canadian-ai.ca/projects/open-sound"
+      ]
+    },
+    "meta:/fr/projets/open-sound": {
+      "status": 200,
+      "title": "Open Sound · Canadian AI Open",
+      "desc": "Des sons d’interface nommés selon ce qui arrive. Silencieux tant que personne ne les active.",
+      "canonical": "https://open.canadian-ai.ca/fr/projets/open-sound",
+      "ogImage": "https://open.canadian-ai.ca/og/fr/open-sound.png",
+      "hreflang": [
+        "en:https://open.canadian-ai.ca/projects/open-sound",
+        "fr:https://open.canadian-ai.ca/fr/projets/open-sound",
+        "x-default:https://open.canadian-ai.ca/projects/open-sound"
+      ]
+    },
+    "meta:/projects/bloodclip": {
+      "status": 200,
+      "title": "Bloodclip · Canadian AI Open",
+      "desc": "Turns a long talk into short vertical clips with captions, and writes down every edit it made.",
+      "canonical": "https://open.canadian-ai.ca/projects/bloodclip",
+      "ogImage": "https://open.canadian-ai.ca/og/en/bloodclip.png",
+      "hreflang": [
+        "en:https://open.canadian-ai.ca/projects/bloodclip",
+        "fr:https://open.canadian-ai.ca/fr/projets/bloodclip",
+        "x-default:https://open.canadian-ai.ca/projects/bloodclip"
+      ]
+    },
+    "meta:/booking": {
+      "status": 200,
+      "title": "Book a haircut, three ways · Canadian AI Open",
+      "desc": "Use the page yourself, watch the booking happen, or have it done for you. The shop is made up, and what you type stays in this tab.",
+      "canonical": "https://open.canadian-ai.ca/booking",
+      "ogImage": "https://open.canadian-ai.ca/og/en/open-demo.png",
+      "hreflang": [
+        "en:https://open.canadian-ai.ca/booking",
+        "fr:https://open.canadian-ai.ca/fr/booking",
+        "x-default:https://open.canadian-ai.ca/booking"
+      ]
+    }
+  },
+  "limits": [
+    "The after screenshots come from a local production build. The brand.canadian-ai.ca previews are blocked from framing localhost by their production frame-ancestors policy; live production previews were verified separately by the baseline audit and remain unchanged.",
+    "Vercel Web Analytics cannot receive events locally (_vercel/insights returns 404). Event calls are wired; live receipt needs a preview/production deployment.",
+    "No signed-in flows; the catalogue is public and read-only.",
+    "Node v20.9 on this laptop cannot run next build directly because Tailwind's current magic-string dependency is ESM-only under require(); the build passes with bun --bun run build. Vercel preview build is the deployment check."
+  ]
+}
