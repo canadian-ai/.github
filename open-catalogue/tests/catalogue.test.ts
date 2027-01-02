@@ -36,7 +36,7 @@ test("the facts agree with each other", () => {
 });
 
 test("a private project cannot be given a source link, a licence or an install command by mistake", () => {
-  const sound = find("open-sound")!;
+  const sound = find("directory")!;
   const says = (change: Partial<Entry>) => problems([{ ...sound, ...change }]).length;
   expect(says({})).toBe(0);
   expect(says({ source: "https://github.com/canadian-ai/open" })).toBe(1);
@@ -46,6 +46,21 @@ test("a private project cannot be given a source link, a licence or an install c
   expect(says({ status: "available" })).toBe(1);
   expect(says({ updated: "2999-01-01" })).toBe(1);
   expect(problems([sound, sound]).length).toBe(2);
+});
+
+test("the packages, Bloodclip and Blood Sigil are public, with a source, a licence, documents and an install command", () => {
+  const open = "https://github.com/canadian-ai/open";
+  for (const slug of ["open-sound", "open-voice", "open-motion", "open-mcp", "open-verify", "open-demo", "open-theme", "blood-sigil"]) {
+    const entry = find(slug)!;
+    expect(entry).toMatchObject({ status: "available", source: open, licence: "MIT" });
+    expect(entry.docs).toStartWith(`${open}/`);
+    expect(entry.install).toStartWith(`git clone ${open} && `);
+  }
+  expect(find("bloodclip")).toMatchObject({ status: "available", source: "https://github.com/canadian-ai/bloodclip", licence: "MIT", docs: "https://github.com/canadian-ai/bloodclip#readme" });
+  // An experiment stays one when its source is public.
+  expect(find("blood-sigil")).toMatchObject({ kind: "experiment" });
+  expect(find("blood-sigil")!.note!.en).toStartWith("Experimental");
+  expect(entries.filter(({ status }) => status === "in-review")).toEqual([]);
 });
 
 test("what was asked to be listed is listed, with an honest status", () => {

@@ -1,13 +1,13 @@
 {
   "$schema": "./catalogue.schema.json",
   "version": 1,
-  "checked": "2026-12-30",
+  "checked": "2027-01-02",
   "entries": [
     {
       "slug": "open-sound",
       "name": "Open Sound",
       "kind": "package",
-      "status": "in-review",
+      "status": "available",
       "summary": {
         "en": "Interface sounds you name by what happened. Off until somebody turns them on.",
         "fr": "Des sons d’interface nommés selon ce qui arrive. Silencieux tant que personne ne les active."
@@ -16,23 +16,26 @@
         "en": "You want a small sound when something is saved, fails, or is done by an agent, without hunting for audio files. It comes with five original packs and also plays Ruido’s.",
         "fr": "Vous voulez un petit son quand quelque chose est enregistré, échoue ou est fait par un agent, sans chercher de fichiers audio. Cinq ensembles originaux sont inclus, et ceux de Ruido fonctionnent aussi."
       },
-      "source": null,
+      "source": "https://github.com/canadian-ai/open",
       "demo": "https://brand.canadian-ai.ca/open-preview/en/sound",
-      "docs": null,
-      "install": null,
-      "licence": null,
-      "note": null,
+      "docs": "https://github.com/canadian-ai/open/tree/main/packages/sound#readme",
+      "install": "git clone https://github.com/canadian-ai/open && cd open && bun install && bun tooling/vendor/sync.ts --tree ../my-app/vendor/open sound",
+      "licence": "MIT",
+      "note": {
+        "en": "Version 0.1.0. It is not on npm yet: the command copies the package into your project, with its licence and a lock file that names the commit.",
+        "fr": "Version 0.1.0. Le paquet n’est pas encore sur npm : la commande le copie dans votre projet, avec sa licence et un fichier de verrouillage qui nomme le commit."
+      },
       "stack": [
         "TypeScript",
         "Web Audio"
       ],
-      "updated": "2026-12-30"
+      "updated": "2027-01-01"
     },
     {
       "slug": "open-voice",
       "name": "Open Voice",
       "kind": "package",
-      "status": "in-review",
+      "status": "available",
       "summary": {
         "en": "Speech in an interface: playback, words that light up as they are said, captions and narration.",
         "fr": "La parole dans une interface : lecture, mots qui s’éclairent quand ils sont dits, sous-titres et narration."
@@ -41,24 +44,27 @@
         "en": "You want a page or an agent to talk in English or French, with captions that also work when no voice is loaded. BloodTTS is the first voice it speaks with.",
         "fr": "Vous voulez qu’une page ou un agent parle en français ou en anglais, avec des sous-titres qui fonctionnent aussi sans voix. BloodTTS est sa première voix."
       },
-      "source": null,
+      "source": "https://github.com/canadian-ai/open",
       "demo": "https://brand.canadian-ai.ca/open-preview/en/voice",
-      "docs": null,
-      "install": null,
-      "licence": null,
-      "note": null,
+      "docs": "https://github.com/canadian-ai/open/tree/main/packages/voice#readme",
+      "install": "git clone https://github.com/canadian-ai/open && cd open && bun install && bun tooling/vendor/sync.ts ../my-app/vendor/open voice",
+      "licence": "MIT",
+      "note": {
+        "en": "Version 0.1.0. It is not on npm yet: the command copies the package into your project, with its licence and a lock file that names the commit.",
+        "fr": "Version 0.1.0. Le paquet n’est pas encore sur npm : la commande le copie dans votre projet, avec sa licence et un fichier de verrouillage qui nomme le commit."
+      },
       "stack": [
         "TypeScript",
         "Web Audio",
         "WebVTT"
       ],
-      "updated": "2026-12-30"
+      "updated": "2026-12-31"
     },
     {
       "slug": "open-motion",
       "name": "Open Motion",
       "kind": "package",
-      "status": "in-review",
+      "status": "available",
       "summary": {
         "en": "Springs, easings and stagger timing as plain functions, with nothing to install beside them.",
         "fr": "Ressorts, courbes et décalages sous forme de simples fonctions, sans autre dépendance."
@@ -67,23 +73,26 @@
         "en": "You want an animation to feel physical but do not want an animation library. It can also write the spring as plain CSS.",
         "fr": "Vous voulez une animation naturelle sans ajouter une bibliothèque d’animation. Le ressort peut aussi être écrit en simple CSS."
       },
-      "source": null,
+      "source": "https://github.com/canadian-ai/open",
       "demo": "https://brand.canadian-ai.ca/open-preview/en/motion",
-      "docs": null,
-      "install": null,
-      "licence": null,
-      "note": null,
+      "docs": "https://github.com/canadian-ai/open/tree/main/packages/motion#readme",
+      "install": "git clone https://github.com/canadian-ai/open && cd open && bun install && bun tooling/vendor/sync.ts ../my-app/vendor/open motion",
+      "licence": "MIT",
+      "note": {
+        "en": "Version 0.1.0. It is not on npm yet: the command copies the package into your project, with its licence and a lock file that names the commit.",
+        "fr": "Version 0.1.0. Le paquet n’est pas encore sur npm : la commande le copie dans votre projet, avec sa licence et un fichier de verrouillage qui nomme le commit."
+      },
       "stack": [
         "TypeScript",
         "CSS"
       ],
-      "updated": "2026-12-23"
+      "updated": "2026-12-31"
     },
     {
       "slug": "open-mcp",
       "name": "Open MCP",
       "kind": "package",
-      "status": "in-review",
+      "status": "available",
       "summary": {
         "en": "A small toolkit for building and calling MCP servers.",
         "fr": "Une petite trousse pour créer et appeler des serveurs MCP."
@@ -92,23 +101,26 @@
         "en": "You want to give an AI assistant a few tools of your own, over HTTP or on your machine.",
         "fr": "Vous voulez donner quelques outils à un assistant IA, par HTTP ou sur votre machine."
       },
-      "source": null,
+      "source": "https://github.com/canadian-ai/open",
       "demo": null,
-      "docs": null,
-      "install": null,
-      "licence": null,
-      "note": null,
+      "docs": "https://github.com/canadian-ai/open/tree/main/packages/mcp#readme",
+      "install": "git clone https://github.com/canadian-ai/open && cd open && bun install && bun tooling/vendor/sync.ts ../my-app/vendor/open mcp",
+      "licence": "MIT",
+      "note": {
+        "en": "Version 0.1.0. It is not on npm yet: the command copies the package into your project, with its licence and a lock file that names the commit.",
+        "fr": "Version 0.1.0. Le paquet n’est pas encore sur npm : la commande le copie dans votre projet, avec sa licence et un fichier de verrouillage qui nomme le commit."
+      },
       "stack": [
         "TypeScript",
         "MCP"
       ],
-      "updated": "2026-12-23"
+      "updated": "2026-12-31"
     },
     {
       "slug": "open-verify",
       "name": "Open Verify",
       "kind": "package",
-      "status": "in-review",
+      "status": "available",
       "summary": {
         "en": "Describe a visit to a site as data, run it, and get the evidence as a readable report.",
         "fr": "Décrivez une visite d’un site sous forme de données, lancez-la et obtenez un rapport lisible."
@@ -117,22 +129,25 @@
         "en": "You want to check every day that your site is up and says what it should. We use it for our own public sites.",
         "fr": "Vous voulez vérifier chaque jour que votre site répond et dit ce qu’il doit dire. Nous l’utilisons pour nos propres sites publics."
       },
-      "source": null,
+      "source": "https://github.com/canadian-ai/open",
       "demo": null,
-      "docs": null,
-      "install": null,
-      "licence": null,
-      "note": null,
+      "docs": "https://github.com/canadian-ai/open/tree/main/packages/e2e#readme",
+      "install": "git clone https://github.com/canadian-ai/open && cd open && bun install && bun tooling/vendor/sync.ts ../my-app/vendor/open e2e",
+      "licence": "MIT",
+      "note": {
+        "en": "Version 0.1.0. It is not on npm yet: the command copies the package into your project, with its licence and a lock file that names the commit.",
+        "fr": "Version 0.1.0. Le paquet n’est pas encore sur npm : la commande le copie dans votre projet, avec sa licence et un fichier de verrouillage qui nomme le commit."
+      },
       "stack": [
         "TypeScript"
       ],
-      "updated": "2026-12-23"
+      "updated": "2026-12-31"
     },
     {
       "slug": "open-demo",
       "name": "Open Demo",
       "kind": "package",
-      "status": "in-review",
+      "status": "available",
       "summary": {
         "en": "Write a product demo as a script: timeline, captions in two languages, and checks before you record.",
         "fr": "Écrivez une démo de produit comme un scénario : montage, sous-titres en deux langues et vérifications avant l’enregistrement."
@@ -141,23 +156,26 @@
         "en": "You record product videos and want to catch a private detail, or a caption nobody has time to read, before filming.",
         "fr": "Vous enregistrez des vidéos de produit et voulez repérer un détail privé, ou un sous-titre trop court pour être lu, avant de filmer."
       },
-      "source": null,
+      "source": "https://github.com/canadian-ai/open",
       "demo": "https://brand.canadian-ai.ca/open-preview/en/demo",
-      "docs": null,
-      "install": null,
-      "licence": null,
-      "note": null,
+      "docs": "https://github.com/canadian-ai/open/tree/main/packages/demo#readme",
+      "install": "git clone https://github.com/canadian-ai/open && cd open && bun install && bun tooling/vendor/sync.ts ../my-app/vendor/open demo",
+      "licence": "MIT",
+      "note": {
+        "en": "Version 0.1.0. It is not on npm yet: the command copies the package into your project, with its licence and a lock file that names the commit.",
+        "fr": "Version 0.1.0. Le paquet n’est pas encore sur npm : la commande le copie dans votre projet, avec sa licence et un fichier de verrouillage qui nomme le commit."
+      },
       "stack": [
         "TypeScript",
         "WebVTT"
       ],
-      "updated": "2026-12-23"
+      "updated": "2026-12-31"
     },
     {
       "slug": "open-theme",
       "name": "Open Theme",
       "kind": "package",
-      "status": "in-review",
+      "status": "available",
       "summary": {
         "en": "A neutral light and dark theme that checks its own contrast.",
         "fr": "Un thème neutre, clair et sombre, qui vérifie son propre contraste."
@@ -166,17 +184,20 @@
         "en": "You want to know that text is readable in both themes, and to have a test fail when it is not.",
         "fr": "Vous voulez savoir que le texte est lisible dans les deux thèmes, et qu’un test échoue quand il ne l’est pas."
       },
-      "source": null,
+      "source": "https://github.com/canadian-ai/open",
       "demo": "https://brand.canadian-ai.ca/open-preview/en/theme",
-      "docs": null,
-      "install": null,
-      "licence": null,
-      "note": null,
+      "docs": "https://github.com/canadian-ai/open/tree/main/packages/brand-components#readme",
+      "install": "git clone https://github.com/canadian-ai/open && cd open && bun install && bun tooling/vendor/sync.ts ../my-app/vendor/open brand-components",
+      "licence": "MIT",
+      "note": {
+        "en": "Version 0.1.0. It is not on npm yet: the command copies the package into your project, with its licence and a lock file that names the commit.",
+        "fr": "Version 0.1.0. Le paquet n’est pas encore sur npm : la commande le copie dans votre projet, avec sa licence et un fichier de verrouillage qui nomme le commit."
+      },
       "stack": [
         "TypeScript",
         "CSS"
       ],
-      "updated": "2026-12-23"
+      "updated": "2026-12-31"
     },
     {
       "slug": "bloodtts",
@@ -442,7 +463,7 @@
       "slug": "bloodclip",
       "name": "Bloodclip",
       "kind": "standalone",
-      "status": "in-review",
+      "status": "available",
       "summary": {
         "en": "Turns a long talk into short vertical clips with captions, and writes down every edit it made.",
         "fr": "Transforme une longue présentation en courts extraits verticaux sous-titrés, et note chaque coupe effectuée."
@@ -451,12 +472,15 @@
         "en": "You have an interview or a talk and want clips from it, made on your own machine and easy to correct.",
         "fr": "Vous avez une entrevue ou une présentation et voulez en tirer des extraits, sur votre propre machine et faciles à corriger."
       },
-      "source": null,
+      "source": "https://github.com/canadian-ai/bloodclip",
       "demo": null,
-      "docs": null,
-      "install": null,
-      "licence": null,
-      "note": null,
+      "docs": "https://github.com/canadian-ai/bloodclip#readme",
+      "install": "git clone https://github.com/canadian-ai/bloodclip && cd bloodclip && blood build -o target/bloodclip",
+      "licence": "MIT",
+      "note": {
+        "en": "A preview, version 0.1.0. You need Blood 0.0.26 with Clang 16 or later, FFmpeg 6 or later built with libass and libx264, and Python 3.10 or later for transcription and face detection. Tested on Linux x86-64 only.",
+        "fr": "Une préversion, version 0.1.0. Il faut Blood 0.0.26 avec Clang 16 ou plus récent, FFmpeg 6 ou plus récent compilé avec libass et libx264, et Python 3.10 ou plus récent pour la transcription et la détection des visages. Testé sous Linux x86-64 seulement."
+      },
       "stack": [
         "Blood",
         "Python",
@@ -468,7 +492,7 @@
       "slug": "blood-sigil",
       "name": "Blood Sigil",
       "kind": "experiment",
-      "status": "in-review",
+      "status": "available",
       "summary": {
         "en": "Turns a configuration change into a plan you can check, or tells you why it cannot.",
         "fr": "Transforme un changement de configuration en plan vérifiable, ou explique pourquoi c’est impossible."
@@ -477,12 +501,15 @@
         "en": "You want to see exactly what a change to a settings file will do before anybody applies it. It never applies anything itself.",
         "fr": "Vous voulez voir exactement ce qu’un changement de configuration fera avant qu’on l’applique. L’outil n’applique jamais rien lui-même."
       },
-      "source": null,
+      "source": "https://github.com/canadian-ai/open",
       "demo": null,
-      "docs": null,
-      "install": null,
-      "licence": null,
-      "note": null,
+      "docs": "https://github.com/canadian-ai/open/blob/main/experiments/blood-sigil/spec/quickstart.md",
+      "install": "git clone https://github.com/canadian-ai/open && cd open/experiments/blood-sigil && tools/install-toolchain.sh && tools/build.sh",
+      "licence": "MIT",
+      "note": {
+        "en": "Experimental: it may change or stop, and it is not a package. Tested on Linux x86-64 only. The install script downloads a pinned Blood compiler and CUE tool and checks them; you also need Clang 16 or later. No built program is distributed.",
+        "fr": "Expérimental : l’outil peut changer ou s’arrêter, et ce n’est pas un paquet. Testé sous Linux x86-64 seulement. Le script d’installation télécharge et vérifie un compilateur Blood et un outil CUE de versions fixes; il faut aussi Clang 16 ou plus récent. Aucun programme compilé n’est distribué."
+      },
       "stack": [
         "Blood",
         "CUE"
