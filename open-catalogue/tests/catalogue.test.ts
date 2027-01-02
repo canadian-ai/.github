@@ -118,8 +118,11 @@ test("llms.txt lists the public catalogue, stable URLs and no private repository
   for (const entry of entries.filter(({ status }) => status !== "available")) {
     expect(text).toContain(`### ${entry.name} (${entry.status})`);
   }
-  expect(text).not.toContain("https://github.com/canadian-ai/open");
-  expect(text).not.toContain("https://github.com/canadian-ai/bloodclip");
+  // Public since 2027-01-02. The two projects that are still planned have no repository to link to.
+  expect(text).toContain("Source: https://github.com/canadian-ai/open\n");
+  expect(text).toContain("Source: https://github.com/canadian-ai/bloodclip\n");
+  expect(text).not.toContain("https://github.com/canadian-ai/directory");
+  expect(text).not.toContain("https://github.com/canadian-ai/open-staging");
   expect(text).not.toContain("Source: null");
   expect(text).not.toContain("Install: `null`");
 });
